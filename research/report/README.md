@@ -11,6 +11,8 @@ latexmk -pdf agentic_vi_report.tex
 
 Alternatively, run `pdflatex agentic_vi_report.tex` twice. The resulting PDF is six pages in version 0.1. The compiled PDF is a derived artifact; source is tracked here.
 
+For additional references and their relevance to the research roadmap, see [literature notes](REFERENCES.md).
+
 ## Maintenance
 
 - Update the version, date, and scope when reviewed research milestones are added.
