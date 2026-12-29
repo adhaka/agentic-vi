@@ -1,6 +1,22 @@
-# Agentic VI — literature notes
+# Agentic and Automated Black-Box Variational Inference — literature notes
 
 Companion to the [living report](agentic_vi_report.tex). These notes record references for the manuscript's motivation and future decision-making framework; they do not amend VDP v0.1, authorize experiments, or assert validated control policies.
+
+## Methodological foundation: Bayesian workflow
+
+Gelman, A., Vehtari, A., Simpson, D., et al. (2020). **Bayesian Workflow.** arXiv:2011.01808. [Paper](https://arxiv.org/abs/2011.01808).
+
+- Bayesian workflow treats applied statistical analysis as an iterative process involving fitting, checking, validation and troubleshooting rather than a single inference call.
+- Our project specializes this philosophy to the computational inference stage for a fixed posterior. The MFVI probe and VDP produce diagnostic evidence; a future controller would interpret that evidence and select affordable interventions, then reassess the result.
+- This is not a proposal to automate the entire model-building or scientific workflow. The inference controller receives no reference posterior or normalizing constant and must preserve the intended target under any valid reparameterization.
+
+## Automated reparameterization
+
+Gorinova, M., Moore, D., and Hoffman, M. (2020). **Automatic Reparameterisation of Probabilistic Programs.** ICML, PMLR 119, 3648–3657. [Paper](https://proceedings.mlr.press/v119/gorinova20a.html).
+
+- Variationally Inferred Parameterisation (VIP) searches a continuous family of parameterizations, including centered and non-centered representations. It is an important precedent for our Eight Schools comparison.
+- Our longer-term question is whether diagnostics can inform the selection of reparameterization versus optimization, family or objective changes, after charging the cost of the probe and intervention. This is distinct from claiming automatic reparameterization itself as novel.
+- VIP is a candidate comparator in future budget-matched studies, not an additional experiment authorized here.
 
 ## Inference-error decomposition
 
