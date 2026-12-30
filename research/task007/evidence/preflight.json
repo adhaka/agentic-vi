@@ -1,0 +1,525 @@
+{
+  "status": "passed",
+  "source_commit": "6a94ef589154fed983a74aa12fbad146f09a465f",
+  "preflight_source_sha256": "606def867164b90a24caa062db4022cc66eb570291c8b41f86f4e2d373a8df7a",
+  "design_sha256": "bad15529cf288ec02760ec29e69915d5c92a4d7fff9210b8e1a0bbc87061ed73",
+  "posteriorDB_commit": "5f3bdb64799058fd76bcab0d3fb42f7f4b8f309a",
+  "python": "3.12.16",
+  "numpy": "2.2.6",
+  "bridgestan": "2.6.2",
+  "build_flags": [
+    "BRIDGESTAN_AD_HESSIAN=true",
+    "O=1",
+    "-j1"
+  ],
+  "stanc_sha256": "1e1da91ad6b0ea9d75fd656403836e91075563b86923ba3875ebff132263b63e",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "overall_limit": 2112,
+  "results": [
+    {
+      "id": "radon_mn-radon_hierarchical_intercept_centered",
+      "d": 90,
+      "expected_reference": false,
+      "status": "passed",
+      "manifest": {
+        "id": "radon_mn-radon_hierarchical_intercept_centered",
+        "d": 90,
+        "paths": {
+          "posterior_metadata": "posteriors/radon_mn-radon_hierarchical_intercept_centered.json",
+          "model": "models/stan/radon_hierarchical_intercept_centered.stan",
+          "data_archive": "data/data/radon_mn.json.zip"
+        },
+        "sha256": {
+          "posterior_metadata": "b4b7c30b00c8ae93619a6f89e7a3474425020ae0199a8307476910f4a028845d",
+          "model": "cab61c2340d2ba66b5f45f8b9a5ddf3bbe8e43ec19583661542f8e2a853dd14b",
+          "data_archive": "70e5bacffb71955f1fc327f7c491b6bc59b09f40673830da306f1f9f9eb02bc0",
+          "data_metadata": "a4015e3bd878e6f9b1929618ea5c3b3647d561dc178b68e385a3426febcd74ee",
+          "data_json": "99c607bdd4e11d2693b27f8fd71d7e79adb6426caf013993b267983fdf598d4f"
+        },
+        "reference_status": "reference_unavailable",
+        "posterior_metadata": {
+          "name": "radon_mn-radon_hierarchical_intercept_centered",
+          "keywords": [
+            "stan case study"
+          ],
+          "urls": "https://mc-stan.org/users/documentation/case-studies/radon.html",
+          "model_name": "radon_hierarchical_intercept_centered",
+          "data_name": "radon_mn",
+          "reference_posterior_name": null,
+          "references": "gelman2006data",
+          "dimensions": {
+            "alpha": 85,
+            "beta": 2,
+            "mu_alpha": 1,
+            "sigma_alpha": 1,
+            "sigma_y": 1
+          },
+          "added_date": "2020-05-21",
+          "added_by": "Mans Magnusson"
+        },
+        "data_metadata": {
+          "name": "radon_mn",
+          "keywords": "radon",
+          "title": "The Radon contamination dataset of Gelman and Hill (2006), Minnesota subset",
+          "description": "A data set containing data of radon levels in eighty-five different counties in the USA. \n\n - N: number of observations\n  - J: number of counties  \n  - floor_measure: floor measurements \n  - log_radon: log-radon measurements\n  - log_uppm: county uranium reading\n  - county: county id\n\nNote that the county index is different compared to the radon_all data.",
+          "urls": "https://mc-stan.org/users/documentation/case-studies/radon.html",
+          "data_file": "data/data/radon_mn.json",
+          "references": "gelman2006data",
+          "added_date": "2020-05-20",
+          "added_by": "Mans Magnusson"
+        }
+      },
+      "compile_seconds": 50.863152006999826,
+      "sha256_model_library": "fbf986790e37185dd03335de106b0d74c3754c05e6bb713e5d0dd2e4d1e31475",
+      "constrained_names": [
+        "alpha.1",
+        "alpha.2",
+        "alpha.3",
+        "alpha.4",
+        "alpha.5",
+        "alpha.6",
+        "alpha.7",
+        "alpha.8",
+        "alpha.9",
+        "alpha.10",
+        "alpha.11",
+        "alpha.12",
+        "alpha.13",
+        "alpha.14",
+        "alpha.15",
+        "alpha.16",
+        "alpha.17",
+        "alpha.18",
+        "alpha.19",
+        "alpha.20",
+        "alpha.21",
+        "alpha.22",
+        "alpha.23",
+        "alpha.24",
+        "alpha.25",
+        "alpha.26",
+        "alpha.27",
+        "alpha.28",
+        "alpha.29",
+        "alpha.30",
+        "alpha.31",
+        "alpha.32",
+        "alpha.33",
+        "alpha.34",
+        "alpha.35",
+        "alpha.36",
+        "alpha.37",
+        "alpha.38",
+        "alpha.39",
+        "alpha.40",
+        "alpha.41",
+        "alpha.42",
+        "alpha.43",
+        "alpha.44",
+        "alpha.45",
+        "alpha.46",
+        "alpha.47",
+        "alpha.48",
+        "alpha.49",
+        "alpha.50",
+        "alpha.51",
+        "alpha.52",
+        "alpha.53",
+        "alpha.54",
+        "alpha.55",
+        "alpha.56",
+        "alpha.57",
+        "alpha.58",
+        "alpha.59",
+        "alpha.60",
+        "alpha.61",
+        "alpha.62",
+        "alpha.63",
+        "alpha.64",
+        "alpha.65",
+        "alpha.66",
+        "alpha.67",
+        "alpha.68",
+        "alpha.69",
+        "alpha.70",
+        "alpha.71",
+        "alpha.72",
+        "alpha.73",
+        "alpha.74",
+        "alpha.75",
+        "alpha.76",
+        "alpha.77",
+        "alpha.78",
+        "alpha.79",
+        "alpha.80",
+        "alpha.81",
+        "alpha.82",
+        "alpha.83",
+        "alpha.84",
+        "alpha.85",
+        "beta.1",
+        "beta.2",
+        "mu_alpha",
+        "sigma_alpha",
+        "sigma_y"
+      ],
+      "checks": [
+        {
+          "relative_g_error": 3.222030873175832e-10,
+          "relative_hvp_error": 9.62795261175735e-11,
+          "transform_max_abs_error": 0.0
+        },
+        {
+          "relative_g_error": 1.4329865006821094e-10,
+          "relative_hvp_error": 1.1703384235771487e-10,
+          "transform_max_abs_error": 9.71445146547012e-17
+        },
+        {
+          "relative_g_error": 1.5848990969210686e-10,
+          "relative_hvp_error": 8.908460234099224e-11,
+          "transform_max_abs_error": 5.551115123125783e-17
+        }
+      ],
+      "seconds_per_point": {
+        "value": 0.00012319137501037858,
+        "value_grad": 0.0002294190624922976,
+        "value_grad_hvp": 0.0010577474999990955
+      },
+      "budget": {
+        "B": 1024,
+        "remaining": 872,
+        "attempts": 12,
+        "completed": 12,
+        "failed": 0,
+        "denied": 0,
+        "f": 92,
+        "g": 49,
+        "h": 11,
+        "used": 152,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "denied": 0,
+            "f": 92,
+            "g": 49,
+            "h": 11,
+            "used": 152
+          }
+        }
+      },
+      "native_calls": {
+        "value": 32,
+        "value_grad": 49,
+        "value_hvp": 11
+      },
+      "elapsed_seconds": 51.01365041700001
+    },
+    {
+      "id": "radon_mn-radon_hierarchical_intercept_noncentered",
+      "d": 90,
+      "expected_reference": false,
+      "status": "passed",
+      "manifest": {
+        "id": "radon_mn-radon_hierarchical_intercept_noncentered",
+        "d": 90,
+        "paths": {
+          "posterior_metadata": "posteriors/radon_mn-radon_hierarchical_intercept_noncentered.json",
+          "model": "models/stan/radon_hierarchical_intercept_noncentered.stan",
+          "data_archive": "data/data/radon_mn.json.zip"
+        },
+        "sha256": {
+          "posterior_metadata": "bd9a57f2e24d0605b91f4445e37ad7ed33439cddab75389d1abcb62ecff46867",
+          "model": "d04cab97b0d180cd4889c53986e4a2afa62928d58c54408536f5dfeacd5de806",
+          "data_archive": "70e5bacffb71955f1fc327f7c491b6bc59b09f40673830da306f1f9f9eb02bc0",
+          "data_metadata": "a4015e3bd878e6f9b1929618ea5c3b3647d561dc178b68e385a3426febcd74ee",
+          "data_json": "99c607bdd4e11d2693b27f8fd71d7e79adb6426caf013993b267983fdf598d4f"
+        },
+        "reference_status": "reference_unavailable",
+        "posterior_metadata": {
+          "name": "radon_mn-radon_hierarchical_intercept_noncentered",
+          "keywords": [
+            "arm book",
+            "stan case study"
+          ],
+          "urls": "https://mc-stan.org/users/documentation/case-studies/radon.html",
+          "model_name": "radon_hierarchical_intercept_noncentered",
+          "data_name": "radon_mn",
+          "reference_posterior_name": null,
+          "references": "gelman2006data",
+          "dimensions": {
+            "alpha": 85,
+            "beta": 2,
+            "mu_alpha": 1,
+            "sigma_alpha": 1,
+            "sigma_y": 1
+          },
+          "added_date": "2020-05-21",
+          "added_by": "Mans Magnusson"
+        },
+        "data_metadata": {
+          "name": "radon_mn",
+          "keywords": "radon",
+          "title": "The Radon contamination dataset of Gelman and Hill (2006), Minnesota subset",
+          "description": "A data set containing data of radon levels in eighty-five different counties in the USA. \n\n - N: number of observations\n  - J: number of counties  \n  - floor_measure: floor measurements \n  - log_radon: log-radon measurements\n  - log_uppm: county uranium reading\n  - county: county id\n\nNote that the county index is different compared to the radon_all data.",
+          "urls": "https://mc-stan.org/users/documentation/case-studies/radon.html",
+          "data_file": "data/data/radon_mn.json",
+          "references": "gelman2006data",
+          "added_date": "2020-05-20",
+          "added_by": "Mans Magnusson"
+        }
+      },
+      "compile_seconds": 37.27260938900008,
+      "sha256_model_library": "8e6427a837056062e2bc052c38511b24fd1dd3de3a4db7d35caaef548492d476",
+      "constrained_names": [
+        "alpha_raw.1",
+        "alpha_raw.2",
+        "alpha_raw.3",
+        "alpha_raw.4",
+        "alpha_raw.5",
+        "alpha_raw.6",
+        "alpha_raw.7",
+        "alpha_raw.8",
+        "alpha_raw.9",
+        "alpha_raw.10",
+        "alpha_raw.11",
+        "alpha_raw.12",
+        "alpha_raw.13",
+        "alpha_raw.14",
+        "alpha_raw.15",
+        "alpha_raw.16",
+        "alpha_raw.17",
+        "alpha_raw.18",
+        "alpha_raw.19",
+        "alpha_raw.20",
+        "alpha_raw.21",
+        "alpha_raw.22",
+        "alpha_raw.23",
+        "alpha_raw.24",
+        "alpha_raw.25",
+        "alpha_raw.26",
+        "alpha_raw.27",
+        "alpha_raw.28",
+        "alpha_raw.29",
+        "alpha_raw.30",
+        "alpha_raw.31",
+        "alpha_raw.32",
+        "alpha_raw.33",
+        "alpha_raw.34",
+        "alpha_raw.35",
+        "alpha_raw.36",
+        "alpha_raw.37",
+        "alpha_raw.38",
+        "alpha_raw.39",
+        "alpha_raw.40",
+        "alpha_raw.41",
+        "alpha_raw.42",
+        "alpha_raw.43",
+        "alpha_raw.44",
+        "alpha_raw.45",
+        "alpha_raw.46",
+        "alpha_raw.47",
+        "alpha_raw.48",
+        "alpha_raw.49",
+        "alpha_raw.50",
+        "alpha_raw.51",
+        "alpha_raw.52",
+        "alpha_raw.53",
+        "alpha_raw.54",
+        "alpha_raw.55",
+        "alpha_raw.56",
+        "alpha_raw.57",
+        "alpha_raw.58",
+        "alpha_raw.59",
+        "alpha_raw.60",
+        "alpha_raw.61",
+        "alpha_raw.62",
+        "alpha_raw.63",
+        "alpha_raw.64",
+        "alpha_raw.65",
+        "alpha_raw.66",
+        "alpha_raw.67",
+        "alpha_raw.68",
+        "alpha_raw.69",
+        "alpha_raw.70",
+        "alpha_raw.71",
+        "alpha_raw.72",
+        "alpha_raw.73",
+        "alpha_raw.74",
+        "alpha_raw.75",
+        "alpha_raw.76",
+        "alpha_raw.77",
+        "alpha_raw.78",
+        "alpha_raw.79",
+        "alpha_raw.80",
+        "alpha_raw.81",
+        "alpha_raw.82",
+        "alpha_raw.83",
+        "alpha_raw.84",
+        "alpha_raw.85",
+        "beta.1",
+        "beta.2",
+        "mu_alpha",
+        "sigma_alpha",
+        "sigma_y"
+      ],
+      "checks": [
+        {
+          "relative_g_error": 2.546144355361478e-10,
+          "relative_hvp_error": 2.2497533105732657e-10,
+          "transform_max_abs_error": 0.0
+        },
+        {
+          "relative_g_error": 4.254611375113151e-10,
+          "relative_hvp_error": 2.5978008903159323e-10,
+          "transform_max_abs_error": 9.71445146547012e-17
+        },
+        {
+          "relative_g_error": 2.6287825132174377e-10,
+          "relative_hvp_error": 2.2268260603924444e-10,
+          "transform_max_abs_error": 5.551115123125783e-17
+        }
+      ],
+      "seconds_per_point": {
+        "value": 0.00027833149999878515,
+        "value_grad": 0.0007459593437459944,
+        "value_grad_hvp": 0.0027959541250197617
+      },
+      "budget": {
+        "B": 1024,
+        "remaining": 872,
+        "attempts": 12,
+        "completed": 12,
+        "failed": 0,
+        "denied": 0,
+        "f": 92,
+        "g": 49,
+        "h": 11,
+        "used": 152,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "denied": 0,
+            "f": 92,
+            "g": 49,
+            "h": 11,
+            "used": 152
+          }
+        }
+      },
+      "native_calls": {
+        "value": 32,
+        "value_grad": 49,
+        "value_hvp": 11
+      },
+      "elapsed_seconds": 37.443025787999886
+    }
+  ],
+  "equivalence": {
+    "records": [
+      {
+        "scale": 0.0,
+        "density_residual": 0.0,
+        "gradient_relative_error": 1.3626730394071133e-16
+      },
+      {
+        "scale": 0.1,
+        "density_residual": 1.8118839761882555e-13,
+        "gradient_relative_error": 2.112249720292001e-16
+      },
+      {
+        "scale": -0.2,
+        "density_residual": 5.471179065352771e-13,
+        "gradient_relative_error": 6.423822430071931e-17
+      }
+    ],
+    "constant_offset": 0.0,
+    "status": "passed",
+    "budgets": [
+      {
+        "B": 32,
+        "remaining": 26,
+        "attempts": 3,
+        "completed": 3,
+        "failed": 0,
+        "denied": 0,
+        "f": 3,
+        "g": 3,
+        "h": 0,
+        "used": 6,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "pair": 32
+        },
+        "ledger": {
+          "pair": {
+            "attempts": 3,
+            "completed": 3,
+            "failed": 0,
+            "denied": 0,
+            "f": 3,
+            "g": 3,
+            "h": 0,
+            "used": 6
+          }
+        }
+      },
+      {
+        "B": 32,
+        "remaining": 26,
+        "attempts": 3,
+        "completed": 3,
+        "failed": 0,
+        "denied": 0,
+        "f": 3,
+        "g": 3,
+        "h": 0,
+        "used": 6,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "pair": 32
+        },
+        "ledger": {
+          "pair": {
+            "attempts": 3,
+            "completed": 3,
+            "failed": 0,
+            "denied": 0,
+            "f": 3,
+            "g": 3,
+            "h": 0,
+            "used": 6
+          }
+        }
+      }
+    ]
+  },
+  "total_used": 316
+}

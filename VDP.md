@@ -1,4 +1,6 @@
-# Variational Difficulty Profile (VDP) v0.1
+# Posterior Difficulty Profile (PDP) v0.1
+
+**Naming update (30 December 2026):** PDP is the new name for the Variational Difficulty Profile (VDP). This editorial change preserves the v0.1 mathematics, implementation and legacy schema identifier `vdp/0.1`. Historical VDP records remain valid.
 
 Status: proposed specification for Research Task 002; review before implementation. Date: 2026-11-27. Supplements RESEARCH.md, AGENTS.md and ROADMAP.md. Preserve Task 001.
 
@@ -188,7 +190,7 @@ Reference workflow:
         perform fresh importance draws / ELBO
         reuse first J locations for R HVP directions
         estimate dependence, geometry and bootstrap sensitivity
-    emit VDP, all statuses, costs and recommendation/abstention
+    emit PDP, all statuses, costs and recommendation/abstention
     independently audit and evaluate against benchmark truth
 
 No silent restarts or reallocation. On insufficient budget skip unaffordable diagnostic and report why. Endpoint diagnostics may be useful even after partial training if labeled as such.
@@ -205,7 +207,7 @@ No silent restarts or reallocation. On insufficient budget skip unaffordable dia
 | Distinct stable fits | More starts, alternative objective or mixture | Local variational optima |
 | Missing/conflicting evidence | Targeted additional information or abstain | Unknown |
 
-Policy must not treat raw diagnostics as calibrated accuracy guarantees. Future experiments compare VDP routing with fixed MFVI, same-budget restart-only, fixed richer methods and oracle routing (evaluator-only). Count all probe/diagnostic/intervention costs. Learn whether VDP predicts intervention benefits, rather than assume it does.
+Policy must not treat raw diagnostics as calibrated accuracy guarantees. Future experiments compare PDP routing with fixed MFVI, same-budget restart-only, fixed richer methods and oracle routing (evaluator-only). Count all probe/diagnostic/intervention costs. Learn whether PDP predicts intervention benefits, rather than assume it does.
 
 
 ## 12. Verification and staged empirical validation
@@ -225,7 +227,7 @@ Policy must not treat raw diagnostics as calibrated accuracy guarantees. Future 
 
 Use banana, funnel, heavy-tailed unimodal targets, balanced and imbalanced mixtures, including distant hidden modes and cases with similar local but different global behavior. Use multiple independently generated target instances. Hold out entire instances/geometries, not merely optimization seeds. Define benchmark truth or reference uncertainty, objective-dependent optimization failure separately from posterior quality, and predeclared quality losses. Freeze development/holdout split, thresholds, uncertainty summaries, and budgets before candidate evaluations. Measure sensitivity/specificity (where labels meaningful), false reassurance, ambiguity/abstention, dimension/coordinate sensitivity, and cost vs horizon/probe count. Use development data only to calibrate gates, then evaluate on untouched holdouts. No numerical threshold is endorsed before validation.
 
-Task 004+ evaluates objective/family/optimizer interventions and predictive usefulness of VDP under matched end-to-end budgets. Compare Pareto quality-cost tradeoffs and worst failures. No composite improvement can compensate for critical reliability failure. Return unresolved warnings when no validated gate is attainable within B. Finite black-box evaluation cannot certify global posterior coverage for arbitrary densities.
+Task 004+ evaluates objective/family/optimizer interventions and predictive usefulness of PDP under matched end-to-end budgets. Compare Pareto quality-cost tradeoffs and worst failures. No composite improvement can compensate for critical reliability failure. Return unresolved warnings when no validated gate is attainable within B. Finite black-box evaluation cannot certify global posterior coverage for arbitrary densities.
 
 ## 13. Literature anchors and novelty boundary
 

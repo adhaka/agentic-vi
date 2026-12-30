@@ -6,7 +6,9 @@
 **Initial implementation:** mean-field Gaussian VI (MFVI), reverse-KL / ELBO training  
 **Language:** Python + PyTorch
 
-Inspired by [Bayesian Workflow](https://arxiv.org/abs/2011.01808) (Gelman et al., 2020), we aim to automate the computational inference part of an iterative fit–diagnose–refine process for a fixed posterior. The Variational Difficulty Profile (VDP) is intended to inform choices of optimizer, parameterization, variational family, divergence and stopping under a hard target-evaluation budget. [Automatic Reparameterisation of Probabilistic Programs](https://proceedings.mlr.press/v119/gorinova20a.html) (Gorinova et al., 2020) is a particularly relevant precedent for one such intervention. We do not seek to automate all statistical model construction, checking or scientific interpretation.
+Inspired by [Bayesian Workflow](https://arxiv.org/abs/2011.01808) (Gelman et al., 2020), we aim to automate the computational inference part of an iterative fit–diagnose–refine process for a fixed posterior. The Posterior Difficulty Profile (PDP) is intended to inform choices of optimizer, parameterization, variational family, divergence and stopping under a hard target-evaluation budget. [Automatic Reparameterisation of Probabilistic Programs](https://proceedings.mlr.press/v119/gorinova20a.html) (Gorinova et al., 2020) is a particularly relevant precedent for one such intervention. We do not seek to automate all statistical model construction, checking or scientific interpretation.
+
+PDP was originally called the Variational Difficulty Profile (VDP). The name change does not alter the five components, frozen diagnostic definitions, or existing `agentic_vi.vdp` and `vdp/0.1` interfaces. See the [PDP specification](PDP.md).
 
 The repository and Python package names remain `agentic-vi` and `agentic_vi`. See the [living research report](research/report/) and [literature notes](research/report/REFERENCES.md).
 
@@ -78,10 +80,10 @@ Tasks 001–003 establish a baseline and a diagnostic probe, not a validated aut
 
 Schema 2 reports the exact post-update ELBO, irreducible mean-field KL, excess optimization KL, and separate errors for posterior marginal variances and optimal mean-field variances. Historical reports used the last pre-update Monte Carlo training estimate for `final_elbo`. Use the canonical metric names in DECISIONS.md for new analyses.
 
-## Task 002 · Variational Difficulty Profile
+## Task 002 · Posterior Difficulty Profile
 
 The four-run probe uses metered log densities, gradients and negative-Hessian-vector products. It records optimization, local curvature, importance-weight and between-fit diagnostics. The research dependencies and reproduction commands are in the [Task 002 scientific report](research/task002/REPORT.md). The [frozen protocol](research/task002/PROTOCOL.md) defines the study matrix and charge convention.
 
 ## Task 003 · Eight Schools
 
-The [scientific report](research/task003/REPORT.md) compares centered and non-centered diagonal Gaussian fits under matched VDP budgets. It includes an independent quadrature reference, common-coordinate accuracy comparisons, and reproduction commands.
+The [scientific report](research/task003/REPORT.md) compares centered and non-centered diagonal Gaussian fits under matched PDP budgets. It includes an independent quadrature reference, common-coordinate accuracy comparisons, and reproduction commands.
