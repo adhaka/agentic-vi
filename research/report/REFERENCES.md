@@ -27,6 +27,14 @@ Cremer, C., Li, X., and Duvenaud, D. (2018). **Inference Suboptimality in Variat
 - The quantities proposed for the Fisher diagnostic study are potential proxies, not an exact decomposition of KL error.
 - Our setting does not presume access to the normalizing constant or an optimal variational solution. Accordingly, benchmarking with analytic or numerical references must be separated from the deployed inference controller.
 
+## Default optimizers and budget-matched baselines
+
+Campbell, T., Huggins, J. H., Kim, K., and Margossian, C. C. (2026). **Large-scale empirical tuning and comparison of default optimizers for variational inference.** arXiv:2606.07841. [Paper](https://arxiv.org/abs/2606.07841) · [Author's publication page](https://jhhuggins.org/publication/vi-optimizer-comparison/).
+
+- The study evaluates 56 stochastic optimization algorithms on 1,092 inference optimization problems and reports that a five-optimizer ensemble is a robust default across its benchmark. Individual methods have complementary strengths; no single method consistently dominates.
+- This is a key comparator for our proposed adaptive optimizer selection. Our question is whether a diagnostic-driven controller can obtain competitive approximation quality using a shared hard budget, rather than always launching the entire portfolio. Future comparisons must charge all optimization runs and diagnostic evaluations, distinguish total compute from parallel elapsed time, and evaluate posterior accuracy separately from objective improvement.
+- The optimizer benchmark also motivates studying diagnostic signatures across problems with different conditioning, dimensions and variational families. Keep the current fixed-Adam VDP protocol and Task 004 unchanged; a portfolio comparison belongs to a separately preregistered study.
+
 ## Bayesian orchestration and computational resource allocation
 
 Papamarkou, T., Alquier, P., Bauer, M., et al. (2026). **Position: agentic AI orchestration should be Bayes-consistent.** ICML 2026 (acceptance reported on arXiv), arXiv:2605.00742v2. [Paper](https://arxiv.org/abs/2605.00742).
