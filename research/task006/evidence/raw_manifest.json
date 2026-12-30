@@ -1,0 +1,362 @@
+[
+  {
+    "id": "wells_data-wells_dist",
+    "arm": "adam_1e-3",
+    "archives": [
+      {
+        "file": "wells_data-wells_dist__adam_1e-3.tar.gz",
+        "sha256": "b2bdd29c841b6b195ab592131c29c38e97bb270b5b7e9333ecefa4add2c1d375",
+        "bytes": 714485
+      }
+    ],
+    "duplicates": [
+      {
+        "omitted": "wells_data-wells_dist/adam_1e-3/seed0-progress.json",
+        "identical_to": "wells_data-wells_dist/adam_1e-3/1000-seed0-trajectory.json",
+        "sha256": "7a5cbfd7d74067673fa76344ff0c1ee4b064fb3324d07d66d25bfdf781e13cd5"
+      },
+      {
+        "omitted": "wells_data-wells_dist/adam_1e-3/seed1-progress.json",
+        "identical_to": "wells_data-wells_dist/adam_1e-3/1000-seed1-trajectory.json",
+        "sha256": "88d1ccd9180160d45159e4ad377a481b5eb8e4710d6df56c659e131bcb9686ee"
+      },
+      {
+        "omitted": "wells_data-wells_dist/adam_1e-3/seed2-progress.json",
+        "identical_to": "wells_data-wells_dist/adam_1e-3/1000-seed2-trajectory.json",
+        "sha256": "c64f2036fbada7f7a62a41d664e8e2511285f8526d8d2525014908c980295e05"
+      },
+      {
+        "omitted": "wells_data-wells_dist/adam_1e-3/seed3-progress.json",
+        "identical_to": "wells_data-wells_dist/adam_1e-3/1000-seed3-trajectory.json",
+        "sha256": "b6b9a83f67a3eeffcbf87ebb64f29806fb45b59690b4dda4cb465ed392c8add4"
+      }
+    ],
+    "archived_files": 13
+  },
+  {
+    "id": "wells_data-wells_dist",
+    "arm": "adam_1e-4",
+    "archives": [
+      {
+        "file": "wells_data-wells_dist__adam_1e-4.tar.gz",
+        "sha256": "4d2cb2f685ebb9acca393518b49f53a058273ba69291d8b13eb7e332ab1b7700",
+        "bytes": 703051
+      }
+    ],
+    "duplicates": [
+      {
+        "omitted": "wells_data-wells_dist/adam_1e-4/seed0-progress.json",
+        "identical_to": "wells_data-wells_dist/adam_1e-4/1000-seed0-trajectory.json",
+        "sha256": "c7395f9de81d901e28987dfac4f8416af6c9f601fdcf936d7c04f010074d210d"
+      },
+      {
+        "omitted": "wells_data-wells_dist/adam_1e-4/seed1-progress.json",
+        "identical_to": "wells_data-wells_dist/adam_1e-4/1000-seed1-trajectory.json",
+        "sha256": "c7c506093b278af5126aa2714de7662b9ac5919902022d84af51be3b5bc41e44"
+      },
+      {
+        "omitted": "wells_data-wells_dist/adam_1e-4/seed2-progress.json",
+        "identical_to": "wells_data-wells_dist/adam_1e-4/1000-seed2-trajectory.json",
+        "sha256": "7052430444e568f3e2a0caa8267e69d3c59d6df03dffe715b00f04f2b365578c"
+      },
+      {
+        "omitted": "wells_data-wells_dist/adam_1e-4/seed3-progress.json",
+        "identical_to": "wells_data-wells_dist/adam_1e-4/1000-seed3-trajectory.json",
+        "sha256": "cb25e46560269a6afdad366ed8d6638df30f6b66a685ab6f3d325db143ccdd84"
+      }
+    ],
+    "archived_files": 13
+  },
+  {
+    "id": "radon_mn-radon_pooled",
+    "arm": "adam_1e-3",
+    "archives": [
+      {
+        "file": "radon_mn-radon_pooled__adam_1e-3.tar.gz",
+        "sha256": "de2603efe8760a99e0230213f038357005891aad1bbe1a30eaaac89992b9d066",
+        "bytes": 917242
+      }
+    ],
+    "duplicates": [
+      {
+        "omitted": "radon_mn-radon_pooled/adam_1e-3/seed0-progress.json",
+        "identical_to": "radon_mn-radon_pooled/adam_1e-3/1000-seed0-trajectory.json",
+        "sha256": "8dcb7106834d1e20a701c244bd19d2b78353e914cde36760a56ac13cd3a4d778"
+      },
+      {
+        "omitted": "radon_mn-radon_pooled/adam_1e-3/seed1-progress.json",
+        "identical_to": "radon_mn-radon_pooled/adam_1e-3/1000-seed1-trajectory.json",
+        "sha256": "97c13d50cd726c9ca874e2a3ed047b5ee18af6da8f7fceaf4085eb68d3e52517"
+      },
+      {
+        "omitted": "radon_mn-radon_pooled/adam_1e-3/seed2-progress.json",
+        "identical_to": "radon_mn-radon_pooled/adam_1e-3/1000-seed2-trajectory.json",
+        "sha256": "084b826607c3f259eb481c6869a408a1a2cec7062d98270f34b382610e6a57bb"
+      },
+      {
+        "omitted": "radon_mn-radon_pooled/adam_1e-3/seed3-progress.json",
+        "identical_to": "radon_mn-radon_pooled/adam_1e-3/1000-seed3-trajectory.json",
+        "sha256": "d503b11f1abb76cf70d2c4915d8bb64ab424970a548f315e3fab733a9459bd3b"
+      }
+    ],
+    "archived_files": 13
+  },
+  {
+    "id": "radon_mn-radon_pooled",
+    "arm": "adam_1e-4",
+    "archives": [
+      {
+        "file": "radon_mn-radon_pooled__adam_1e-4.tar.gz",
+        "sha256": "efd021e19480d727ce86d53c1d0966d332a45ea474496f73786a7f34d28e7932",
+        "bytes": 911105
+      }
+    ],
+    "duplicates": [
+      {
+        "omitted": "radon_mn-radon_pooled/adam_1e-4/seed0-progress.json",
+        "identical_to": "radon_mn-radon_pooled/adam_1e-4/1000-seed0-trajectory.json",
+        "sha256": "cd3536672398bc4c91f4793cc81b53065f246a5cee1620e30c9afeba801fb90c"
+      },
+      {
+        "omitted": "radon_mn-radon_pooled/adam_1e-4/seed1-progress.json",
+        "identical_to": "radon_mn-radon_pooled/adam_1e-4/1000-seed1-trajectory.json",
+        "sha256": "4f933fe33d2fb0907a73734b805c01962b41149ccd37ff3ae2acdd73de3502e9"
+      },
+      {
+        "omitted": "radon_mn-radon_pooled/adam_1e-4/seed2-progress.json",
+        "identical_to": "radon_mn-radon_pooled/adam_1e-4/1000-seed2-trajectory.json",
+        "sha256": "5e19d9b6afd7d0ad96439edb3d9c683a1858cea550ae274db406163b83a3ee6b"
+      },
+      {
+        "omitted": "radon_mn-radon_pooled/adam_1e-4/seed3-progress.json",
+        "identical_to": "radon_mn-radon_pooled/adam_1e-4/1000-seed3-trajectory.json",
+        "sha256": "f323b12ed9b7b02a0f61f9541c5aac72123749cf3450dc5d61a5b3ac35d38806"
+      }
+    ],
+    "archived_files": 13
+  },
+  {
+    "id": "seeds_data-seeds_stanified_model",
+    "arm": "adam_1e-3",
+    "archives": [
+      {
+        "file": "seeds_data-seeds_stanified_model__adam_1e-3__part1.tar.gz",
+        "sha256": "aa3d7abe07fc551f93c522fe100fb51e64f3c41a9d6ac33b6ecde85f22f63018",
+        "bytes": 1340175
+      },
+      {
+        "file": "seeds_data-seeds_stanified_model__adam_1e-3__part2.tar.gz",
+        "sha256": "8acf88016d1338f6604814bb812a084f13058eb98518585d4b7faddabe3a6b52",
+        "bytes": 2054528
+      },
+      {
+        "file": "seeds_data-seeds_stanified_model__adam_1e-3__part3.tar.gz",
+        "sha256": "5ecb219e5c2873e8f5ddfbf30bbbbdca6247c22f2723bd61bbe74898fd910e6b",
+        "bytes": 2051842
+      }
+    ],
+    "duplicates": [
+      {
+        "omitted": "seeds_data-seeds_stanified_model/adam_1e-3/seed0-progress.json",
+        "identical_to": "seeds_data-seeds_stanified_model/adam_1e-3/1000-seed0-trajectory.json",
+        "sha256": "c6ed574b6b23a22c9d19e41f22ac1873ff63028f6af2e7f37e42139c9e4517af"
+      },
+      {
+        "omitted": "seeds_data-seeds_stanified_model/adam_1e-3/seed1-progress.json",
+        "identical_to": "seeds_data-seeds_stanified_model/adam_1e-3/1000-seed1-trajectory.json",
+        "sha256": "094441cf1cc4f779f30d8ecf1753e2c69eeca2dcf6e184a6c32c81ca9b0dd2ee"
+      },
+      {
+        "omitted": "seeds_data-seeds_stanified_model/adam_1e-3/seed2-progress.json",
+        "identical_to": "seeds_data-seeds_stanified_model/adam_1e-3/1000-seed2-trajectory.json",
+        "sha256": "6021c9f3bf08f93833d9857b3eeea43fbba97e37ea5e0f3b42e07f785639c242"
+      },
+      {
+        "omitted": "seeds_data-seeds_stanified_model/adam_1e-3/seed3-progress.json",
+        "identical_to": "seeds_data-seeds_stanified_model/adam_1e-3/1000-seed3-trajectory.json",
+        "sha256": "8ea20585a4c6cd8118d9aa1a2583c7e1700930f0258390240c4b73a8883df46b"
+      }
+    ],
+    "archived_files": 13
+  },
+  {
+    "id": "seeds_data-seeds_stanified_model",
+    "arm": "adam_1e-4",
+    "archives": [
+      {
+        "file": "seeds_data-seeds_stanified_model__adam_1e-4__part1.tar.gz",
+        "sha256": "2f312ff368317e156fc563b89fa2a9ebe8fe626ee632a885ea3cde0feae9718e",
+        "bytes": 1328625
+      },
+      {
+        "file": "seeds_data-seeds_stanified_model__adam_1e-4__part2.tar.gz",
+        "sha256": "2ca15d201ed6263a63e478acd00bedf2c7a3ce421bf9ececa510cbe7f5acaec3",
+        "bytes": 2048124
+      },
+      {
+        "file": "seeds_data-seeds_stanified_model__adam_1e-4__part3.tar.gz",
+        "sha256": "4c5aa58864c18e61605b37ffa918d085b686aeb2672750279d2e7a249c436f12",
+        "bytes": 2040284
+      }
+    ],
+    "duplicates": [
+      {
+        "omitted": "seeds_data-seeds_stanified_model/adam_1e-4/seed0-progress.json",
+        "identical_to": "seeds_data-seeds_stanified_model/adam_1e-4/1000-seed0-trajectory.json",
+        "sha256": "bb0e4f68061c3d6f608354758e410b0e4cbaa31aec63bdc34afab9baf54e3d73"
+      },
+      {
+        "omitted": "seeds_data-seeds_stanified_model/adam_1e-4/seed1-progress.json",
+        "identical_to": "seeds_data-seeds_stanified_model/adam_1e-4/1000-seed1-trajectory.json",
+        "sha256": "6fe7e325af39c39a90f3c123b8c1beb81064acaeda2fabff21e3371e21c0c9e3"
+      },
+      {
+        "omitted": "seeds_data-seeds_stanified_model/adam_1e-4/seed2-progress.json",
+        "identical_to": "seeds_data-seeds_stanified_model/adam_1e-4/1000-seed2-trajectory.json",
+        "sha256": "bd8d06014d2c17ee15b75cfefb23f3d780bd74a317415a418fc21657843ddd7e"
+      },
+      {
+        "omitted": "seeds_data-seeds_stanified_model/adam_1e-4/seed3-progress.json",
+        "identical_to": "seeds_data-seeds_stanified_model/adam_1e-4/1000-seed3-trajectory.json",
+        "sha256": "00d45cc2e630c2295454b82eada782d94abedcfe7a1a333e7ce42eb2d4e9332c"
+      }
+    ],
+    "archived_files": 13
+  },
+  {
+    "id": "nes1996-nes",
+    "arm": "adam_1e-3",
+    "archives": [
+      {
+        "file": "nes1996-nes__adam_1e-3.tar.gz",
+        "sha256": "3ec31106d5702362327d01d7af1c2d1022af93ca10d1e37b3badcf216016ac42",
+        "bytes": 2316565
+      }
+    ],
+    "duplicates": [
+      {
+        "omitted": "nes1996-nes/adam_1e-3/seed0-progress.json",
+        "identical_to": "nes1996-nes/adam_1e-3/1000-seed0-trajectory.json",
+        "sha256": "67a899e93fea858b64f665e3afe102b8a1a35d7749623de96afecec91fcfcc02"
+      },
+      {
+        "omitted": "nes1996-nes/adam_1e-3/seed1-progress.json",
+        "identical_to": "nes1996-nes/adam_1e-3/1000-seed1-trajectory.json",
+        "sha256": "a1d2c7ce9aff8120423c56a41ea7ec1e506f809ca16d16ba8363df1f13860235"
+      },
+      {
+        "omitted": "nes1996-nes/adam_1e-3/seed2-progress.json",
+        "identical_to": "nes1996-nes/adam_1e-3/1000-seed2-trajectory.json",
+        "sha256": "36b04442babf6782ba5b7f78a5ea89b76be3b699ac8994766cdca4e79661d9bf"
+      },
+      {
+        "omitted": "nes1996-nes/adam_1e-3/seed3-progress.json",
+        "identical_to": "nes1996-nes/adam_1e-3/1000-seed3-trajectory.json",
+        "sha256": "c0ab85122a6fabfeed70b0216dd3b57c6d179e534e64328ed60a7737ffee149a"
+      }
+    ],
+    "archived_files": 13
+  },
+  {
+    "id": "nes1996-nes",
+    "arm": "adam_1e-4",
+    "archives": [
+      {
+        "file": "nes1996-nes__adam_1e-4.tar.gz",
+        "sha256": "a4f3c1048af1d459bed8a86705b9e488923660053ceb049d1b9d607f7f5d1409",
+        "bytes": 2282779
+      }
+    ],
+    "duplicates": [
+      {
+        "omitted": "nes1996-nes/adam_1e-4/seed0-progress.json",
+        "identical_to": "nes1996-nes/adam_1e-4/1000-seed0-trajectory.json",
+        "sha256": "5dcdc770102468539384d1f311a776b24a6b225e3969343e484efc5f6e19ffcb"
+      },
+      {
+        "omitted": "nes1996-nes/adam_1e-4/seed1-progress.json",
+        "identical_to": "nes1996-nes/adam_1e-4/1000-seed1-trajectory.json",
+        "sha256": "fa9057efe0ce490b71b0337130e2dc24a749362f6c4e9bd1d95719c8deb0f251"
+      },
+      {
+        "omitted": "nes1996-nes/adam_1e-4/seed2-progress.json",
+        "identical_to": "nes1996-nes/adam_1e-4/1000-seed2-trajectory.json",
+        "sha256": "9946ddf71a535432de5ba8c273c47d9cbc97e52e51086fb01df34a2c267da45b"
+      },
+      {
+        "omitted": "nes1996-nes/adam_1e-4/seed3-progress.json",
+        "identical_to": "nes1996-nes/adam_1e-4/1000-seed3-trajectory.json",
+        "sha256": "3a0cb2de22ecf3facd0bddfc297d59294010384e14b20d4fee6af623c20ab1c8"
+      }
+    ],
+    "archived_files": 13
+  },
+  {
+    "id": "kilpisjarvi_mod-kilpisjarvi",
+    "arm": "adam_1e-3",
+    "archives": [
+      {
+        "file": "kilpisjarvi_mod-kilpisjarvi__adam_1e-3.tar.gz",
+        "sha256": "411225315a21af16a111e658e943637433c7bd5b67695954a8e5ceeb7bd8efff",
+        "bytes": 917670
+      }
+    ],
+    "duplicates": [
+      {
+        "omitted": "kilpisjarvi_mod-kilpisjarvi/adam_1e-3/seed0-progress.json",
+        "identical_to": "kilpisjarvi_mod-kilpisjarvi/adam_1e-3/1000-seed0-trajectory.json",
+        "sha256": "22127d23bd1ed973d3fe3016e7c225060081e2c03744e1a9a00216e8e9ecc36e"
+      },
+      {
+        "omitted": "kilpisjarvi_mod-kilpisjarvi/adam_1e-3/seed1-progress.json",
+        "identical_to": "kilpisjarvi_mod-kilpisjarvi/adam_1e-3/1000-seed1-trajectory.json",
+        "sha256": "822b56ed46a60b1b415fe213ba36262cfe8ed4b66141b9084fa901fd13f85aad"
+      },
+      {
+        "omitted": "kilpisjarvi_mod-kilpisjarvi/adam_1e-3/seed2-progress.json",
+        "identical_to": "kilpisjarvi_mod-kilpisjarvi/adam_1e-3/1000-seed2-trajectory.json",
+        "sha256": "e556720f926e7e2c56916cfe593b9e34fea07f830f92c721858439943cc7bb4b"
+      },
+      {
+        "omitted": "kilpisjarvi_mod-kilpisjarvi/adam_1e-3/seed3-progress.json",
+        "identical_to": "kilpisjarvi_mod-kilpisjarvi/adam_1e-3/1000-seed3-trajectory.json",
+        "sha256": "cb428de9aa237db607593648e8f6aacd10e9c283e98906f2fd8f6f277506b19c"
+      }
+    ],
+    "archived_files": 13
+  },
+  {
+    "id": "kilpisjarvi_mod-kilpisjarvi",
+    "arm": "adam_1e-4",
+    "archives": [
+      {
+        "file": "kilpisjarvi_mod-kilpisjarvi__adam_1e-4.tar.gz",
+        "sha256": "29845bbd616e76c2540f16e9609577213c8c3546dc2260b7835baba88c170a53",
+        "bytes": 909621
+      }
+    ],
+    "duplicates": [
+      {
+        "omitted": "kilpisjarvi_mod-kilpisjarvi/adam_1e-4/seed0-progress.json",
+        "identical_to": "kilpisjarvi_mod-kilpisjarvi/adam_1e-4/1000-seed0-trajectory.json",
+        "sha256": "6d31bed763534f98adfc0f23bbbd5971b8d083b328eb65f03898bd2b4694c979"
+      },
+      {
+        "omitted": "kilpisjarvi_mod-kilpisjarvi/adam_1e-4/seed1-progress.json",
+        "identical_to": "kilpisjarvi_mod-kilpisjarvi/adam_1e-4/1000-seed1-trajectory.json",
+        "sha256": "b26d8a7ac6ab25e403614bfcf1af07f9398e42be81e4f5371cd2920e5e4c77f3"
+      },
+      {
+        "omitted": "kilpisjarvi_mod-kilpisjarvi/adam_1e-4/seed2-progress.json",
+        "identical_to": "kilpisjarvi_mod-kilpisjarvi/adam_1e-4/1000-seed2-trajectory.json",
+        "sha256": "b1dadbb34e2db89a7b28bb40b75727479914ef86659f9aaa9444706a72f191b0"
+      },
+      {
+        "omitted": "kilpisjarvi_mod-kilpisjarvi/adam_1e-4/seed3-progress.json",
+        "identical_to": "kilpisjarvi_mod-kilpisjarvi/adam_1e-4/1000-seed3-trajectory.json",
+        "sha256": "1b474a4201e3f8a9868ef7e197233492896f7f83646e0465c5b5515902b934b9"
+      }
+    ],
+    "archived_files": 13
+  }
+]

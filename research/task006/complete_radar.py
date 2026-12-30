@@ -76,7 +76,7 @@ def render(source, dest, title="MFVI · Complete VDP profiles only"):
         ax.set_visible(False)
     fig.suptitle(title, y=.98, fontsize=18,
                  fontweight="semibold")
-    fig.text(.5, .935, f"{len(valid)} of {len(rows)} planned checkpoints eligible; "
+    fig.text(.5, .90 if n <= cols else .935, f"{len(valid)} of {len(rows)} planned checkpoints eligible; "
              "all other rows remain in the full results table.",
              ha="center", fontsize=11)
     handles = [plt.Line2D([0], [0], color=c, lw=2, marker="o",
@@ -87,7 +87,7 @@ def render(source, dest, title="MFVI · Complete VDP profiles only"):
     fig.text(.5, .015, "Illustrative monotone transforms — not calibrated severity; "
              "completeness does not establish convergence.",
              ha="center", fontsize=10)
-    fig.subplots_adjust(left=.1, right=.9, bottom=.13, top=.78, wspace=.52, hspace=.57)
+    fig.subplots_adjust(left=.1, right=.9, bottom=.13, top=.73 if n <= cols else .78, wspace=.52, hspace=.57)
     fig.savefig(dest, bbox_inches="tight")
     plt.close(fig)
     print(f"Rendered {len(valid)}/{len(rows)} eligible checkpoints in {n} panels.")
