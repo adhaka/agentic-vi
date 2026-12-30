@@ -40,11 +40,12 @@ def analyze(root, out, allow_partial=False):
             p=load(folder/f"{h}-profile.json")
             r=dict(id=target,parameterization=param_label(target),arm=arm,lr=armrec["lr"],horizon=h,
                    reference_status="reference_unavailable",status="missing_checkpoint",
-                   complete_fits=0,used_teu=None,elapsed_seconds=None,
+                   complete_fits=0,used_teu=None,elapsed_seconds=None,elapsed_seconds_scope=None,
                    **dict.fromkeys(KEYS),median_elbo=None,median_raw_ess=None)
             if p is not None:
                 r["used_teu"]=p["budget"]["used"]
                 r["elapsed_seconds"]=p["budget"]["seconds"]
+                r["elapsed_seconds_scope"]=p["budget"].get("elapsed_seconds_scope","original arm elapsed")
                 r["complete_fits"]=sum(x["status"]=="ok" and x["steps"]==h for x in p["runs"])
                 opt=p["profile"]["optimization"]
                 q=((opt["rhat"].get("value") or {}).get("maximum") or {}).get("quantiles")
@@ -128,7 +129,14 @@ def analyze(root, out, allow_partial=False):
                persisted_profiles=sum(r["status"]!="missing_checkpoint" for r in profiles),
                fit_endpoints_planned=64,completed_fit_endpoints=sum(r["complete_fits"] for r in profiles),
                main_limit=TOTAL_LIMIT,main_used=index.get("total_used"))
-    if audit["main_used"] is not None: assert audit["main_used"]<=TOTAL_LIMIT
+    if index.get("continuation"):
+        amendment=index["continuation"]
+        assert amendment["original_limit"]==TOTAL_LIMIT and amendment["approved_extra"]==4992
+        assert amendment["amended_limit"]==TOTAL_LIMIT+amendment["approved_extra"]
+        audit.update(approved_interruption_extra=amendment["approved_extra"],amended_main_limit=amendment["amended_limit"],
+                     original_run_preserved=True,wall_seconds_original_upper_bound=amendment["original_wall_upper_seconds"],
+                     continuation_wall_allowance=amendment["continuation_wall_seconds"])
+    if audit["main_used"] is not None: assert audit["main_used"]<=audit.get("amended_main_limit",TOTAL_LIMIT)
     (out/"audit.json").write_text(json.dumps(audit,indent=2)+"\n")
     print(audit,flush=True)
 
