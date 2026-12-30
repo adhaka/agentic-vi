@@ -4,8 +4,8 @@
 \usepackage{lmodern,amsmath,amssymb,booktabs,array,graphicx,xcolor,tikz,fancyhdr,hyperref,microtype}
 \definecolor{ink}{HTML}{19334A}
 \definecolor{muted}{HTML}{536477}
-\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Agentic and Automated Black-Box Variational Inference},pdfsubject={Working report v0.1.2, Tasks 001--003 and proposed Task 005 benchmark}}
-\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{muted}{AGENTIC VI / RESEARCH WORKING REPORT}}\rhead{\small\textcolor{muted}{v0.1.2}}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Agentic and Automated Black-Box Variational Inference},pdfsubject={Working report v0.1.3, Tasks 001--003 and proposed Task 005 benchmark}}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{muted}{AGENTIC VI / RESEARCH WORKING REPORT}}\rhead{\small\textcolor{muted}{v0.1.3}}
 \lfoot{\small\textcolor{muted}{Evidence through 27 November 2026}}\rfoot{\small\textcolor{muted}{\thepage}}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
 \setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
@@ -18,7 +18,7 @@
 \newcommand{\source}[1]{\par\smallskip{\footnotesize\textcolor{muted}{Source: #1}}\par}
 \begin{document}
 \thispagestyle{fancy}
-{\small\bfseries\textcolor{muted}{WORKING REPORT \enspace / \enspace VERSION 0.1.2 \enspace / \enspace TASKS 001--003}}\\[4pt]
+{\small\bfseries\textcolor{muted}{WORKING REPORT \enspace / \enspace VERSION 0.1.3 \enspace / \enspace TASKS 001--003}}\\[4pt]
 {\huge\bfseries\textcolor{ink}{Agentic and Automated Black-Box\\Variational Inference}}\\[4pt]
 {\large\bfseries Towards a Diagnostic-Driven, Budget-Constrained Bayesian Workflow}\par
 \vspace{2mm}\hrule\vspace{3mm}
@@ -51,7 +51,7 @@ L(\phi)&=\E_\epsilon[\ell(x)]+\sum_i a_i+\tfrac d2(1+\log 2\pi)=\log Z-\KL(q_\ph
 \end{align*}
 Four dispersed starts use separate initialization and training random streams; diagnostic samples are independent of training. Task 002/003 use float64, constant-rate Adam ($0.03$), 64 draws/update, and a log-scale clamp $[-12,8]$. Horizons are 250, 500, 1,000 and 3,000 updates; histories are paired across horizons. A common-start control isolates stochastic-gradient variability.
 
-\textbf{Structured profile.} The five elements are groups of measurements, not calibrated scalars:
+\textbf{Structured profile.} The five frozen groups (Appendix B) are not calibrated scalars:
 \[\widehat{\mathbf C}=(C_{\rm opt},C_{\rm dep},C_{\rm tail},C_{\rm geom},C_{\rm mode}).\]
 \begin{center}\small
 \begin{tabular}{p{22mm}p{67mm}p{66mm}}
@@ -210,4 +210,55 @@ The Kilpisj\"arvi temperature predictors were modified in the published dataset 
 
 \textbf{Planned probe.} Retain VDP v0.1, four independent MFVI starts, reverse KL, Adam and full-data target evaluations; profile at 250 and 1,000 updates with paired training histories. Produce the radar plots and preserve raw diagnostic values, uncertainty, missingness and costs. Reference draws are evaluator-only and do not enter inference or initialization. Confirm Stan/BridgeStan versions, target and derivative availability, coordinate mappings, and metering (including any extra derivative calls), and freeze the budget before execution. The benchmark selection does not authorize an optimizer sweep or a change to the diagnostic specification.
 \source{\href{https://github.com/stan-dev/posteriordb/tree/1.0.0/posterior_database/posteriors}{posteriorDB 1.0.0 posterior metadata}; \href{https://github.com/stan-dev/posteriordb/tree/1.0.0/posterior_database/reference_posteriors/draws/info}{reference-draw metadata}.}
+\newpage
+\sectiontitle{APPENDIX / B}{Diagnostic definitions and interpretation}
+\textbf{Notation.} At a frozen MFVI endpoint let $x=m+B\epsilon$, $B=D^{1/2}$, $\epsilon\sim\mathcal N(0,I)$, $g=\nabla\ell$, and $A=-B\nabla^2\ell B$. Define the total, off-diagonal and varying curvature energies
+\[
+F_A=\E_q\|A\|_F^2,\quad O=\E_q\|A-\diag A\|_F^2,\quad
+V=\E_q\|A-\E_q A\|_F^2.
+\]
+For the exploratory score measures let $r(\epsilon)=Bg(x)+\epsilon$, $F=\E\|r\|^2$, $T=\|\E r\|^2+\|\E(\epsilon\odot r)\|^2$, and $R=F-T$. Expectations are under the fitted approximation, not the unknown target.
+
+{\small\textbf{Table B.1.} Frozen VDP v0.1 components, exploratory extensions and an independent comparison criterion. All measurements use unnormalized target access only.}\par
+\begingroup\footnotesize\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{23mm}>{\raggedright\arraybackslash}p{49mm}>{\raggedright\arraybackslash}p{47mm}>{\raggedright\arraybackslash}p{42mm}@{}}
+\toprule
+Diagnostic / status & Definition & Diagnostic measurements & Purpose \\\midrule
+Optimization $C_{\rm opt}$ (frozen) &
+$\hat R=\sqrt{[(n-1)W/n+B_R/n]/W}$; independent ELBO gradient $(Bg,1+\epsilon\odot Bg)$ &
+Classical and rank/folded split $\hat R$, drift, standardized gradient RMS and coordinate SEs, clamp flags &
+Detect incomplete or unstable optimization. Iterates are not posterior samples. \\
+Dependence $C_{\rm dep}$ (frozen) &
+$\sqrt{O/F_A}$ &
+Matrix-free off-diagonal curvature energy ratio; bootstrap sensitivity &
+Detect local coordinate coupling; not marginal correlation. \\
+Tail/coverage $C_{\rm tail}$ (frozen) &
+$w_i\propto\exp\{\ell(x_i)-\log q(x_i)\}$, $\sum_i w_i=1$; $\mathrm{ESS}=1/\sum_i w_i^2$; $\hat k$ fitted Pareto shape &
+Pareto $\hat k$, raw and smoothed ESS, maximum weight &
+Warn about importance-weight instability and coverage failure; remote modes may be missed. \\
+Geometry $C_{\rm geom}$ (frozen) &
+$\sqrt{V/F_A}$; directional curvature $z^\top A(x)z$ &
+Matrix-free curvature variation ratio, directional curvature summaries, bootstrap sensitivity &
+Detect changing local stiffness and negative curvature; motivate reparameterization. \\
+Endpoint disagreement $C_{\rm mode}$ (frozen) &
+$J_{ab}=\tfrac12[\KL(q_a\|q_b)+\KL(q_b\|q_a)]$ &
+Six pairwise distances across four starts, joint and per dimension, max/median; within-run stability, ELBO &
+Detect distinct fitted solutions, not proof of posterior multimodality. \\\midrule
+Fisher score (Task 004, exploratory) &
+$F/d,\ T/d,\ R/d$ using the standardized score residual above &
+Total, stationarity and residual energies; bias-corrected estimates and Monte Carlo uncertainty &
+Separate evidence of nonstationarity from remaining score mismatch; not an exact KL gap or floor. \\
+Kernel Stein discrepancy (KSD; proposed, untested) &
+$\E_{\epsilon,\epsilon'}[k(\epsilon,\epsilon')r(\epsilon)^\top r(\epsilon')]/d$ under Stein regularity; e.g.\ IMQ $k=(1+\|\epsilon-\epsilon'\|^2/d)^{-1/2}$ &
+Signed unbiased U-statistic for a proposed fixed kernel; uncertainty and gradient cost; $O(G^2d)$ work for $G$ draws &
+Check score-based global fit on sampled support; no universal cutoff or guarantee against missed modes. \\
+ELBO (comparator, not VDP) &
+$L=\E_q[\ell(x)-\log q(x)]$ &
+Independent Monte Carlo estimate and standard error &
+Compare fits to the same target; test incremental value of VDP. \\\bottomrule
+\end{tabular}
+\endgroup
+
+\textbf{Timing and status.} Evaluate fit-level quantities using fresh draws at each frozen endpoint; $\hat R$ and drift summarize prior optimizer iterates, and endpoint disagreement combines the four runs. Undefined quantities are flagged, not replaced with zero. Fisher (Task 004) and KSD (\href{https://proceedings.mlr.press/v48/liub16.html}{Liu, Lee and Jordan, 2016}; \href{https://proceedings.mlr.press/v70/gorham17a.html}{Gorham and Mackey, 2017}) are not part of the frozen five-component profile or proposed Task 005 protocol. For KSD, the finite-sample squared-discrepancy estimate can be negative, and the proposed coordinate/kernel convention requires validation. All added target calls would be metered.
+\source{\href{https://github.com/adhaka/agentic-vi/blob/main/VDP.md}{VDP v0.1}; \href{https://github.com/adhaka/agentic-vi/blob/research/004-fisher-diagnostics/research/task004/REPORT.md}{Task 004 exploratory report}.}
 \end{document}
