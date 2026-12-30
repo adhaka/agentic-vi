@@ -4,8 +4,8 @@
 \usepackage{lmodern,amsmath,amssymb,booktabs,array,graphicx,xcolor,tikz,fancyhdr,hyperref,microtype}
 \definecolor{ink}{HTML}{19334A}
 \definecolor{muted}{HTML}{536477}
-\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Agentic and Automated Black-Box Variational Inference},pdfsubject={Working report v0.1.3, Tasks 001--003 and proposed Task 005 benchmark}}
-\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{muted}{AGENTIC VI / RESEARCH WORKING REPORT}}\rhead{\small\textcolor{muted}{v0.1.3}}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Agentic and Automated Black-Box Variational Inference},pdfsubject={Working report v0.1.4, Tasks 001--003 and proposed Task 005 benchmark}}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{muted}{AGENTIC VI / RESEARCH WORKING REPORT}}\rhead{\small\textcolor{muted}{v0.1.4}}
 \lfoot{\small\textcolor{muted}{Evidence through 27 November 2026}}\rfoot{\small\textcolor{muted}{\thepage}}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
 \setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
@@ -18,11 +18,11 @@
 \newcommand{\source}[1]{\par\smallskip{\footnotesize\textcolor{muted}{Source: #1}}\par}
 \begin{document}
 \thispagestyle{fancy}
-{\small\bfseries\textcolor{muted}{WORKING REPORT \enspace / \enspace VERSION 0.1.3 \enspace / \enspace TASKS 001--003}}\\[4pt]
+{\small\bfseries\textcolor{muted}{WORKING REPORT \enspace / \enspace VERSION 0.1.4 \enspace / \enspace TASKS 001--003}}\\[4pt]
 {\huge\bfseries\textcolor{ink}{Agentic and Automated Black-Box\\Variational Inference}}\\[4pt]
 {\large\bfseries Towards a Diagnostic-Driven, Budget-Constrained Bayesian Workflow}\par
 \vspace{2mm}\hrule\vspace{3mm}
-\textbf{Abstract.} We investigate whether inexpensive mean-field variational inference (MFVI) can serve as a probe of inference difficulty, using only an unnormalized posterior density and its derivatives. A Variational Difficulty Profile (VDP) collects evidence about optimization, dependence, tail coverage, changing curvature and distinct fitted solutions from four independent MFVI runs. A protected computational budget accounts for all target evaluations. On Gaussian controls, the profile distinguishes several signs of incomplete optimization from persistent mean-field error. On the ten-dimensional Eight Schools posterior, the diagnostics favor non-centering at early matched budgets, consistent with independent quadrature-based posterior evaluation. These are controlled proof-of-concept results, not a calibrated decision policy or a general reliability guarantee.
+\textbf{Abstract.} We investigate whether inexpensive mean-field variational inference (MFVI) can serve as a probe of inference difficulty, using only an unnormalized posterior density and its derivatives. A Posterior Difficulty Profile (PDP) collects evidence about optimization, dependence, tail coverage, changing curvature and distinct fitted solutions from four independent MFVI runs. A protected computational budget accounts for all target evaluations. On Gaussian controls, the profile distinguishes several signs of incomplete optimization from persistent mean-field error. On the ten-dimensional Eight Schools posterior, the diagnostics favor non-centering at early matched budgets, consistent with independent quadrature-based posterior evaluation. These are controlled proof-of-concept results, not a calibrated decision policy or a general reliability guarantee.
 
 \section*{1. Research objective and scope}
 Bayesian workflow \cite{gelman20} emphasizes iterative fitting, diagnosis and refinement. We aim to automate its computational inference component for a fixed posterior under a hard budget, not model construction or scientific criticism. Potential interventions include optimizer, family, divergence and parameterization choices (cf.\ \cite{gorinova20}). The present scope is MFVI, reverse KL, Adam and a fixed diagnostic portfolio. Motivated by robust and high-dimensional VI \cite{dhaka20,dhaka21}, we ask whether cheap diagnostics reveal \emph{why} inference is difficult. A large-scale optimizer study motivates a strong portfolio baseline \cite{campbell26}; default software can yield biased summaries even on simple targets \cite{andersen26}. Reliability takes precedence over efficiency.
@@ -36,14 +36,14 @@ The inference algorithm receives dimension, an initialization policy and metered
 \begin{tabular}{p{17mm}p{61mm}p{77mm}}
 \toprule Task & Scientific role & Status / evidence \\\midrule
 001 & Analytical Gaussian baseline & 45 fits on nine fixed Gaussian targets \\
-002 & Implement and validate VDP v0.1 & 39 profiles, 156 fits; Gaussian controls \\
+002 & Implement and validate PDP v0.1 & 39 profiles, 156 fits; Gaussian controls \\
 003 & Test parameterization and changing geometry & Eight Schools, 8 profiles, 32 fits \\\bottomrule
 \end{tabular}
 \end{center}
-This editorial revision of the 27 November 2026 report preserves the numerical findings from archived reports and per-fit results, not newly rerun experiments. All claims are conditional on the tested targets, settings and coordinates. No autonomous discovery loop or calibrated difficulty score has yet been validated.
-\source{\href{https://github.com/adhaka/agentic-vi/tree/research/003-eight-schools}{Agentic VI repository, Task 003 research branch}; \href{https://github.com/adhaka/agentic-vi/blob/main/VDP.md}{VDP v0.1 specification}.}
+PDP was previously called VDP; only its name has changed. This editorial revision of the 27 November 2026 report preserves the numerical findings from archived reports and per-fit results, not newly rerun experiments. All claims are conditional on the tested targets, settings and coordinates. No autonomous discovery loop or calibrated difficulty score has yet been validated.
+\source{\href{https://github.com/adhaka/agentic-vi/tree/research/003-eight-schools}{Agentic VI repository, Task 003 research branch}; \href{https://github.com/adhaka/agentic-vi/blob/main/VDP.md}{PDP v0.1 specification}.}
 \newpage
-\sectiontitle{METHODS / 02}{The variational probe and VDP}
+\sectiontitle{METHODS / 02}{The variational probe and PDP}
 \textbf{MFVI.} Let $q_\phi=\mathcal N(m,D)$, $D=\diag(s^2)$, $a=\log s$, and $x=m+s\odot\epsilon$, $\epsilon\sim\mathcal N(0,I)$. The unnormalized ELBO and pathwise ascent gradients are
 \begin{align*}
 L(\phi)&=\E_\epsilon[\ell(x)]+\sum_i a_i+\tfrac d2(1+\log 2\pi)=\log Z-\KL(q_\phi\|p),\\
@@ -164,7 +164,7 @@ $\tau$ 95th percentile &9.842&7.667&7.373\\
 School mean MAE &--&2.368&0.381\\
 School SD MAE &--&0.589&0.322\\\bottomrule\end{tabular}
 \end{center}
-The centered scale upper quantile is slightly closer to the reference. Between 500 and 3,000 updates NCP maximum $\hat R$ drops from 2.38 to 1.07 while median KL rises from 0.307 to 0.323. In one final paired run, CP has better importance ESS and $\hat k$ but worse joint KL (2.182 versus 0.327). Across all 16 comparisons, independent MC ELBO also favors NCP in 16, curvature variation in 15, ESS in 15 and $\hat k$ in 14. A key open question is the incremental value of VDP beyond the ELBO, which already ranks these fits well.
+The centered scale upper quantile is slightly closer to the reference. Between 500 and 3,000 updates NCP maximum $\hat R$ drops from 2.38 to 1.07 while median KL rises from 0.307 to 0.323. In one final paired run, CP has better importance ESS and $\hat k$ but worse joint KL (2.182 versus 0.327). Across all 16 comparisons, independent MC ELBO also favors NCP in 16, curvature variation in 15, ESS in 15 and $\hat k$ in 14. A key open question is the incremental value of PDP beyond the ELBO, which already ranks these fits well.
 
 \textbf{Computational record and evidence limits.} Task 001 used 17.28 million training draws (historical accounting); Task 002 used 22,446,080 TEU in the main study plus 5,648 smoke TEU; Task 003 used 4,925,440 TEU, including 2,477,056 values, 2,444,288 gradients and 4,096 HVPs. Task 003 reported 21 passing tests, no denied or failed calls and 19.81 s inference driver time after imports on one CPU thread. These records were not independently reproduced here. Task 002's analytic Gaussian provider is not a timing comparator for PyTorch autodiff. Gaussians have one instance per cell; Eight Schools has one dataset and prior, so across-instance reliability is unknown. Local samples may miss remote modes; bootstrap ranges are uncalibrated. The historical rotated covariance generator used rank-deficient sine inputs; archived realized matrices preserve reproducibility. Extreme finite inputs may still require numerical safeguards.
 
@@ -186,7 +186,7 @@ The centered scale upper quantile is slightly closer to the reference. Between 5
 \newpage
 \appendix
 \sectiontitle{APPENDIX / A}{Proposed posteriorDB benchmark suite}
-\textbf{Task 005: VDP Diagnostic Atlas (planned).} Select ten posterior targets based on observed data, spanning different models and unconstrained dimensions. We use \href{https://github.com/stan-dev/posteriordb/tree/1.0.0}{posteriorDB release 1.0.0} \cite{magnusson25} and follow the reproducibility and computational-accounting motivation of the large-scale VI optimizer benchmark \cite{campbell26}. The selections below are proposed targets, not fitted results.
+\textbf{Task 005: PDP Diagnostic Atlas (planned).} Select ten posterior targets based on observed data, spanning different models and unconstrained dimensions. We use \href{https://github.com/stan-dev/posteriordb/tree/1.0.0}{posteriorDB release 1.0.0} \cite{magnusson25} and follow the reproducibility and computational-accounting motivation of the large-scale VI optimizer benchmark \cite{campbell26}. The selections below are proposed targets, not fitted results.
 
 {\small\textbf{Table A.1.} Selected posteriorDB data--model pairs. Dimension $d$ counts unconstrained parameters; Yes means the pinned release identifies reference posterior draws and reports passing reference quality checks.}\par
 \begin{center}\small
@@ -208,7 +208,7 @@ PosteriorDB identifier & $d$ & Model / data & Ref. draws \\\midrule
 \end{center}
 The Kilpisj\"arvi temperature predictors were modified in the published dataset to increase parameter correlation; the observations are real. The two basketball targets share a data source but differ in their dataset entries and emission models, so they should not be treated as independent application domains. The motorcycle experiment uses measured acceleration. The HMM dimensions account for the simplex constraints.
 
-\textbf{Planned probe.} Retain VDP v0.1, four independent MFVI starts, reverse KL, Adam and full-data target evaluations; profile at 250 and 1,000 updates with paired training histories. Produce the radar plots and preserve raw diagnostic values, uncertainty, missingness and costs. Reference draws are evaluator-only and do not enter inference or initialization. Confirm Stan/BridgeStan versions, target and derivative availability, coordinate mappings, and metering (including any extra derivative calls), and freeze the budget before execution. The benchmark selection does not authorize an optimizer sweep or a change to the diagnostic specification.
+\textbf{Planned probe.} Retain PDP v0.1, four independent MFVI starts, reverse KL, Adam and full-data target evaluations; profile at 250 and 1,000 updates with paired training histories. Produce the radar plots and preserve raw diagnostic values, uncertainty, missingness and costs. Reference draws are evaluator-only and do not enter inference or initialization. Confirm Stan/BridgeStan versions, target and derivative availability, coordinate mappings, and metering (including any extra derivative calls), and freeze the budget before execution. The benchmark selection does not authorize an optimizer sweep or a change to the diagnostic specification.
 \source{\href{https://github.com/stan-dev/posteriordb/tree/1.0.0/posterior_database/posteriors}{posteriorDB 1.0.0 posterior metadata}; \href{https://github.com/stan-dev/posteriordb/tree/1.0.0/posterior_database/reference_posteriors/draws/info}{reference-draw metadata}.}
 \newpage
 \sectiontitle{APPENDIX / B}{Diagnostic definitions and interpretation}
@@ -219,7 +219,7 @@ V=\E_q\|A-\E_q A\|_F^2.
 \]
 For the exploratory score measures let $r(\epsilon)=Bg(x)+\epsilon$, $F=\E\|r\|^2$, $T=\|\E r\|^2+\|\E(\epsilon\odot r)\|^2$, and $R=F-T$. Expectations are under the fitted approximation, not the unknown target.
 
-{\small\textbf{Table B.1.} Frozen VDP v0.1 components, exploratory extensions and an independent comparison criterion. All measurements use unnormalized target access only.}\par
+{\small\textbf{Table B.1.} Frozen PDP v0.1 components, exploratory extensions and an independent comparison criterion. All measurements use unnormalized target access only.}\par
 \begingroup\footnotesize\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.2}
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{23mm}>{\raggedright\arraybackslash}p{49mm}>{\raggedright\arraybackslash}p{47mm}>{\raggedright\arraybackslash}p{42mm}@{}}
 \toprule
@@ -252,13 +252,13 @@ Kernel Stein discrepancy (KSD; proposed, untested) &
 $\E_{\epsilon,\epsilon'}[k(\epsilon,\epsilon')r(\epsilon)^\top r(\epsilon')]/d$ under Stein regularity; e.g.\ IMQ $k=(1+\|\epsilon-\epsilon'\|^2/d)^{-1/2}$ &
 Signed unbiased U-statistic for a proposed fixed kernel; uncertainty and gradient cost; $O(G^2d)$ work for $G$ draws &
 Check score-based global fit on sampled support; no universal cutoff or guarantee against missed modes. \\
-ELBO (comparator, not VDP) &
+ELBO (comparator, not PDP) &
 $L=\E_q[\ell(x)-\log q(x)]$ &
 Independent Monte Carlo estimate and standard error &
-Compare fits to the same target; test incremental value of VDP. \\\bottomrule
+Compare fits to the same target; test incremental value of PDP. \\\bottomrule
 \end{tabular}
 \endgroup
 
 \textbf{Timing and status.} Evaluate fit-level quantities using fresh draws at each frozen endpoint; $\hat R$ and drift summarize prior optimizer iterates, and endpoint disagreement combines the four runs. Undefined quantities are flagged, not replaced with zero. Fisher (Task 004) and KSD (\href{https://proceedings.mlr.press/v48/liub16.html}{Liu, Lee and Jordan, 2016}; \href{https://proceedings.mlr.press/v70/gorham17a.html}{Gorham and Mackey, 2017}) are not part of the frozen five-component profile or proposed Task 005 protocol. For KSD, the finite-sample squared-discrepancy estimate can be negative, and the proposed coordinate/kernel convention requires validation. All added target calls would be metered.
-\source{\href{https://github.com/adhaka/agentic-vi/blob/main/VDP.md}{VDP v0.1}; \href{https://github.com/adhaka/agentic-vi/blob/research/004-fisher-diagnostics/research/task004/REPORT.md}{Task 004 exploratory report}.}
+\source{\href{https://github.com/adhaka/agentic-vi/blob/main/VDP.md}{PDP v0.1}; \href{https://github.com/adhaka/agentic-vi/blob/research/004-fisher-diagnostics/research/task004/REPORT.md}{Task 004 exploratory report}.}
 \end{document}

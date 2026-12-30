@@ -1,0 +1,37 @@
+test_conditionals (test_eight_schools.SchoolsTests.test_conditionals) ... ok
+test_fit_evaluator_independent_integral (test_eight_schools.SchoolsTests.test_fit_evaluator_independent_integral) ... ok
+test_normalization_jacobian_and_derivatives (test_eight_schools.SchoolsTests.test_normalization_jacobian_and_derivatives) ... ok
+test_quadrature (test_eight_schools.SchoolsTests.test_quadrature) ... ok
+test_bivariate_optimum_and_perturbation (test_gaussian.GaussianValidation.test_bivariate_optimum_and_perturbation) ... ok
+test_independent_exact_recovery (test_gaussian.GaussianValidation.test_independent_exact_recovery) ... ok
+test_runner_evaluates_post_update_distribution (test_gaussian.GaussianValidation.test_runner_evaluates_post_update_distribution) ... ok
+test_target_density_and_spd (test_gaussian.GaussianValidation.test_target_density_and_spd) ... ok
+test_charge_failed_batch (test_task005.TestAtlas.test_charge_failed_batch) ... ok
+test_no_reallocation (test_task005.TestAtlas.test_no_reallocation) ... ok
+test_schedule_and_native_counts (test_task005.TestAtlas.test_schedule_and_native_counts) ... ok
+test_exact_optimizer_prefix_and_endpoint_diagnostics (test_task005.TestCheckpoint.test_exact_optimizer_prefix_and_endpoint_diagnostics) ... ok
+test_reference_order_and_names (test_task005.TestReferenceMapping.test_reference_order_and_names) ... ok
+test_budget (test_task006.Task006Tests.test_budget) ... ok
+test_classifier (test_task006.Task006Tests.test_classifier) ... ok
+test_initial_rng_isolation_and_paired_start (test_task006.Task006Tests.test_initial_rng_isolation_and_paired_start) ... ok
+test_interrupted_reservation (test_task006.Task006Tests.test_interrupted_reservation) ... ok
+test_optional_reference (test_task006.Task006Tests.test_optional_reference) ... ok
+test_plot_missingness (test_task006.Task006Tests.test_plot_missingness) ... ok
+test_curvature_references (test_vdp.DiagnosticTests.test_curvature_references) ... ok
+test_drift_and_pairwise (test_vdp.DiagnosticTests.test_drift_and_pairwise) ... ok
+test_psis (test_vdp.DiagnosticTests.test_psis) ... ok
+test_reference_rhat (test_vdp.DiagnosticTests.test_reference_rhat) ... ok
+test_zero_indefinite_and_varying (test_vdp.DiagnosticTests.test_zero_indefinite_and_varying) ... ok
+test_oracle_and_matrix (test_vdp.InferenceTests.test_oracle_and_matrix) ... ok
+test_partial_failed_and_unsupported (test_vdp.InferenceTests.test_partial_failed_and_unsupported) ... ok
+test_pathwise_autodiff_and_clamp (test_vdp.InferenceTests.test_pathwise_autodiff_and_clamp) ... ok
+test_shifts_reproducibility_and_ledger (test_vdp.InferenceTests.test_shifts_reproducibility_and_ledger) ... ok
+test_concurrent_reservation (test_vdp.MeterTests.test_concurrent_reservation) ... ok
+test_matrix_free_autodiff_backend (test_vdp.MeterTests.test_matrix_free_autodiff_backend) ... ok
+test_primitive_counts_boundary_and_failures (test_vdp.MeterTests.test_primitive_counts_boundary_and_failures) ... ok
+test_training_denial_preserves_parameters (test_vdp.MeterTests.test_training_denial_preserves_parameters) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 6.148s
+
+OK
