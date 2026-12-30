@@ -1,6 +1,8 @@
-# Agentic VI — living research report
+# Agentic and Automated Black-Box Variational Inference
 
-Current version: **0.1 (27 November 2026)**, covering Tasks 001–003.
+*Towards a Diagnostic-Driven, Budget-Constrained Bayesian Workflow*
+
+Current version: **0.1.1 (editorial revision)**, covering Tasks 001–003, with experimental evidence retained from version 0.1 (27 November 2026).
 
 The authoritative editable report is [agentic_vi_report.tex](agentic_vi_report.tex). It is self-contained, including the TikZ radar chart, and needs no external figure files. Compile it with a standard TeX Live or MacTeX installation:
 
@@ -9,7 +11,7 @@ cd research/report
 latexmk -pdf agentic_vi_report.tex
 ```
 
-Alternatively, run `pdflatex agentic_vi_report.tex` twice. The resulting PDF is six pages in version 0.1. The compiled PDF is a derived artifact; source is tracked here.
+Alternatively, run `pdflatex agentic_vi_report.tex` twice. The revised source was compiled successfully to a six-page PDF. The compiled PDF is a derived artifact; source is tracked here.
 
 For additional references and their relevance to the research roadmap, see [literature notes](REFERENCES.md).
 

@@ -1,8 +1,14 @@
-# Agentic VI — starter research repository
+# Agentic and Automated Black-Box Variational Inference
 
-**Research scope:** autonomous discovery of complete VI algorithms  
+*Towards a Diagnostic-Driven, Budget-Constrained Bayesian Workflow*
+
+**Research scope:** diagnostic-driven, budget-constrained automation of variational inference  
 **Initial implementation:** mean-field Gaussian VI (MFVI), reverse-KL / ELBO training  
 **Language:** Python + PyTorch
+
+Inspired by [Bayesian Workflow](https://arxiv.org/abs/2011.01808) (Gelman et al., 2020), we aim to automate the computational inference part of an iterative fit–diagnose–refine process for a fixed posterior. The Variational Difficulty Profile (VDP) is intended to inform choices of optimizer, parameterization, variational family, divergence and stopping under a hard target-evaluation budget. [Automatic Reparameterisation of Probabilistic Programs](https://proceedings.mlr.press/v119/gorinova20a.html) (Gorinova et al., 2020) is a particularly relevant precedent for one such intervention. We do not seek to automate all statistical model construction, checking or scientific interpretation.
+
+The repository and Python package names remain `agentic-vi` and `agentic_vi`. See the [living research report](research/report/) and [literature notes](research/report/REFERENCES.md).
 
 ## 1. What this first milestone does
 
@@ -64,10 +70,7 @@ is unknown; the project will need a portfolio of diagnostics rather than exact K
 
 ## 5. Important scope limitation
 
-This is a **baseline scaffold**, not yet an autonomous discovery agent and not
-evidence of a new VI method. It intentionally starts with one target family,
-one variational family, one objective, and one optimizer. The next milestone is
-validation and benchmark expansion, not unrestricted automated search.
+Tasks 001–003 establish a baseline and a diagnostic probe, not a validated autonomous inference agent or evidence of a new VI algorithm. The initial benchmark uses a single variational family, divergence and optimizer. We will validate the usefulness of the diagnostics before expanding the intervention space; the scientific contribution is to be demonstrated, not assumed.
 
 ## Task 001 research baseline
 
