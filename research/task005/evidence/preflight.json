@@ -1,0 +1,1133 @@
+{
+  "status": "preflight_only",
+  "posteriorDB_commit": "5f3bdb64799058fd76bcab0d3fb42f7f4b8f309a",
+  "source_commit": "a2eb33537ebd95c361461cd1dd3f4a5bd4b39288",
+  "python": "3.12.16",
+  "numpy": "2.2.6",
+  "bridgestan": "2.6.2",
+  "stanc_sha256": "1e1da91ad6b0ea9d75fd656403836e91075563b86923ba3875ebff132263b63e",
+  "build_flags": [
+    "BRIDGESTAN_AD_HESSIAN=true",
+    "O=1",
+    "-j1"
+  ],
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "target_limit": 1024,
+  "overall_limit": 10240,
+  "results": [
+    {
+      "id": "kilpisjarvi_mod-kilpisjarvi",
+      "d": 3,
+      "status": "passed",
+      "manifest": {
+        "id": "kilpisjarvi_mod-kilpisjarvi",
+        "d": 3,
+        "paths": {
+          "posterior_metadata": "posteriors/kilpisjarvi_mod-kilpisjarvi.json",
+          "model": "models/stan/kilpisjarvi.stan",
+          "data_archive": "data/data/kilpisjarvi_mod.json.zip",
+          "reference_archive": "reference_posteriors/draws/draws/kilpisjarvi_mod-kilpisjarvi.json.zip",
+          "reference_info": "reference_posteriors/draws/info/kilpisjarvi_mod-kilpisjarvi.info.json"
+        },
+        "sha256": {
+          "posterior_metadata": "cfd1e924eca389d91dccff5b5a682e6ab254f49426746357b19c1519ee40bcae",
+          "model": "49c1f6d1d7a12595957549ffac0159496c7216037dd07e7ff345e088394aba0a",
+          "data_archive": "232e8c55bbe5c07b79b0b28c92917f71711c713579292a2f40a50bda279d968e",
+          "reference_archive": "a5bc7f19720bfaa073bc6ab16c837aa1ff921014bad09ea715494ed4723b9fad",
+          "reference_info": "c946945016e90c614ce7b0bb57b45736b3094ce5941db9272cad55071f32d23c",
+          "data_json": "d967c8eec8059f9784feb9bf425c2a6730dc7573da3f0b9ec8007fcdcaa85baa"
+        },
+        "reference_names": [
+          "alpha",
+          "beta",
+          "sigma"
+        ],
+        "reference_members": [
+          "kilpisjarvi_mod-kilpisjarvi.json"
+        ]
+      },
+      "compile_seconds": 0.16573193800013541,
+      "sha256_model_library": "11ad40715b32e7ab103b833d8430cec301c90c4c5945c27498fb2ed7f95ef4ab",
+      "constrained_names": [
+        "alpha",
+        "beta",
+        "sigma"
+      ],
+      "checks": [
+        {
+          "relative_g_error": 1.421536226329674e-06,
+          "relative_hvp_error": 9.441603046388532e-09,
+          "transform_max_abs_error": 0.0
+        },
+        {
+          "relative_g_error": 1.4063930841900519e-06,
+          "relative_hvp_error": 9.441762717188244e-09,
+          "transform_max_abs_error": 6.938893903907228e-17
+        },
+        {
+          "relative_g_error": 1.4370066808990156e-06,
+          "relative_hvp_error": 9.441443559203076e-09,
+          "transform_max_abs_error": 5.551115123125783e-17
+        }
+      ],
+      "seconds_per_point": {
+        "value": 1.529934374389086e-05,
+        "value_grad": 1.327784375604324e-05,
+        "value_grad_hvp": 6.236412500015831e-05
+      },
+      "projected_main_target_seconds": 3.615514113509562,
+      "budget": {
+        "B": 1024,
+        "remaining": 872,
+        "attempts": 12,
+        "completed": 12,
+        "failed": 0,
+        "denied": 0,
+        "f": 92,
+        "g": 49,
+        "h": 11,
+        "used": 152,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "denied": 0,
+            "f": 92,
+            "g": 49,
+            "h": 11,
+            "used": 152
+          }
+        }
+      },
+      "native_calls": {
+        "value": 32,
+        "value_grad": 49,
+        "value_hvp": 11
+      },
+      "elapsed_seconds": 0.19001274800007195,
+      "peak_child_rss_kib": 38092
+    },
+    {
+      "id": "earnings-logearn_interaction",
+      "d": 5,
+      "status": "passed",
+      "manifest": {
+        "id": "earnings-logearn_interaction",
+        "d": 5,
+        "paths": {
+          "posterior_metadata": "posteriors/earnings-logearn_interaction.json",
+          "model": "models/stan/logearn_interaction.stan",
+          "data_archive": "data/data/earnings.json.zip",
+          "reference_archive": "reference_posteriors/draws/draws/earnings-logearn_interaction.json.zip",
+          "reference_info": "reference_posteriors/draws/info/earnings-logearn_interaction.info.json"
+        },
+        "sha256": {
+          "posterior_metadata": "b5c0dffd2e17e4a3ac1a467c44decdf5c0c210e9c00f110cb79f5097924fe8d3",
+          "model": "44c458ff3828043954961741018ee98c56bc14716d6e93dc046c31499e40c7fb",
+          "data_archive": "06a67aa61a99d59aee057486dae51ffad6b4f887e7f8f17733739cf893af312f",
+          "reference_archive": "c34de19c290f25513686448cc1b0caff8248c97a1e47b5646d2af1d1f254707b",
+          "reference_info": "e93aa243c7a0cb984d7f0eb4ac107ed63ec46da8c8134bc32911ec02aa4f02cc",
+          "data_json": "a3c1192078b1e08b68bed1c075ebb3072c84db7dc031b678ab66293d3691504c"
+        },
+        "reference_names": [
+          "beta[1]",
+          "beta[2]",
+          "beta[3]",
+          "beta[4]",
+          "sigma"
+        ],
+        "reference_members": [
+          "earnings-logearn_interaction.json"
+        ]
+      },
+      "compile_seconds": 35.226166493000164,
+      "sha256_model_library": "859bd1335f6971ebb3e0dda99301530d9dfa5eb8012ee40480d9550dd51ebe4d",
+      "constrained_names": [
+        "beta.1",
+        "beta.2",
+        "beta.3",
+        "beta.4",
+        "sigma"
+      ],
+      "checks": [
+        {
+          "relative_g_error": 2.0532844425235268e-08,
+          "relative_hvp_error": 6.938010991564075e-09,
+          "transform_max_abs_error": 0.0
+        },
+        {
+          "relative_g_error": 1.8162805761933174e-08,
+          "relative_hvp_error": 6.972135601006093e-09,
+          "transform_max_abs_error": 6.938893903907228e-17
+        },
+        {
+          "relative_g_error": 2.385986290724963e-08,
+          "relative_hvp_error": 6.906244792682667e-09,
+          "transform_max_abs_error": 5.551115123125783e-17
+        }
+      ],
+      "seconds_per_point": {
+        "value": 7.611162499898683e-05,
+        "value_grad": 0.00010401418749950153,
+        "value_grad_hvp": 0.0005948768749988176
+      },
+      "projected_main_target_seconds": 28.07331340786186,
+      "budget": {
+        "B": 1024,
+        "remaining": 872,
+        "attempts": 12,
+        "completed": 12,
+        "failed": 0,
+        "denied": 0,
+        "f": 92,
+        "g": 49,
+        "h": 11,
+        "used": 152,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "denied": 0,
+            "f": 92,
+            "g": 49,
+            "h": 11,
+            "used": 152
+          }
+        }
+      },
+      "native_calls": {
+        "value": 32,
+        "value_grad": 49,
+        "value_hvp": 11
+      },
+      "elapsed_seconds": 35.257092246999946,
+      "peak_child_rss_kib": 1623600
+    },
+    {
+      "id": "kidiq-kidscore_interaction",
+      "d": 5,
+      "status": "passed",
+      "manifest": {
+        "id": "kidiq-kidscore_interaction",
+        "d": 5,
+        "paths": {
+          "posterior_metadata": "posteriors/kidiq-kidscore_interaction.json",
+          "model": "models/stan/kidscore_interaction.stan",
+          "data_archive": "data/data/kidiq.json.zip",
+          "reference_archive": "reference_posteriors/draws/draws/kidiq-kidscore_interaction.json.zip",
+          "reference_info": "reference_posteriors/draws/info/kidiq-kidscore_interaction.info.json"
+        },
+        "sha256": {
+          "posterior_metadata": "81bb7e9e999b3bff79fe157e3b334c4c6c06367fb9413d67f368123824c30370",
+          "model": "da69847f12b07ca3e1e77a7e9aa349497dbbe2f0251b94b46c24c51b5309ad91",
+          "data_archive": "16d341a99ec8178231eab660d8fda084a44145f6a241daf35276d0192d13b92d",
+          "reference_archive": "acac3c394dfeb65ced6f14ddf20b5a5c075d7a80ae663d1d71f904c16d207065",
+          "reference_info": "1d04e0eedc4501192db471a902d954cd2b872246a61d939aa6deae6d80b19f6d",
+          "data_json": "8f6026d1d51013be5956cdeec880e4fd522c1a98a8d1c3600f12dd438924f21b"
+        },
+        "reference_names": [
+          "beta[1]",
+          "beta[2]",
+          "beta[3]",
+          "beta[4]",
+          "sigma"
+        ],
+        "reference_members": [
+          "kidiq-kidscore_interaction.json"
+        ]
+      },
+      "compile_seconds": 34.00040948600008,
+      "sha256_model_library": "b0ecd8f02370d2a909d49efcc4c63268b55e71d68cee0bf74a6b4fef46bc87c8",
+      "constrained_names": [
+        "beta.1",
+        "beta.2",
+        "beta.3",
+        "beta.4",
+        "sigma"
+      ],
+      "checks": [
+        {
+          "relative_g_error": 2.170436496523239e-09,
+          "relative_hvp_error": 1.7854120177164904e-09,
+          "transform_max_abs_error": 0.0
+        },
+        {
+          "relative_g_error": 2.2316614452507208e-09,
+          "relative_hvp_error": 1.810396295260002e-09,
+          "transform_max_abs_error": 6.938893903907228e-17
+        },
+        {
+          "relative_g_error": 2.1105136105564206e-09,
+          "relative_hvp_error": 1.7598101947530337e-09,
+          "transform_max_abs_error": 5.551115123125783e-17
+        }
+      ],
+      "seconds_per_point": {
+        "value": 1.7994031239254582e-05,
+        "value_grad": 3.041709375395385e-05,
+        "value_grad_hvp": 0.0001941402500165168
+      },
+      "projected_main_target_seconds": 8.19527692894917,
+      "budget": {
+        "B": 1024,
+        "remaining": 872,
+        "attempts": 12,
+        "completed": 12,
+        "failed": 0,
+        "denied": 0,
+        "f": 92,
+        "g": 49,
+        "h": 11,
+        "used": 152,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "denied": 0,
+            "f": 92,
+            "g": 49,
+            "h": 11,
+            "used": 152
+          }
+        }
+      },
+      "native_calls": {
+        "value": 32,
+        "value_grad": 49,
+        "value_hvp": 11
+      },
+      "elapsed_seconds": 34.015260663999925,
+      "peak_child_rss_kib": 1631244
+    },
+    {
+      "id": "bball_drive_event_0-hmm_drive_0",
+      "d": 6,
+      "status": "failed",
+      "manifest": {
+        "id": "bball_drive_event_0-hmm_drive_0",
+        "d": 6,
+        "paths": {
+          "posterior_metadata": "posteriors/bball_drive_event_0-hmm_drive_0.json",
+          "model": "models/stan/hmm_drive_0.stan",
+          "data_archive": "data/data/bball_drive_event_0.json.zip",
+          "reference_archive": "reference_posteriors/draws/draws/bball_drive_event_0-hmm_drive_0.json.zip",
+          "reference_info": "reference_posteriors/draws/info/bball_drive_event_0-hmm_drive_0.info.json"
+        },
+        "sha256": {
+          "posterior_metadata": "9010c46feb5445ae0c2bbbc631b3ac784eb689289483fe25c3703bee9d4ccc69",
+          "model": "febb25a020c125d594c0c39058e68847fbfe49c20f80ec3c6ea0851a3b8f75e1",
+          "data_archive": "6bee0a0bb09619784dcaa39ad5c7141626745df03eada28e144d14590f038117",
+          "reference_archive": "6f35a3d930c3f031cbe44fac75ade1207794b535cdff1641c17fa8592d251330",
+          "reference_info": "604a923a12a8c1f2c7859d8c4fea365b4bfd62856a898693da78bd257b9767ff",
+          "data_json": "8f9d94a824c181e13fe939c2e52d2f59ddf61deebe6653fedba2ba1d4477ed8a"
+        },
+        "reference_names": [
+          "theta1[1]",
+          "theta1[2]",
+          "theta2[1]",
+          "theta2[2]",
+          "phi[1]",
+          "phi[2]",
+          "lambda[1]",
+          "lambda[2]"
+        ],
+        "reference_members": [
+          "bball_drive_event_0-hmm_drive_0.json"
+        ]
+      },
+      "stage": "derivatives",
+      "compile_seconds": 44.59205510300035,
+      "sha256_model_library": "33118f6870f0ec2e7342f77606b0c0cde0cff634c7bf32cb72757eb8e5c1cdc5",
+      "constrained_names": [
+        "theta1.1",
+        "theta1.2",
+        "theta2.1",
+        "theta2.2",
+        "phi.1",
+        "phi.2",
+        "lambda.1",
+        "lambda.2"
+      ],
+      "error": "FloatingPointError: nonfinite target value/derivative",
+      "budget": {
+        "B": 1024,
+        "remaining": 1020,
+        "attempts": 1,
+        "completed": 0,
+        "failed": 1,
+        "denied": 0,
+        "f": 2,
+        "g": 1,
+        "h": 1,
+        "used": 4,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 1,
+            "completed": 0,
+            "failed": 1,
+            "denied": 0,
+            "f": 2,
+            "g": 1,
+            "h": 1,
+            "used": 4
+          }
+        }
+      },
+      "native_calls": {
+        "value": 0,
+        "value_grad": 1,
+        "value_hvp": 1
+      },
+      "elapsed_seconds": 44.6058168630002,
+      "peak_child_rss_kib": 1772684
+    },
+    {
+      "id": "bball_drive_event_1-hmm_drive_1",
+      "d": 6,
+      "status": "failed",
+      "manifest": {
+        "id": "bball_drive_event_1-hmm_drive_1",
+        "d": 6,
+        "paths": {
+          "posterior_metadata": "posteriors/bball_drive_event_1-hmm_drive_1.json",
+          "model": "models/stan/hmm_drive_1.stan",
+          "data_archive": "data/data/bball_drive_event_1.json.zip",
+          "reference_archive": "reference_posteriors/draws/draws/bball_drive_event_1-hmm_drive_1.json.zip",
+          "reference_info": "reference_posteriors/draws/info/bball_drive_event_1-hmm_drive_1.info.json"
+        },
+        "sha256": {
+          "posterior_metadata": "a726aa57ce3606af2be7f4bed4f610d7ba7c8743930014416020b7b5e80c4a39",
+          "model": "295e47fe6cf70adb9c16af0697fb6f3803aad993c3ee800a34e9b437883abb75",
+          "data_archive": "5b4332702c475f94b2d1c651e9ae1bebf155e761f2cc6683879db50129c70f4d",
+          "reference_archive": "ca7b6d8d5d7cbeaa669781b9ad596f6f3b6e6619d574aad5b0efed289b2529eb",
+          "reference_info": "9d8bb3d51594db273a210713bc8568363095c7392eb74918ac1cc738412ebe76",
+          "data_json": "c283aee9403f0e8aad499cdaf8e501f5473d879839441dc6af7b0a8a7b017dd5"
+        },
+        "reference_names": [
+          "theta1[1]",
+          "theta1[2]",
+          "theta2[1]",
+          "theta2[2]",
+          "phi[1]",
+          "phi[2]",
+          "lambda[1]",
+          "lambda[2]"
+        ],
+        "reference_members": [
+          "bball_drive_event_1-hmm_drive_1.json"
+        ]
+      },
+      "stage": "derivatives",
+      "compile_seconds": 48.264132634999896,
+      "sha256_model_library": "d702c5928965f3ea6480584e231d4d860640e1e1ca0c35773343b048f34dec45",
+      "constrained_names": [
+        "theta1.1",
+        "theta1.2",
+        "theta2.1",
+        "theta2.2",
+        "phi.1",
+        "phi.2",
+        "lambda.1",
+        "lambda.2"
+      ],
+      "error": "FloatingPointError: nonfinite target value/derivative",
+      "budget": {
+        "B": 1024,
+        "remaining": 1020,
+        "attempts": 1,
+        "completed": 0,
+        "failed": 1,
+        "denied": 0,
+        "f": 2,
+        "g": 1,
+        "h": 1,
+        "used": 4,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 1,
+            "completed": 0,
+            "failed": 1,
+            "denied": 0,
+            "f": 2,
+            "g": 1,
+            "h": 1,
+            "used": 4
+          }
+        }
+      },
+      "native_calls": {
+        "value": 0,
+        "value_grad": 1,
+        "value_hvp": 1
+      },
+      "elapsed_seconds": 48.282713263999995,
+      "peak_child_rss_kib": 1772684
+    },
+    {
+      "id": "mesquite-logmesquite",
+      "d": 8,
+      "status": "passed",
+      "manifest": {
+        "id": "mesquite-logmesquite",
+        "d": 8,
+        "paths": {
+          "posterior_metadata": "posteriors/mesquite-logmesquite.json",
+          "model": "models/stan/logmesquite.stan",
+          "data_archive": "data/data/mesquite.json.zip",
+          "reference_archive": "reference_posteriors/draws/draws/mesquite-logmesquite.json.zip",
+          "reference_info": "reference_posteriors/draws/info/mesquite-logmesquite.info.json"
+        },
+        "sha256": {
+          "posterior_metadata": "ec8ae52218a538735ed948a78bcb51823f2df2321d9b842d83524cb56b35373a",
+          "model": "fdeda33c27e66799a4e3a3da6f74c16c6bbf58ab7bf568bce0d5999d120498d3",
+          "data_archive": "ec9db3a2e390892473e6172d76386ba9b26c3633a9682532eb34217189dcb0ac",
+          "reference_archive": "741ddf71cad063821af0549ac78987f9f1d834848aeb180ce4edd083b02c8d62",
+          "reference_info": "d66877fda3ab166a8c2c5cd161be5ac2869657aa05b7bea1b482ac06bf99c9a2",
+          "data_json": "32002e710ee5228e3d7d96109932de86f4e6490cdf0840f472f648b17ff3fb92"
+        },
+        "reference_names": [
+          "beta[1]",
+          "beta[2]",
+          "beta[3]",
+          "beta[4]",
+          "beta[5]",
+          "beta[6]",
+          "beta[7]",
+          "sigma"
+        ],
+        "reference_members": [
+          "mesquite-logmesquite.json"
+        ]
+      },
+      "compile_seconds": 44.533054055999855,
+      "sha256_model_library": "0534ce1f9632874de90c72ea298e5f48a4b2510ca6de6d44d0a24cfc1b6a6de8",
+      "constrained_names": [
+        "beta.1",
+        "beta.2",
+        "beta.3",
+        "beta.4",
+        "beta.5",
+        "beta.6",
+        "beta.7",
+        "sigma"
+      ],
+      "checks": [
+        {
+          "relative_g_error": 5.550569891954982e-10,
+          "relative_hvp_error": 5.490715874426212e-10,
+          "transform_max_abs_error": 0.0
+        },
+        {
+          "relative_g_error": 5.640503511161839e-10,
+          "relative_hvp_error": 5.530796189601938e-10,
+          "transform_max_abs_error": 6.938893903907228e-17
+        },
+        {
+          "relative_g_error": 5.498105704280917e-10,
+          "relative_hvp_error": 5.450437185869481e-10,
+          "transform_max_abs_error": 5.551115123125783e-17
+        }
+      ],
+      "seconds_per_point": {
+        "value": 2.715596875191295e-05,
+        "value_grad": 2.831303125105933e-05,
+        "value_grad_hvp": 0.00016357799995603273
+      },
+      "projected_main_target_seconds": 7.696086656244006,
+      "budget": {
+        "B": 1024,
+        "remaining": 872,
+        "attempts": 12,
+        "completed": 12,
+        "failed": 0,
+        "denied": 0,
+        "f": 92,
+        "g": 49,
+        "h": 11,
+        "used": 152,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "denied": 0,
+            "f": 92,
+            "g": 49,
+            "h": 11,
+            "used": 152
+          }
+        }
+      },
+      "native_calls": {
+        "value": 32,
+        "value_grad": 49,
+        "value_hvp": 11
+      },
+      "elapsed_seconds": 44.553138510999815,
+      "peak_child_rss_kib": 1772684
+    },
+    {
+      "id": "hudson_lynx_hare-lotka_volterra",
+      "d": 8,
+      "status": "failed",
+      "manifest": {
+        "id": "hudson_lynx_hare-lotka_volterra",
+        "d": 8,
+        "paths": {
+          "posterior_metadata": "posteriors/hudson_lynx_hare-lotka_volterra.json",
+          "model": "models/stan/lotka_volterra.stan",
+          "data_archive": "data/data/hudson_lynx_hare.json.zip",
+          "reference_archive": "reference_posteriors/draws/draws/hudson_lynx_hare-lotka_volterra.json.zip",
+          "reference_info": "reference_posteriors/draws/info/hudson_lynx_hare-lotka_volterra.info.json"
+        },
+        "sha256": {
+          "posterior_metadata": "486a5b2b54d5431817847714d2b3839b0a7eaf20ba09fd3a90b844c6f6c0d47f",
+          "model": "f1cb4dda6af07ea721d5a38c6cbe8e3b60f7d48294db0374f331dc9803fe4328",
+          "data_archive": "36d116efc116fee9c9e7286df5545cbf11d08171c4f48b84476740464a4e33ec",
+          "reference_archive": "1d2124d283c104fb8faeb8c65b68e3fa22e39665accdac95979238587f85314b",
+          "reference_info": "e41df15b636ca8bf1624db5411e6dfa8a6197fadfdc956fd7201898b56dfaa00",
+          "data_json": "381934bf92c9f86e938da824fda8adcc0b5b43dd3c0eb62c0686006beea0893d"
+        },
+        "reference_names": [
+          "theta[1]",
+          "theta[2]",
+          "theta[3]",
+          "theta[4]",
+          "z_init[1]",
+          "z_init[2]",
+          "sigma[1]",
+          "sigma[2]"
+        ],
+        "reference_members": [
+          "hudson_lynx_hare-lotka_volterra.json"
+        ]
+      },
+      "stage": "compile",
+      "error": "CalledProcessError: Command '['make', '-C', '/workspace/scratch/57302b05edb6/atlas-run/bridgestan-2.6.2', 'BRIDGESTAN_AD_HESSIAN=true', 'O=1', '-j1', '/workspace/scratch/57302b05edb6/atlas-run/build/hudson_lynx_hare-lotka_volterra/lotka_volterra_model.so']' returned non-zero exit status 2.",
+      "budget": null,
+      "native_calls": {},
+      "elapsed_seconds": 36.62600412000029,
+      "peak_child_rss_kib": 1772684
+    },
+    {
+      "id": "nes2000-nes",
+      "d": 10,
+      "status": "passed",
+      "manifest": {
+        "id": "nes2000-nes",
+        "d": 10,
+        "paths": {
+          "posterior_metadata": "posteriors/nes2000-nes.json",
+          "model": "models/stan/nes.stan",
+          "data_archive": "data/data/nes2000.json.zip",
+          "reference_archive": "reference_posteriors/draws/draws/nes2000-nes.json.zip",
+          "reference_info": "reference_posteriors/draws/info/nes2000-nes.info.json"
+        },
+        "sha256": {
+          "posterior_metadata": "48641f834c1e22a26048f0d629ab690db14e37cedc3d9b6ea87662bb5e13de55",
+          "model": "260e7acec9bef905cae306ff6defb97e525c116f018aba9c687af154c10c8e70",
+          "data_archive": "4170d5780771b54b763315b5c21772befd4ca208c62d23424535f4b4af347439",
+          "reference_archive": "1b62971bd0ee49024afd2e77a3e0e2a10729a6b0ecf5d801f51233481b48cd74",
+          "reference_info": "ec7c746919254945c663453734d194ea006c7da6541f1c9a13734436301f94b9",
+          "data_json": "336edc63ad7d647a5a0d6532bad705383517a7fd95e178b0056617267442e95b"
+        },
+        "reference_names": [
+          "beta[1]",
+          "beta[2]",
+          "beta[3]",
+          "beta[4]",
+          "beta[5]",
+          "beta[6]",
+          "beta[7]",
+          "beta[8]",
+          "beta[9]",
+          "sigma"
+        ],
+        "reference_members": [
+          "nes2000-nes.json"
+        ]
+      },
+      "compile_seconds": 41.82002017800005,
+      "sha256_model_library": "110da0d361f51d67f15b96ea355b97524cad2c7cf9b08f9c6b0c7e1913e96a14",
+      "constrained_names": [
+        "beta.1",
+        "beta.2",
+        "beta.3",
+        "beta.4",
+        "beta.5",
+        "beta.6",
+        "beta.7",
+        "beta.8",
+        "beta.9",
+        "sigma"
+      ],
+      "checks": [
+        {
+          "relative_g_error": 8.622216067237127e-10,
+          "relative_hvp_error": 4.5746140140150185e-10,
+          "transform_max_abs_error": 0.0
+        },
+        {
+          "relative_g_error": 8.647211954964801e-10,
+          "relative_hvp_error": 4.736722245671552e-10,
+          "transform_max_abs_error": 6.938893903907228e-17
+        },
+        {
+          "relative_g_error": 8.421631504638756e-10,
+          "relative_hvp_error": 4.3549307492693623e-10,
+          "transform_max_abs_error": 5.551115123125783e-17
+        }
+      ],
+      "seconds_per_point": {
+        "value": 7.791687500002809e-05,
+        "value_grad": 6.635131249765891e-05,
+        "value_grad_hvp": 0.0005754728750275717
+      },
+      "projected_main_target_seconds": 18.34940275142435,
+      "budget": {
+        "B": 1024,
+        "remaining": 872,
+        "attempts": 12,
+        "completed": 12,
+        "failed": 0,
+        "denied": 0,
+        "f": 92,
+        "g": 49,
+        "h": 11,
+        "used": 152,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "denied": 0,
+            "f": 92,
+            "g": 49,
+            "h": 11,
+            "used": 152
+          }
+        }
+      },
+      "native_calls": {
+        "value": 32,
+        "value_grad": 49,
+        "value_hvp": 11
+      },
+      "elapsed_seconds": 41.857763048999914,
+      "peak_child_rss_kib": 1772684
+    },
+    {
+      "id": "diamonds-diamonds",
+      "d": 26,
+      "status": "passed",
+      "manifest": {
+        "id": "diamonds-diamonds",
+        "d": 26,
+        "paths": {
+          "posterior_metadata": "posteriors/diamonds-diamonds.json",
+          "model": "models/stan/diamonds.stan",
+          "data_archive": "data/data/diamonds.json.zip",
+          "reference_archive": "reference_posteriors/draws/draws/diamonds-diamonds.json.zip",
+          "reference_info": "reference_posteriors/draws/info/diamonds-diamonds.info.json"
+        },
+        "sha256": {
+          "posterior_metadata": "56968e68f0d31e2db24ce9742f2399da885640fe2947930bcfd25e3f88a0618c",
+          "model": "b499b08e74598f65a5db338ea31cb9db868d1d56a6f580ddf28280dbe7425657",
+          "data_archive": "127d44a642f954b707bec2d82725e168d57a412d59487708794d4a17097f26ba",
+          "reference_archive": "2745f4857ceb358ff6c692ba1dd1fd9d01cf8bc5ac456ae87e3c957fd51c4aae",
+          "reference_info": "ee586b790827efdb178212452b85d658a985660d3ba2d53a58c34789cf829775",
+          "data_json": "681cd95077f24986782f8ad2b52f1a0ca80b337d368d6be155264b6abe3ba21d"
+        },
+        "reference_names": [
+          "b[1]",
+          "b[2]",
+          "b[3]",
+          "b[4]",
+          "b[5]",
+          "b[6]",
+          "b[7]",
+          "b[8]",
+          "b[9]",
+          "b[10]",
+          "b[11]",
+          "b[12]",
+          "b[13]",
+          "b[14]",
+          "b[15]",
+          "b[16]",
+          "b[17]",
+          "b[18]",
+          "b[19]",
+          "b[20]",
+          "b[21]",
+          "b[22]",
+          "b[23]",
+          "b[24]",
+          "Intercept",
+          "sigma"
+        ],
+        "reference_members": [
+          "diamonds-diamonds.json"
+        ]
+      },
+      "compile_seconds": 51.822720091000065,
+      "sha256_model_library": "c5f569176b1ebcbe96f8f0f3f0a434f6dbdd0526fd212bb754ba58e8590fa373",
+      "constrained_names": [
+        "b.1",
+        "b.2",
+        "b.3",
+        "b.4",
+        "b.5",
+        "b.6",
+        "b.7",
+        "b.8",
+        "b.9",
+        "b.10",
+        "b.11",
+        "b.12",
+        "b.13",
+        "b.14",
+        "b.15",
+        "b.16",
+        "b.17",
+        "b.18",
+        "b.19",
+        "b.20",
+        "b.21",
+        "b.22",
+        "b.23",
+        "b.24",
+        "Intercept",
+        "sigma"
+      ],
+      "checks": [
+        {
+          "relative_g_error": 2.299486197207482e-10,
+          "relative_hvp_error": 2.254496319838212e-10,
+          "transform_max_abs_error": 0.0
+        },
+        {
+          "relative_g_error": 2.0029165462949696e-10,
+          "relative_hvp_error": 1.9726943310001568e-10,
+          "transform_max_abs_error": 6.938893903907228e-17
+        },
+        {
+          "relative_g_error": 2.0129134738514027e-10,
+          "relative_hvp_error": 2.0041611580379446e-10,
+          "transform_max_abs_error": 5.551115123125783e-17
+        }
+      ],
+      "seconds_per_point": {
+        "value": 8.177331250180941e-05,
+        "value_grad": 0.0003594067187577821,
+        "value_grad_hvp": 0.01031433037496754
+      },
+      "projected_main_target_seconds": 103.97594624198973,
+      "budget": {
+        "B": 1024,
+        "remaining": 872,
+        "attempts": 12,
+        "completed": 12,
+        "failed": 0,
+        "denied": 0,
+        "f": 92,
+        "g": 49,
+        "h": 11,
+        "used": 152,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "denied": 0,
+            "f": 92,
+            "g": 49,
+            "h": 11,
+            "used": 152
+          }
+        }
+      },
+      "native_calls": {
+        "value": 32,
+        "value_grad": 49,
+        "value_hvp": 11
+      },
+      "elapsed_seconds": 52.07083976900003,
+      "peak_child_rss_kib": 1772684
+    },
+    {
+      "id": "mcycle_gp-accel_gp",
+      "d": 66,
+      "status": "failed",
+      "manifest": {
+        "id": "mcycle_gp-accel_gp",
+        "d": 66,
+        "paths": {
+          "posterior_metadata": "posteriors/mcycle_gp-accel_gp.json",
+          "model": "models/stan/accel_gp.stan",
+          "data_archive": "data/data/mcycle_gp.json.zip",
+          "reference_archive": "reference_posteriors/draws/draws/mcycle_gp-accel_gp.json.zip",
+          "reference_info": "reference_posteriors/draws/info/mcycle_gp-accel_gp.info.json"
+        },
+        "sha256": {
+          "posterior_metadata": "7537ba6ced3f942b2df1b0f43406b64472a7017a2d09834772dad14359ce120d",
+          "model": "a65f0d579c6feb398e345ebe37dbb88017a7ecc00f199f6b07d3377cac419835",
+          "data_archive": "159ed1327b350374e5e299e94cc257f6b9b7428da90658a37233b24aedcf7f65",
+          "reference_archive": "339e710542c1d675f083108ffe5b59fc08e6282a806e0d305a309d94aa01532c",
+          "reference_info": "1f1192e57766cd6253060dd649739bc6feb8471dd930d2c27d6f92c74246b3e0",
+          "data_json": "e0c31958c493d78c921cd3795901e0197f5e532d851ec1a8a2e413813d3c1046"
+        },
+        "reference_names": [
+          "Intercept",
+          "sdgp_1",
+          "lscale_1",
+          "zgp_1[1]",
+          "zgp_1[2]",
+          "zgp_1[3]",
+          "zgp_1[4]",
+          "zgp_1[5]",
+          "zgp_1[6]",
+          "zgp_1[7]",
+          "zgp_1[8]",
+          "zgp_1[9]",
+          "zgp_1[10]",
+          "zgp_1[11]",
+          "zgp_1[12]",
+          "zgp_1[13]",
+          "zgp_1[14]",
+          "zgp_1[15]",
+          "zgp_1[16]",
+          "zgp_1[17]",
+          "zgp_1[18]",
+          "zgp_1[19]",
+          "zgp_1[20]",
+          "zgp_1[21]",
+          "zgp_1[22]",
+          "zgp_1[23]",
+          "zgp_1[24]",
+          "zgp_1[25]",
+          "zgp_1[26]",
+          "zgp_1[27]",
+          "zgp_1[28]",
+          "zgp_1[29]",
+          "zgp_1[30]",
+          "zgp_1[31]",
+          "zgp_1[32]",
+          "zgp_1[33]",
+          "zgp_1[34]",
+          "zgp_1[35]",
+          "zgp_1[36]",
+          "zgp_1[37]",
+          "zgp_1[38]",
+          "zgp_1[39]",
+          "zgp_1[40]",
+          "Intercept_sigma",
+          "sdgp_sigma_1",
+          "lscale_sigma_1",
+          "zgp_sigma_1[1]",
+          "zgp_sigma_1[2]",
+          "zgp_sigma_1[3]",
+          "zgp_sigma_1[4]",
+          "zgp_sigma_1[5]",
+          "zgp_sigma_1[6]",
+          "zgp_sigma_1[7]",
+          "zgp_sigma_1[8]",
+          "zgp_sigma_1[9]",
+          "zgp_sigma_1[10]",
+          "zgp_sigma_1[11]",
+          "zgp_sigma_1[12]",
+          "zgp_sigma_1[13]",
+          "zgp_sigma_1[14]",
+          "zgp_sigma_1[15]",
+          "zgp_sigma_1[16]",
+          "zgp_sigma_1[17]",
+          "zgp_sigma_1[18]",
+          "zgp_sigma_1[19]",
+          "zgp_sigma_1[20]"
+        ],
+        "reference_members": [
+          "mcycle_gp-accel_gp.json"
+        ]
+      },
+      "stage": "derivatives",
+      "compile_seconds": 70.32355773600011,
+      "sha256_model_library": "db024df59ab680a17dffba969bee9d06d0db4db221257ff3c8818351070a893b",
+      "constrained_names": [
+        "Intercept",
+        "sdgp_1",
+        "lscale_1",
+        "zgp_1.1",
+        "zgp_1.2",
+        "zgp_1.3",
+        "zgp_1.4",
+        "zgp_1.5",
+        "zgp_1.6",
+        "zgp_1.7",
+        "zgp_1.8",
+        "zgp_1.9",
+        "zgp_1.10",
+        "zgp_1.11",
+        "zgp_1.12",
+        "zgp_1.13",
+        "zgp_1.14",
+        "zgp_1.15",
+        "zgp_1.16",
+        "zgp_1.17",
+        "zgp_1.18",
+        "zgp_1.19",
+        "zgp_1.20",
+        "zgp_1.21",
+        "zgp_1.22",
+        "zgp_1.23",
+        "zgp_1.24",
+        "zgp_1.25",
+        "zgp_1.26",
+        "zgp_1.27",
+        "zgp_1.28",
+        "zgp_1.29",
+        "zgp_1.30",
+        "zgp_1.31",
+        "zgp_1.32",
+        "zgp_1.33",
+        "zgp_1.34",
+        "zgp_1.35",
+        "zgp_1.36",
+        "zgp_1.37",
+        "zgp_1.38",
+        "zgp_1.39",
+        "zgp_1.40",
+        "Intercept_sigma",
+        "sdgp_sigma_1",
+        "lscale_sigma_1",
+        "zgp_sigma_1.1",
+        "zgp_sigma_1.2",
+        "zgp_sigma_1.3",
+        "zgp_sigma_1.4",
+        "zgp_sigma_1.5",
+        "zgp_sigma_1.6",
+        "zgp_sigma_1.7",
+        "zgp_sigma_1.8",
+        "zgp_sigma_1.9",
+        "zgp_sigma_1.10",
+        "zgp_sigma_1.11",
+        "zgp_sigma_1.12",
+        "zgp_sigma_1.13",
+        "zgp_sigma_1.14",
+        "zgp_sigma_1.15",
+        "zgp_sigma_1.16",
+        "zgp_sigma_1.17",
+        "zgp_sigma_1.18",
+        "zgp_sigma_1.19",
+        "zgp_sigma_1.20"
+      ],
+      "error": "FloatingPointError: nonfinite target value/derivative",
+      "budget": {
+        "B": 1024,
+        "remaining": 1020,
+        "attempts": 1,
+        "completed": 0,
+        "failed": 1,
+        "denied": 0,
+        "f": 2,
+        "g": 1,
+        "h": 1,
+        "used": 4,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 1,
+            "completed": 0,
+            "failed": 1,
+            "denied": 0,
+            "f": 2,
+            "g": 1,
+            "h": 1,
+            "used": 4
+          }
+        }
+      },
+      "native_calls": {
+        "value": 0,
+        "value_grad": 1,
+        "value_hvp": 1
+      },
+      "elapsed_seconds": 70.38819968200005,
+      "peak_child_rss_kib": 1950600
+    }
+  ],
+  "total_used": 924
+}
