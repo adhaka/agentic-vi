@@ -4,8 +4,8 @@
 \usepackage{lmodern,amsmath,amssymb,booktabs,array,graphicx,xcolor,tikz,fancyhdr,hyperref,microtype}
 \definecolor{ink}{HTML}{19334A}
 \definecolor{muted}{HTML}{536477}
-\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Agentic and Automated Black-Box Variational Inference},pdfsubject={Working report v0.1.1, Tasks 001--003}}
-\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{muted}{AGENTIC VI / RESEARCH WORKING REPORT}}\rhead{\small\textcolor{muted}{v0.1.1}}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Agentic and Automated Black-Box Variational Inference},pdfsubject={Working report v0.1.2, Tasks 001--003 and proposed Task 005 benchmark}}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{muted}{AGENTIC VI / RESEARCH WORKING REPORT}}\rhead{\small\textcolor{muted}{v0.1.2}}
 \lfoot{\small\textcolor{muted}{Evidence through 27 November 2026}}\rfoot{\small\textcolor{muted}{\thepage}}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
 \setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
@@ -18,7 +18,7 @@
 \newcommand{\source}[1]{\par\smallskip{\footnotesize\textcolor{muted}{Source: #1}}\par}
 \begin{document}
 \thispagestyle{fancy}
-{\small\bfseries\textcolor{muted}{WORKING REPORT \enspace / \enspace VERSION 0.1.1 \enspace / \enspace TASKS 001--003}}\\[4pt]
+{\small\bfseries\textcolor{muted}{WORKING REPORT \enspace / \enspace VERSION 0.1.2 \enspace / \enspace TASKS 001--003}}\\[4pt]
 {\huge\bfseries\textcolor{ink}{Agentic and Automated Black-Box\\Variational Inference}}\\[4pt]
 {\large\bfseries Towards a Diagnostic-Driven, Budget-Constrained Bayesian Workflow}\par
 \vspace{2mm}\hrule\vspace{3mm}
@@ -170,8 +170,8 @@ The centered scale upper quantile is slightly closer to the reference. Between 5
 
 \textbf{Next milestone (proposed, not authorized).} Consolidate Tasks 001--003 and retain the frozen five-component profile. Before expanding family or objective, preregister a small comparison testing diagnostic value beyond ELBO and restart agreement against meaningful quality and cost criteria. Predictive utility remains unvalidated; individual diagnostics are not claimed as novel. No new diagnostic, policy or universal score is proposed here.
 
-\begingroup\small
-\begin{thebibliography}{9}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\begingroup\footnotesize
+\begin{thebibliography}{10}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
 \bibitem{gelman20} Gelman et al. Bayesian Workflow. \href{https://arxiv.org/abs/2011.01808}{arXiv:2011.01808}, 2020.
 \bibitem{gorinova20} Gorinova, Moore and Hoffman. Automatic Reparameterisation of Probabilistic Programs. ICML, 2020.
 \bibitem{dhaka20} Dhaka et al. Robust, Accurate Stochastic Optimization for Variational Inference. NeurIPS, 2020.
@@ -181,5 +181,33 @@ The centered scale upper quantile is slightly closer to the reference. Between 5
 \bibitem{vehtari21} Vehtari et al. Rank-normalization, folding, and localization: An improved $\hat R$ for assessing convergence of MCMC. Bayesian Analysis, 2021.
 \bibitem{yao18} Yao, Vehtari, Simpson and Gelman. Yes, but Did It Work?: Evaluating Variational Inference. ICML, 2018.
 \bibitem{vehtari24} Vehtari et al. Pareto Smoothed Importance Sampling. JMLR, 2024.
+\bibitem{magnusson25} Magnusson et al. posteriorDB: Testing, Benchmarking and Developing Bayesian Inference Algorithms. \href{https://proceedings.mlr.press/v258/magnusson25a.html}{AISTATS, 2025}.
 \end{thebibliography}\endgroup
+\newpage
+\appendix
+\sectiontitle{APPENDIX / A}{Proposed posteriorDB benchmark suite}
+\textbf{Task 005: VDP Diagnostic Atlas (planned).} Select ten posterior targets based on observed data, spanning different models and unconstrained dimensions. We use \href{https://github.com/stan-dev/posteriordb/tree/1.0.0}{posteriorDB release 1.0.0} \cite{magnusson25} and follow the reproducibility and computational-accounting motivation of the large-scale VI optimizer benchmark \cite{campbell26}. The selections below are proposed targets, not fitted results.
+
+{\small\textbf{Table A.1.} Selected posteriorDB data--model pairs. Dimension $d$ counts unconstrained parameters; Yes means the pinned release identifies reference posterior draws and reports passing reference quality checks.}\par
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{67mm}r >{\raggedright\arraybackslash}p{65mm}c@{}}
+\toprule
+PosteriorDB identifier & $d$ & Model / data & Ref. draws \\\midrule
+\texttt{\detokenize{kilpisjarvi_mod-kilpisjarvi}} & 3 & Correlated temperature regression & Yes \\
+\texttt{\detokenize{earnings-logearn_interaction}} & 5 & Log-linear earnings regression & Yes \\
+\texttt{\detokenize{kidiq-kidscore_interaction}} & 5 & Child cognitive scores; interaction regression & Yes \\
+\texttt{\detokenize{bball_drive_event_0-hmm_drive_0}} & 6 & Basketball tracking; exponential-emission HMM & Yes \\
+\texttt{\detokenize{bball_drive_event_1-hmm_drive_1}} & 6 & Basketball tracking; Gaussian-emission HMM & Yes \\
+\texttt{\detokenize{mesquite-logmesquite}} & 8 & Plant biomass regression & Yes \\
+\texttt{\detokenize{hudson_lynx_hare-lotka_volterra}} & 8 & Predator--prey dynamical system & Yes \\
+\texttt{\detokenize{nes2000-nes}} & 10 & Election survey regression & Yes \\
+\texttt{\detokenize{diamonds-diamonds}} & 26 & Multiple-predictor price regression & Yes \\
+\texttt{\detokenize{mcycle_gp-accel_gp}} & 66 & Heteroskedastic Gaussian process & Yes \\
+\bottomrule
+\end{tabular}
+\end{center}
+The Kilpisj\"arvi temperature predictors were modified in the published dataset to increase parameter correlation; the observations are real. The two basketball targets share a data source but differ in their dataset entries and emission models, so they should not be treated as independent application domains. The motorcycle experiment uses measured acceleration. The HMM dimensions account for the simplex constraints.
+
+\textbf{Planned probe.} Retain VDP v0.1, four independent MFVI starts, reverse KL, Adam and full-data target evaluations; profile at 250 and 1,000 updates with paired training histories. Produce the radar plots and preserve raw diagnostic values, uncertainty, missingness and costs. Reference draws are evaluator-only and do not enter inference or initialization. Confirm Stan/BridgeStan versions, target and derivative availability, coordinate mappings, and metering (including any extra derivative calls), and freeze the budget before execution. The benchmark selection does not authorize an optimizer sweep or a change to the diagnostic specification.
+\source{\href{https://github.com/stan-dev/posteriordb/tree/1.0.0/posterior_database/posteriors}{posteriorDB 1.0.0 posterior metadata}; \href{https://github.com/stan-dev/posteriordb/tree/1.0.0/posterior_database/reference_posteriors/draws/info}{reference-draw metadata}.}
 \end{document}
