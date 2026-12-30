@@ -117,7 +117,7 @@ def analyze(root, out, allow_partial=False):
             if absent: ax.text(.5,-.15,"; ".join(absent),transform=ax.transAxes,ha="center",fontsize=9,color="#56616A")
         fig.suptitle(f"Minnesota Radon · PDP · Adam {lr:g}",fontsize=17,fontweight="semibold",y=.98)
         fig.text(.5,.925,f"{len(eligible)}/8 complete planned profiles · 85 counties, 919 observations",ha="center",fontsize=11)
-        fig.legend([plt.Line2D([0],[0],color=c,lw=2) for c in colors],["Centered","Non-centered"],loc="lower center",bbox_to_anchor=(.5,.04),ncol=2,frameon=False)
+        fig.legend([plt.Line2D([0],[0],color=c,lw=2) for c in colors.values()],["Centered","Non-centered"],loc="lower center",bbox_to_anchor=(.5,.04),ncol=2,frameon=False)
         fig.text(.5,.02,"Illustrative monotone axes, not calibrated severity. No missing-to-zero conversion.",ha="center",fontsize=9)
         fig.subplots_adjust(left=.11,right=.89,top=.81,bottom=.15,hspace=.6,wspace=.5)
         for ext in ("png","svg"):
