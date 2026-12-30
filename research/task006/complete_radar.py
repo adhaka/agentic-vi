@@ -16,7 +16,11 @@ COLORS = {250: "#277da1", 1000: "#c45c31"}
 NAMES = {"kilpisjarvi_mod-kilpisjarvi": "Kilpisjärvi temperature",
          "earnings-logearn_interaction": "Earnings interaction",
          "mesquite-logmesquite": "Mesquite biomass",
-         "nes2000-nes": "NES 2000"}
+         "nes2000-nes": "NES 2000",
+         "nes1996-nes": "NES 1996",
+         "wells_data-wells_dist": "Bangladesh wells",
+         "radon_mn-radon_pooled": "Minnesota radon",
+         "seeds_data-seeds_stanified_model": "Seed germination"}
 
 
 def eligible(row):
@@ -36,7 +40,7 @@ def transform(row):
     return out
 
 
-def render(source, dest):
+def render(source, dest, title="MFVI · Complete VDP profiles only"):
     with source.open(newline="") as f:
         rows = list(csv.DictReader(f))
     valid = [r for r in rows if eligible(r)]
@@ -70,9 +74,9 @@ def render(source, dest):
             ax.fill(closed, [*y, y[0]], color=COLORS[h], alpha=.07)
     for ax in list(axs.flat)[n:]:
         ax.set_visible(False)
-    fig.suptitle("MFVI · Complete VDP profiles only", y=.98, fontsize=18,
+    fig.suptitle(title, y=.98, fontsize=18,
                  fontweight="semibold")
-    fig.text(.5, .935, f"{len(valid)} of {len(rows)} planned checkpoints eligible; "
+    fig.text(.5, .90 if n <= cols else .935, f"{len(valid)} of {len(rows)} planned checkpoints eligible; "
              "all other rows remain in the full results table.",
              ha="center", fontsize=11)
     handles = [plt.Line2D([0], [0], color=c, lw=2, marker="o",
@@ -83,7 +87,7 @@ def render(source, dest):
     fig.text(.5, .015, "Illustrative monotone transforms — not calibrated severity; "
              "completeness does not establish convergence.",
              ha="center", fontsize=10)
-    fig.subplots_adjust(left=.1, right=.9, bottom=.13, top=.78, wspace=.52, hspace=.57)
+    fig.subplots_adjust(left=.1, right=.9, bottom=.13, top=.73 if n <= cols else .78, wspace=.52, hspace=.57)
     fig.savefig(dest, bbox_inches="tight")
     plt.close(fig)
     print(f"Rendered {len(valid)}/{len(rows)} eligible checkpoints in {n} panels.")

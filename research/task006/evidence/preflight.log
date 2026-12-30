@@ -1,0 +1,10 @@
+PREFLIGHT wells_data-wells_dist
+wells_data-wells_dist passed 46.53289318400002
+PREFLIGHT radon_mn-radon_pooled
+radon_mn-radon_pooled passed 37.14356723399999
+PREFLIGHT seeds_data-seeds_stanified_model
+seeds_data-seeds_stanified_model passed 42.051426472
+PREFLIGHT nes1996-nes
+nes1996-nes passed 33.43340809099999
+PREFLIGHT kilpisjarvi_mod-kilpisjarvi
+kilpisjarvi_mod-kilpisjarvi passed 35.97286513900002

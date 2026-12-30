@@ -1,0 +1,11 @@
+/workspace/scratch/57302b05edb6/atlas-run/env/lib/python3.12/site-packages/bridgestan/model.py:140: UserWarning: Loading a shared object /workspace/scratch/57302b05edb6/atlas-run/task006-build/nes1996-nes/nes_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+/workspace/scratch/57302b05edb6/atlas-run/env/lib/python3.12/site-packages/bridgestan/model.py:140: UserWarning: Loading a shared object /workspace/scratch/57302b05edb6/atlas-run/task006-build/kilpisjarvi_mod-kilpisjarvi/kilpisjarvi_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+Rendered 6/10 eligible checkpoints in 4 panels.
+Rendered 6/10 eligible checkpoints in 4 panels.
+Rendered 4/10 eligible checkpoints in 2 panels.
+Rendered 4/10 eligible checkpoints in 2 panels.
+{'main_used_TEUs': 5324800, 'main_limit': 5324800, 'preflight_used_TEUs': 760, 'preflight_limit': 5120, 'end_to_end_used_TEUs': 5325560, 'end_to_end_limit': 5329920, 'f': 2723840, 'g': 2590720, 'h': 10240, 'attempts': 40280, 'completed': 40277, 'failed': 3, 'denied': 0, 'arm_seconds': 559.8268967910002, 'interrupted_reservations': 0, 'planned_profiles': 20, 'completed_profiles': 10, 'fit_endpoints': 80, 'planned_fit_endpoints': 80, 'outcome_counts': {'hard': 0, 'soft': 17, 'improvement': 63, 'unevaluable': 0, 'not_attempted': 0}, 'profile_csv_sha256': '75986898146c3d3f8fa13f3b358a9eac387f2ca56f8374643ba8e294ec7e3899', 'failure_ledger_sha256': '26e763dca219301bb563a218053ff8648185d19cf54131858a832e76ba7bc91e'}

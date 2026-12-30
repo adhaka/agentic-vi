@@ -1,0 +1,707 @@
+{
+  "status": "finished",
+  "posteriorDB_commit": "5f3bdb64799058fd76bcab0d3fb42f7f4b8f309a",
+  "python": "3.12.16",
+  "numpy": "2.2.6",
+  "bridgestan": "2.6.2",
+  "preflight_source_sha256": "ecee5cf5ba6f8b0a19a282a13ff12414dc25fbdd9d8a98db8b37375ade863e40",
+  "stanc_sha256": "1e1da91ad6b0ea9d75fd656403836e91075563b86923ba3875ebff132263b63e",
+  "build_flags": [
+    "BRIDGESTAN_AD_HESSIAN=true",
+    "O=1",
+    "-j1"
+  ],
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "target_limit": 1024,
+  "overall_limit": 5120,
+  "results": [
+    {
+      "id": "wells_data-wells_dist",
+      "d": 2,
+      "expected_reference": false,
+      "status": "passed",
+      "manifest": {
+        "id": "wells_data-wells_dist",
+        "d": 2,
+        "paths": {
+          "posterior_metadata": "posteriors/wells_data-wells_dist.json",
+          "model": "models/stan/wells_dist.stan",
+          "data_archive": "data/data/wells_data.json.zip"
+        },
+        "sha256": {
+          "posterior_metadata": "2d14aaae129b65a30b5cdb1bf6b9147aedd00c2eade5becb29034b5b0c9f5f58",
+          "model": "33d67128b28b9d4b57c4cd1881a0da40a627334d1fe2ea9b07736c451199afef",
+          "data_archive": "0ecd7efe3e64c63d849c562e61658fe322509942a882bc515176e016cc57c969",
+          "data_metadata": "7730093d8a3252646e5ac7c001d3165d4ff0c30da585e689b4da8ae6b8532738",
+          "data_json": "dfa61ec04d9785a0b811553d1366221fd75f509b0c308275cd314df2cc2b879c"
+        },
+        "reference_status": "reference_unavailable",
+        "posterior_metadata": {
+          "keywords": [
+            "arm book",
+            "logistic regression"
+          ],
+          "urls": "https://github.com/stan-dev/example-models/tree/master/ARM/Ch.5",
+          "references": "gelman2006data",
+          "dimensions": {
+            "beta": 2
+          },
+          "reference_posterior_name": null,
+          "added_date": "2020-10-02",
+          "added_by": "Phil Clemson",
+          "name": "wells_data-wells_dist",
+          "model_name": "wells_dist",
+          "data_name": "wells_data"
+        },
+        "data_metadata": {
+          "name": "wells_data",
+          "keywords": [
+            "wells",
+            "arsenic",
+            "Bangladesh"
+          ],
+          "title": "Factors affecting the decision to switch wells",
+          "description": "Decisions of households in Bangladesh about whether to change their source of\n          drinking water.",
+          "urls": "https://github.com/stan-dev/example-models/tree/master/ARM/Ch.5",
+          "references": "gelman2006data",
+          "added_date": "2020-10-02",
+          "added_by": "Phil Clemson",
+          "data_file": "data/data/wells_data.json"
+        }
+      },
+      "compile_seconds": 46.415687496000004,
+      "sha256_model_library": "b3b3405120fdfbcea48990f9d60a2b2dc804f2d2df6dc7cb05f3788621bfb639",
+      "observed_d": 2,
+      "constrained_names": [
+        "beta.1",
+        "beta.2"
+      ],
+      "checks": [
+        {
+          "relative_g_error": 7.508048788180392e-12,
+          "relative_hvp_error": 6.586058831625964e-06,
+          "transform_max_abs_error": 0.0
+        },
+        {
+          "relative_g_error": 2.1816803513985514e-08,
+          "relative_hvp_error": 6.633354350433575e-07,
+          "transform_max_abs_error": 0.0
+        },
+        {
+          "relative_g_error": 1.94081747684507e-08,
+          "relative_hvp_error": 6.63331223314237e-07,
+          "transform_max_abs_error": 0.0
+        }
+      ],
+      "seconds_per_point": {
+        "value": 0.0005357190625003838,
+        "value_grad": 0.0003526955937500631,
+        "value_grad_hvp": 0.002010690750001487
+      },
+      "projected_main_target_seconds": 99.65425574402252,
+      "budget": {
+        "B": 1024,
+        "remaining": 872,
+        "attempts": 12,
+        "completed": 12,
+        "failed": 0,
+        "denied": 0,
+        "f": 92,
+        "g": 49,
+        "h": 11,
+        "used": 152,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "denied": 0,
+            "f": 92,
+            "g": 49,
+            "h": 11,
+            "used": 152
+          }
+        }
+      },
+      "native_calls": {
+        "value": 32,
+        "value_grad": 49,
+        "value_hvp": 11
+      },
+      "elapsed_seconds": 46.53289318400002,
+      "peak_child_rss_kib": 1624200
+    },
+    {
+      "id": "radon_mn-radon_pooled",
+      "d": 3,
+      "expected_reference": false,
+      "status": "passed",
+      "manifest": {
+        "id": "radon_mn-radon_pooled",
+        "d": 3,
+        "paths": {
+          "posterior_metadata": "posteriors/radon_mn-radon_pooled.json",
+          "model": "models/stan/radon_pooled.stan",
+          "data_archive": "data/data/radon_mn.json.zip"
+        },
+        "sha256": {
+          "posterior_metadata": "31241bb4601eb3aff3f76ffb6ad93cd55e091be34a32b0d4a1becc5944b17fe0",
+          "model": "680277f397ca17ab3603fa8acb0042fe547cdedfd19d4bc22aedd40e3ae7d0de",
+          "data_archive": "70e5bacffb71955f1fc327f7c491b6bc59b09f40673830da306f1f9f9eb02bc0",
+          "data_metadata": "a4015e3bd878e6f9b1929618ea5c3b3647d561dc178b68e385a3426febcd74ee",
+          "data_json": "99c607bdd4e11d2693b27f8fd71d7e79adb6426caf013993b267983fdf598d4f"
+        },
+        "reference_status": "reference_unavailable",
+        "posterior_metadata": {
+          "name": "radon_mn-radon_pooled",
+          "keywords": [
+            "stan case study"
+          ],
+          "urls": "https://mc-stan.org/users/documentation/case-studies/radon.html",
+          "model_name": "radon_pooled",
+          "data_name": "radon_mn",
+          "reference_posterior_name": null,
+          "references": "gelman2006data",
+          "dimensions": {
+            "alpha": 1,
+            "beta": 1,
+            "sigma_y": 1
+          },
+          "added_date": "2020-05-21",
+          "added_by": "Mans Magnusson"
+        },
+        "data_metadata": {
+          "name": "radon_mn",
+          "keywords": "radon",
+          "title": "The Radon contamination dataset of Gelman and Hill (2006), Minnesota subset",
+          "description": "A data set containing data of radon levels in eighty-five different counties in the USA. \n\n - N: number of observations\n  - J: number of counties  \n  - floor_measure: floor measurements \n  - log_radon: log-radon measurements\n  - log_uppm: county uranium reading\n  - county: county id\n\nNote that the county index is different compared to the radon_all data.",
+          "urls": "https://mc-stan.org/users/documentation/case-studies/radon.html",
+          "data_file": "data/data/radon_mn.json",
+          "references": "gelman2006data",
+          "added_date": "2020-05-20",
+          "added_by": "Mans Magnusson"
+        }
+      },
+      "compile_seconds": 37.103753892999976,
+      "sha256_model_library": "170b40ffdc9634dd5ca8f6dc8aab5c9e9663dc7e4da65bfbb8a35d0372089b1a",
+      "observed_d": 3,
+      "constrained_names": [
+        "alpha",
+        "beta",
+        "sigma_y"
+      ],
+      "checks": [
+        {
+          "relative_g_error": 6.4175076500313354e-09,
+          "relative_hvp_error": 4.3075383835411685e-09,
+          "transform_max_abs_error": 0.0
+        },
+        {
+          "relative_g_error": 6.553304550818946e-09,
+          "relative_hvp_error": 4.214438666605923e-09,
+          "transform_max_abs_error": 6.938893903907228e-17
+        },
+        {
+          "relative_g_error": 6.311388720651189e-09,
+          "relative_hvp_error": 4.406460805380478e-09,
+          "transform_max_abs_error": 5.551115123125783e-17
+        }
+      ],
+      "seconds_per_point": {
+        "value": 0.00010875243749985941,
+        "value_grad": 0.00014528846874917178,
+        "value_grad_hvp": 0.000445392875001005
+      },
+      "projected_main_target_seconds": 39.28383103978558,
+      "budget": {
+        "B": 1024,
+        "remaining": 872,
+        "attempts": 12,
+        "completed": 12,
+        "failed": 0,
+        "denied": 0,
+        "f": 92,
+        "g": 49,
+        "h": 11,
+        "used": 152,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "denied": 0,
+            "f": 92,
+            "g": 49,
+            "h": 11,
+            "used": 152
+          }
+        }
+      },
+      "native_calls": {
+        "value": 32,
+        "value_grad": 49,
+        "value_hvp": 11
+      },
+      "elapsed_seconds": 37.14356723399999,
+      "peak_child_rss_kib": 1624200
+    },
+    {
+      "id": "seeds_data-seeds_stanified_model",
+      "d": 26,
+      "expected_reference": false,
+      "status": "passed",
+      "manifest": {
+        "id": "seeds_data-seeds_stanified_model",
+        "d": 26,
+        "paths": {
+          "posterior_metadata": "posteriors/seeds_data-seeds_stanified_model.json",
+          "model": "models/stan/seeds_stanified_model.stan",
+          "data_archive": "data/data/seeds_data.json.zip"
+        },
+        "sha256": {
+          "posterior_metadata": "31a85413813048d9b7e9b5d603adbc89bc3d505ea3a133bfa2e0b85f8ec7bb00",
+          "model": "a57822f654e024467fb7522ae013de10f0a4ba14797255b8c172c4418e57ecc4",
+          "data_archive": "06769b823f428e2713ecc67f9ebf0b670b19917038f8c4616e934cd647bb244c",
+          "data_metadata": "48ae88d0c77f958cc932307ce64258d2dcc817effb83795317f4a074ed563d65",
+          "data_json": "d68b8b94a93c03f121ce428000bb59e265b4817fefc0681bdc748524422fe865"
+        },
+        "reference_status": "reference_unavailable",
+        "posterior_metadata": {
+          "keywords": [
+            "random effects model",
+            "logistic regression"
+          ],
+          "urls": "http://www.mrc-bsu.cam.ac.uk/wp-content/uploads/WinBUGS_Vol1.pdf",
+          "references": "crowder1978beta",
+          "dimensions": {
+            "alpha0": 1,
+            "alpha1": 1,
+            "alpha12": 1,
+            "alpha2": 1,
+            "b": 21,
+            "sigma": 1
+          },
+          "reference_posterior_name": null,
+          "added_date": "2021-07-07",
+          "added_by": "Kane Lindsay",
+          "name": "seeds_data-seeds_stanified_model",
+          "model_name": "seeds_stanified_model",
+          "data_name": "seeds_data"
+        },
+        "data_metadata": {
+          "name": "seeds_data",
+          "keywords": "winbugs vol 1",
+          "title": "Seeds data of Crowder (1978)",
+          "description": "The data is taken from Table 3 of Crowder (1978). It consists of a data on the proportion of seeds that germinated by seed and type of root extract.",
+          "urls": "http://www.mrc-bsu.cam.ac.uk/wp-content/uploads/WinBUGS_Vol1.pdf",
+          "references": "crowder1978beta",
+          "added_date": "2022-08-09",
+          "added_by": "Mans Magnusson",
+          "data_file": "data/data/seeds_data.json"
+        }
+      },
+      "compile_seconds": 42.02824296800003,
+      "sha256_model_library": "0707eec9c3ca1f6db6f1c6e00c12f8ee9bcd76c596ffe10fa470c6496f263f67",
+      "observed_d": 26,
+      "constrained_names": [
+        "alpha0",
+        "alpha1",
+        "alpha12",
+        "alpha2",
+        "b.1",
+        "b.2",
+        "b.3",
+        "b.4",
+        "b.5",
+        "b.6",
+        "b.7",
+        "b.8",
+        "b.9",
+        "b.10",
+        "b.11",
+        "b.12",
+        "b.13",
+        "b.14",
+        "b.15",
+        "b.16",
+        "b.17",
+        "b.18",
+        "b.19",
+        "b.20",
+        "b.21",
+        "sigma"
+      ],
+      "checks": [
+        {
+          "relative_g_error": 1.5876679699937454e-10,
+          "relative_hvp_error": 1.9430298443274725e-10,
+          "transform_max_abs_error": 0.0
+        },
+        {
+          "relative_g_error": 3.7675523207922357e-10,
+          "relative_hvp_error": 1.7577359699535278e-10,
+          "transform_max_abs_error": 6.938893903907228e-17
+        },
+        {
+          "relative_g_error": 2.387348869591484e-10,
+          "relative_hvp_error": 2.2240650861981024e-10,
+          "transform_max_abs_error": 5.551115123125783e-17
+        }
+      ],
+      "seconds_per_point": {
+        "value": 9.63200000114739e-06,
+        "value_grad": 1.0759374999835813e-05,
+        "value_grad_hvp": 0.00010515862500426465
+      },
+      "projected_main_target_seconds": 3.002475647976098,
+      "budget": {
+        "B": 1024,
+        "remaining": 872,
+        "attempts": 12,
+        "completed": 12,
+        "failed": 0,
+        "denied": 0,
+        "f": 92,
+        "g": 49,
+        "h": 11,
+        "used": 152,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "denied": 0,
+            "f": 92,
+            "g": 49,
+            "h": 11,
+            "used": 152
+          }
+        }
+      },
+      "native_calls": {
+        "value": 32,
+        "value_grad": 49,
+        "value_hvp": 11
+      },
+      "elapsed_seconds": 42.051426472,
+      "peak_child_rss_kib": 1759968
+    },
+    {
+      "id": "nes1996-nes",
+      "d": 10,
+      "expected_reference": true,
+      "status": "passed",
+      "manifest": {
+        "id": "nes1996-nes",
+        "d": 10,
+        "paths": {
+          "posterior_metadata": "posteriors/nes1996-nes.json",
+          "model": "models/stan/nes.stan",
+          "data_archive": "data/data/nes1996.json.zip",
+          "reference_archive": "reference_posteriors/draws/draws/nes1996-nes.json.zip",
+          "reference_info": "reference_posteriors/draws/info/nes1996-nes.info.json"
+        },
+        "sha256": {
+          "posterior_metadata": "dc49abc5b1b48ada2bb32d4343d66d2135c081454f737e24de792a947e0be038",
+          "model": "260e7acec9bef905cae306ff6defb97e525c116f018aba9c687af154c10c8e70",
+          "data_archive": "1ce70d32edefe5e612f2bef1cf2afa477150caa85eb4a5cddbfe53e664717672",
+          "reference_archive": "2642eef26e348dfcfc943548227ebab7c1054232b541ad847245aabd20fd65e1",
+          "reference_info": "0de79b6195687230f2a365a8cde14457b059cb2ad426e9b221ddac13f5063a12",
+          "data_metadata": "4c63ddbbf0a404dad0173dae6f3e8f7a114a2286536c8fdcaa0c5f09adccbeac",
+          "data_json": "38cfd1fd41039870448ee851bf6ba1517933475875307f1c04aa66ec1f44c768"
+        },
+        "reference_names": [
+          "beta[1]",
+          "beta[2]",
+          "beta[3]",
+          "beta[4]",
+          "beta[5]",
+          "beta[6]",
+          "beta[7]",
+          "beta[8]",
+          "beta[9]",
+          "sigma"
+        ],
+        "reference_members": [
+          "nes1996-nes.json"
+        ],
+        "reference_status": "available",
+        "posterior_metadata": {
+          "name": "nes1996-nes",
+          "keywords": [
+            "arm book",
+            "stan examples"
+          ],
+          "urls": "https://github.com/stan-dev/example-models/tree/master/ARM/Ch.4",
+          "model_name": "nes",
+          "data_name": "nes1996",
+          "reference_posterior_name": "nes1996-nes",
+          "references": "gelman2006data",
+          "dimensions": {
+            "beta": 9,
+            "sigma": 1
+          },
+          "added_date": "2020-02-12",
+          "added_by": "Oliver J\u00e4rnefelt"
+        },
+        "data_metadata": {
+          "name": "nes1996",
+          "keywords": [
+            "ARM",
+            "Ch. 4",
+            "stan_examples"
+          ],
+          "title": "Data from the National Election Study",
+          "description": "- N: number of observations\n  - age_discrete: age category { 1: 18-29, 2: 30-44, 3: 45-64, 4: 65+ }\n  - educ1: education { 1: no high school, 2: high school graduate, 3: some college, 4: college graduate }\n  - gender: { 0: male, 1: female } \n  - income: income percentile { 1: 0-16th, 2: 17-33rd, 3: 34-67th, 4: 68-95th 5: 96-100th }\n  - partyid7: party identification { 1: strong Democrat, 2: Democrat, 3: weak Democrat, 4: independent, 5: weak Republican, 6: Republican, 7: strong Republican }\n  - race_adj: ethnicity { 0: white,  1: black, 0.5: other }\n  - real_ideo: political ideology { 1: strong liberal, 2: liberal, ..., 7: strong conservative }\n  - year: 1972 or 1976 or 1980 or 1984 or 1988 or 1992 or 1996 or 2000",
+          "urls": "https://github.com/stan-dev/example-models/tree/master/ARM/Ch.4",
+          "data_file": "data/data/nes1996.json",
+          "references": "gelman2006data",
+          "added_date": "2020-02-12",
+          "added_by": "Oliver J\u00e4rnefelt"
+        }
+      },
+      "compile_seconds": 33.37115683100001,
+      "sha256_model_library": "e70e13a61071f796bf579687050d7bfc6ce253aae5749401d8ebbebf56e259e1",
+      "observed_d": 10,
+      "constrained_names": [
+        "beta.1",
+        "beta.2",
+        "beta.3",
+        "beta.4",
+        "beta.5",
+        "beta.6",
+        "beta.7",
+        "beta.8",
+        "beta.9",
+        "sigma"
+      ],
+      "checks": [
+        {
+          "relative_g_error": 8.464801883312151e-10,
+          "relative_hvp_error": 4.815276139637109e-10,
+          "transform_max_abs_error": 0.0
+        },
+        {
+          "relative_g_error": 8.55718108128192e-10,
+          "relative_hvp_error": 4.961783047910265e-10,
+          "transform_max_abs_error": 6.938893903907228e-17
+        },
+        {
+          "relative_g_error": 8.28036843081072e-10,
+          "relative_hvp_error": 4.6339774257036375e-10,
+          "transform_max_abs_error": 5.551115123125783e-17
+        }
+      ],
+      "seconds_per_point": {
+        "value": 0.00014078840624875966,
+        "value_grad": 0.00026949199999926066,
+        "value_grad_hvp": 0.0018035827500000323
+      },
+      "projected_main_target_seconds": 73.118748287794,
+      "budget": {
+        "B": 1024,
+        "remaining": 872,
+        "attempts": 12,
+        "completed": 12,
+        "failed": 0,
+        "denied": 0,
+        "f": 92,
+        "g": 49,
+        "h": 11,
+        "used": 152,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "denied": 0,
+            "f": 92,
+            "g": 49,
+            "h": 11,
+            "used": 152
+          }
+        }
+      },
+      "native_calls": {
+        "value": 32,
+        "value_grad": 49,
+        "value_hvp": 11
+      },
+      "elapsed_seconds": 33.43340809099999,
+      "peak_child_rss_kib": 1759968
+    },
+    {
+      "id": "kilpisjarvi_mod-kilpisjarvi",
+      "d": 3,
+      "expected_reference": true,
+      "status": "passed",
+      "manifest": {
+        "id": "kilpisjarvi_mod-kilpisjarvi",
+        "d": 3,
+        "paths": {
+          "posterior_metadata": "posteriors/kilpisjarvi_mod-kilpisjarvi.json",
+          "model": "models/stan/kilpisjarvi.stan",
+          "data_archive": "data/data/kilpisjarvi_mod.json.zip",
+          "reference_archive": "reference_posteriors/draws/draws/kilpisjarvi_mod-kilpisjarvi.json.zip",
+          "reference_info": "reference_posteriors/draws/info/kilpisjarvi_mod-kilpisjarvi.info.json"
+        },
+        "sha256": {
+          "posterior_metadata": "cfd1e924eca389d91dccff5b5a682e6ab254f49426746357b19c1519ee40bcae",
+          "model": "49c1f6d1d7a12595957549ffac0159496c7216037dd07e7ff345e088394aba0a",
+          "data_archive": "232e8c55bbe5c07b79b0b28c92917f71711c713579292a2f40a50bda279d968e",
+          "reference_archive": "a5bc7f19720bfaa073bc6ab16c837aa1ff921014bad09ea715494ed4723b9fad",
+          "reference_info": "c946945016e90c614ce7b0bb57b45736b3094ce5941db9272cad55071f32d23c",
+          "data_metadata": "c943a60f7955966a06e0b29a3e0703b571e63935af896b3f247618431e77c429",
+          "data_json": "d967c8eec8059f9784feb9bf425c2a6730dc7573da3f0b9ec8007fcdcaa85baa"
+        },
+        "reference_names": [
+          "alpha",
+          "beta",
+          "sigma"
+        ],
+        "reference_members": [
+          "kilpisjarvi_mod-kilpisjarvi.json"
+        ],
+        "reference_status": "available",
+        "posterior_metadata": {
+          "name": "kilpisjarvi_mod-kilpisjarvi",
+          "keywords": [
+            "stan benchmark",
+            "linear regression"
+          ],
+          "urls": "https://github.com/bbbales2/cmdstan-warmup/blob/develop/examples/kilpisjarvi",
+          "model_name": "kilpisjarvi",
+          "data_name": "kilpisjarvi_mod",
+          "reference_posterior_name": "kilpisjarvi_mod-kilpisjarvi",
+          "references": [
+            "bales2019selecting"
+          ],
+          "dimensions": {
+            "alpha": 1,
+            "beta": 1,
+            "sigma": 1
+          },
+          "added_date": "2020-02-05",
+          "added_by": "Oliver J\u00e4rnefelt"
+        },
+        "data_metadata": {
+          "name": "kilpisjarvi_mod",
+          "keywords": [
+            "finnish meteorological institute",
+            "time series"
+          ],
+          "title": "Measurements of the Finnish Meteorological Institute in 1952-2013",
+          "description": "Modified Kilpisjarvi data set with larger x values to enhance correlatedness of model parameters\n- N: number of observations\n- x: year\n- y: average temperature of summer",
+          "urls": "https://github.com/bbbales2/cmdstan-warmup/blob/develop/examples/kilpisjarvi",
+          "data_file": "data/data/kilpisjarvi_mod.json",
+          "references": "bales2019selecting",
+          "added_date": "2020-02-07",
+          "added_by": "Oliver J\u00e4rnefelt"
+        }
+      },
+      "compile_seconds": 35.93953603299997,
+      "sha256_model_library": "705ae86317a9da36d50da131a54be10d450a6c7f1c4ed787b808f6c0379c21ed",
+      "observed_d": 3,
+      "constrained_names": [
+        "alpha",
+        "beta",
+        "sigma"
+      ],
+      "checks": [
+        {
+          "relative_g_error": 1.421536226329674e-06,
+          "relative_hvp_error": 9.441603046388532e-09,
+          "transform_max_abs_error": 0.0
+        },
+        {
+          "relative_g_error": 1.4063930841900519e-06,
+          "relative_hvp_error": 9.441762717188244e-09,
+          "transform_max_abs_error": 6.938893903907228e-17
+        },
+        {
+          "relative_g_error": 1.4370066808990156e-06,
+          "relative_hvp_error": 9.441443559203076e-09,
+          "transform_max_abs_error": 5.551115123125783e-17
+        }
+      ],
+      "seconds_per_point": {
+        "value": 6.363031250344875e-06,
+        "value_grad": 1.0420718750125957e-05,
+        "value_grad_hvp": 0.0004474402499994312
+      },
+      "projected_main_target_seconds": 3.2254133760361583,
+      "budget": {
+        "B": 1024,
+        "remaining": 872,
+        "attempts": 12,
+        "completed": 12,
+        "failed": 0,
+        "denied": 0,
+        "f": 92,
+        "g": 49,
+        "h": 11,
+        "used": 152,
+        "charge_schedule": [
+          1,
+          2,
+          4
+        ],
+        "allocations": {
+          "checks": 1024
+        },
+        "ledger": {
+          "checks": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "denied": 0,
+            "f": 92,
+            "g": 49,
+            "h": 11,
+            "used": 152
+          }
+        }
+      },
+      "native_calls": {
+        "value": 32,
+        "value_grad": 49,
+        "value_hvp": 11
+      },
+      "elapsed_seconds": 35.97286513900002,
+      "peak_child_rss_kib": 1759968
+    }
+  ],
+  "total_used": 760
+}
