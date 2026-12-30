@@ -1,0 +1,177 @@
+{
+  "source_commit": "261d56a006f5ff822c0873b2d36aef1339f0526c",
+  "protocol_merge_commit": "98620d075d6fd707fdd5c2a4afd1b46381daf8bf",
+  "preflight_sha256": "3937db16902e15d42a545dd900752750be56ae428ad7ab80e929c767008fc38f",
+  "preflight_used": 760,
+  "preflight_limit": 5120,
+  "posteriorDB_commit": "5f3bdb64799058fd76bcab0d3fb42f7f4b8f309a",
+  "main_limit": 5324800,
+  "per_arm_checkpoint_limits": {
+    "250": 140288,
+    "1000": 532480
+  },
+  "wall_seconds_per_arm": 300,
+  "targets": [
+    [
+      "wells_data-wells_dist",
+      2,
+      false
+    ],
+    [
+      "radon_mn-radon_pooled",
+      3,
+      false
+    ],
+    [
+      "seeds_data-seeds_stanified_model",
+      26,
+      false
+    ],
+    [
+      "nes1996-nes",
+      10,
+      true
+    ],
+    [
+      "kilpisjarvi_mod-kilpisjarvi",
+      3,
+      true
+    ]
+  ],
+  "arms": [
+    {
+      "id": "adam_1e-3",
+      "config": {
+        "steps": 1000,
+        "batch": 64,
+        "G": 256,
+        "S": 1024,
+        "J": 8,
+        "R": 16,
+        "bootstrap": 200,
+        "lr": 0.001,
+        "common_start": false
+      }
+    },
+    {
+      "id": "adam_1e-4",
+      "config": {
+        "steps": 1000,
+        "batch": 64,
+        "G": 256,
+        "S": 1024,
+        "J": 8,
+        "R": 16,
+        "bootstrap": 200,
+        "lr": 0.0001,
+        "common_start": false
+      }
+    }
+  ],
+  "seed_roots": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "rng_manifest": {
+    "0": {
+      "initial_elbo": 16203982723647937060,
+      "checkpoints": {
+        "250": {
+          "init": 7434755675892716031,
+          "train": 1784231692315648907,
+          "gradient": 921507341075901599,
+          "importance": 11451525360148994388,
+          "curvature": 2247078191807915558,
+          "bootstrap": 7013351417422808871
+        },
+        "1000": {
+          "init": 7434755675892716031,
+          "train": 1784231692315648907,
+          "gradient": 11758146620914575786,
+          "importance": 3498591263696751348,
+          "curvature": 8816585349837855027,
+          "bootstrap": 91099086672027460
+        }
+      }
+    },
+    "1": {
+      "initial_elbo": 13970138602324603668,
+      "checkpoints": {
+        "250": {
+          "init": 77803131892610477,
+          "train": 1216048222597914020,
+          "gradient": 12784050679949912704,
+          "importance": 1254130892113073394,
+          "curvature": 2649289505402657265,
+          "bootstrap": 14237090939500240814
+        },
+        "1000": {
+          "init": 77803131892610477,
+          "train": 1216048222597914020,
+          "gradient": 11043311526315299925,
+          "importance": 2457428551741602193,
+          "curvature": 3493774740422589692,
+          "bootstrap": 8245773656880702301
+        }
+      }
+    },
+    "2": {
+      "initial_elbo": 3432797793856212822,
+      "checkpoints": {
+        "250": {
+          "init": 15529898885419721899,
+          "train": 7277291423512753476,
+          "gradient": 12417640004734321355,
+          "importance": 16548393038417370283,
+          "curvature": 18060501637445056210,
+          "bootstrap": 7725699935755815113
+        },
+        "1000": {
+          "init": 15529898885419721899,
+          "train": 7277291423512753476,
+          "gradient": 8217574471838119559,
+          "importance": 16158204610463950636,
+          "curvature": 17183676754341399845,
+          "bootstrap": 4593249544270548470
+        }
+      }
+    },
+    "3": {
+      "initial_elbo": 8364296203464472334,
+      "checkpoints": {
+        "250": {
+          "init": 17579876663566485232,
+          "train": 17001506023429570679,
+          "gradient": 15284975650770545004,
+          "importance": 2240607243867503729,
+          "curvature": 16491437916398990868,
+          "bootstrap": 1703047725285769289
+        },
+        "1000": {
+          "init": 17579876663566485232,
+          "train": 17001506023429570679,
+          "gradient": 9446913925884336287,
+          "importance": 5696312164487475510,
+          "curvature": 5518388537016083147,
+          "bootstrap": 11465528132054766409
+        }
+      }
+    }
+  },
+  "horizons": [
+    250,
+    1000
+  ],
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "thread_environment": {
+    "OMP_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1,
+    "OPENBLAS_NUM_THREADS": 1
+  },
+  "requirements_sha256": "2d5c370a9475cacc21080e0d574c140dbea9f30818b56fbf34fc34c0d5bee56a",
+  "test_log_sha256": "19cd6fc4eb8f8cd8042fbf5ce399ad0a949e49d7fc226424b0b6463d47b7aa31",
+  "note": "No candidate outcomes inspected; all five targets passed preflight."
+}
