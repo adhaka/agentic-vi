@@ -1,0 +1,16 @@
+kilpisjarvi_mod-kilpisjarvi 250 {'horizon': 250, 'profile': 'kilpisjarvi_mod-kilpisjarvi-250-profile.json', 'used': 136192, 'steps': [250, 250, 250, 250], 'statuses': ['ok', 'ok', 'ok', 'ok']}
+kilpisjarvi_mod-kilpisjarvi 1000 {'horizon': 1000, 'profile': 'kilpisjarvi_mod-kilpisjarvi-1000-profile.json', 'used': 528384, 'steps': [1000, 1000, 1000, 1000], 'statuses': ['ok', 'ok', 'ok', 'ok']}
+earnings-logearn_interaction 250 {'horizon': 250, 'profile': 'earnings-logearn_interaction-250-profile.json', 'used': 136192, 'steps': [250, 250, 250, 250], 'statuses': ['ok', 'ok', 'ok', 'ok']}
+earnings-logearn_interaction 1000 {'horizon': 1000, 'profile': 'earnings-logearn_interaction-1000-profile.json', 'used': 528384, 'steps': [1000, 1000, 1000, 1000], 'statuses': ['ok', 'ok', 'ok', 'ok']}
+kidiq-kidscore_interaction 250 {'horizon': 250, 'profile': 'kidiq-kidscore_interaction-250-profile.json', 'used': 136192, 'steps': [250, 250, 250, 250], 'statuses': ['ok', 'ok', 'ok', 'ok']}
+kidiq-kidscore_interaction 1000 {'horizon': 1000, 'profile': 'kidiq-kidscore_interaction-1000-profile.json', 'used': 528384, 'steps': [1000, 1000, 1000, 1000], 'statuses': ['ok', 'ok', 'ok', 'ok']}
+mesquite-logmesquite 250 {'horizon': 250, 'profile': 'mesquite-logmesquite-250-profile.json', 'used': 136192, 'steps': [250, 250, 250, 250], 'statuses': ['ok', 'ok', 'ok', 'ok']}
+mesquite-logmesquite 1000 {'horizon': 1000, 'profile': 'mesquite-logmesquite-1000-profile.json', 'used': 528384, 'steps': [1000, 1000, 1000, 1000], 'statuses': ['ok', 'ok', 'ok', 'ok']}
+nes2000-nes 250 {'horizon': 250, 'profile': 'nes2000-nes-250-profile.json', 'used': 136192, 'steps': [250, 250, 250, 250], 'statuses': ['ok', 'ok', 'ok', 'ok']}
+nes2000-nes 1000 {'horizon': 1000, 'profile': 'nes2000-nes-1000-profile.json', 'used': 528384, 'steps': [1000, 1000, 1000, 1000], 'statuses': ['ok', 'ok', 'ok', 'ok']}
+diamonds-diamonds 250 {'horizon': 250, 'profile': 'diamonds-diamonds-250-profile.json', 'used': 136192, 'steps': [250, 250, 250, 250], 'statuses': ['ok', 'ok', 'ok', 'ok']}
+diamonds-diamonds 1000 {'horizon': 1000, 'profile': 'diamonds-diamonds-1000-profile.json', 'used': 528384, 'steps': [1000, 1000, 1000, 1000], 'statuses': ['ok', 'ok', 'ok', 'ok']}
+
+real	2m6.104s
+user	2m3.808s
+sys	0m1.689s

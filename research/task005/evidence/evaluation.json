@@ -1,0 +1,6202 @@
+[
+  {
+    "id": "kilpisjarvi_mod-kilpisjarvi",
+    "status": "run_finished",
+    "fits": [
+      {
+        "seed": 0,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 3,
+        "total_coordinates": 3,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "alpha",
+            "status": "ok",
+            "wasserstein_sd": 2.0349658409645857,
+            "mean_error_sd": 2.0195395597214696,
+            "sd_ratio": 0.036808097335073425,
+            "quantile_errors_sd": [
+              3.5800690885238624,
+              2.013612908961128,
+              0.4121997695609669
+            ]
+          },
+          {
+            "name": "beta",
+            "status": "ok",
+            "wasserstein_sd": 25.831349984201477,
+            "mean_error_sd": -1.4903392160362061,
+            "sd_ratio": 33.46699386086883,
+            "quantile_errors_sd": [
+              -55.55698300743126,
+              -1.206241336593322,
+              52.008685234907425
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 3.881309604726368,
+            "mean_error_sd": 2.965170565224911,
+            "sd_ratio": 5.738585418276204,
+            "quantile_errors_sd": [
+              -2.667486261334469,
+              1.9184239251835038,
+              11.936340264699979
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 10.582541809964143,
+        "mean_abs_standardized_mean_error": 2.1583497803275287,
+        "mean_sd_ratio": 13.080795792160037
+      },
+      {
+        "seed": 1,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 3,
+        "total_coordinates": 3,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "alpha",
+            "status": "ok",
+            "wasserstein_sd": 2.0566229345574185,
+            "mean_error_sd": 2.042376353536158,
+            "sd_ratio": 0.039481421264036136,
+            "quantile_errors_sd": [
+              3.599237045367988,
+              2.0365740974026045,
+              0.43804310627442516
+            ]
+          },
+          {
+            "name": "beta",
+            "status": "ok",
+            "wasserstein_sd": 31.428695912536686,
+            "mean_error_sd": -2.9276069449008446,
+            "sd_ratio": 40.14648108873563,
+            "quantile_errors_sd": [
+              -66.83135960789149,
+              -2.881044416753465,
+              61.3031408552436
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 12.495612579206163,
+            "mean_error_sd": 12.490803763886282,
+            "sd_ratio": 8.496352258445878,
+            "quantile_errors_sd": [
+              3.0934791279576825,
+              11.1084070226601,
+              26.62750538124344
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 15.326977142100091,
+        "mean_abs_standardized_mean_error": 5.820262354107761,
+        "mean_sd_ratio": 16.227438256148513
+      },
+      {
+        "seed": 2,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 3,
+        "total_coordinates": 3,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "alpha",
+            "status": "ok",
+            "wasserstein_sd": 2.057526029610232,
+            "mean_error_sd": 2.0440582856344274,
+            "sd_ratio": 0.04775944536122098,
+            "quantile_errors_sd": [
+              3.585964411984683,
+              2.038772497343216,
+              0.4534801571019902
+            ]
+          },
+          {
+            "name": "beta",
+            "status": "ok",
+            "wasserstein_sd": 29.743429810170657,
+            "mean_error_sd": -1.3063951737485267,
+            "sd_ratio": 38.223467020876086,
+            "quantile_errors_sd": [
+              -61.95337859708854,
+              -1.5335354088979407,
+              59.25873165693886
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 30.076271877543604,
+            "mean_error_sd": 30.076271877543594,
+            "sd_ratio": 17.162296097855492,
+            "quantile_errors_sd": [
+              10.049718633847332,
+              27.0123592100193,
+              60.119473088830595
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 20.6257425724415,
+        "mean_abs_standardized_mean_error": 11.142241778975515,
+        "mean_sd_ratio": 18.4778408546976
+      },
+      {
+        "seed": 3,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 3,
+        "total_coordinates": 3,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "alpha",
+            "status": "ok",
+            "wasserstein_sd": 1.981746396032019,
+            "mean_error_sd": 1.962852626934119,
+            "sd_ratio": 0.02701354891579014,
+            "quantile_errors_sd": [
+              3.539524175509021,
+              1.957172457706323,
+              0.3381477465408021
+            ]
+          },
+          {
+            "name": "beta",
+            "status": "ok",
+            "wasserstein_sd": 26.079264618233967,
+            "mean_error_sd": -0.995276428111825,
+            "sd_ratio": 33.55922654361112,
+            "quantile_errors_sd": [
+              -54.02852200379737,
+              -1.0377660283927088,
+              51.868226651869165
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 8.51588098758526,
+            "mean_error_sd": 8.444984783461742,
+            "sd_ratio": 7.675348442429232,
+            "quantile_errors_sd": [
+              0.38248777349333757,
+              7.17854386137667,
+              21.055967938617677
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 12.192297333950416,
+        "mean_abs_standardized_mean_error": 3.8010379461692287,
+        "mean_sd_ratio": 13.75386284498538
+      },
+      {
+        "seed": 0,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 3,
+        "total_coordinates": 3,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "alpha",
+            "status": "ok",
+            "wasserstein_sd": 2.0355609830646344,
+            "mean_error_sd": 2.01988951843235,
+            "sd_ratio": 0.03393045736900435,
+            "quantile_errors_sd": [
+              3.5843001982508316,
+              2.0143766885020407,
+              0.40684477697947813
+            ]
+          },
+          {
+            "name": "beta",
+            "status": "ok",
+            "wasserstein_sd": 14.196083812250684,
+            "mean_error_sd": -1.8762509289284814,
+            "sd_ratio": 18.67437875550001,
+            "quantile_errors_sd": [
+              -30.979747943979692,
+              -1.964532032531124,
+              27.376349253959106
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 9.132181402842447,
+            "mean_error_sd": 9.104349734468817,
+            "sd_ratio": 7.457709979670847,
+            "quantile_errors_sd": [
+              0.9753209343222304,
+              7.924325632213433,
+              21.54173835171512
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 8.454608732719256,
+        "mean_abs_standardized_mean_error": 4.333496727276549,
+        "mean_sd_ratio": 8.722006397513285
+      },
+      {
+        "seed": 1,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 3,
+        "total_coordinates": 3,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "alpha",
+            "status": "ok",
+            "wasserstein_sd": 2.056622019992702,
+            "mean_error_sd": 2.042023068615723,
+            "sd_ratio": 0.0367815794176608,
+            "quantile_errors_sd": [
+              3.602043409946346,
+              2.0360954464287944,
+              0.4328272869059801
+            ]
+          },
+          {
+            "name": "beta",
+            "status": "ok",
+            "wasserstein_sd": 16.269208615057014,
+            "mean_error_sd": -2.165634432430923,
+            "sd_ratio": 21.267095260264682,
+            "quantile_errors_sd": [
+              -34.832055611158616,
+              -2.2830899909182496,
+              30.91987801786732
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 21.62536850220397,
+            "mean_error_sd": 21.62536850220397,
+            "sd_ratio": 10.74274820160031,
+            "quantile_errors_sd": [
+              8.731482129174964,
+              20.054279129513596,
+              39.81922256849552
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 13.31706637908456,
+        "mean_abs_standardized_mean_error": 8.611008667750205,
+        "mean_sd_ratio": 10.682208347094218
+      },
+      {
+        "seed": 2,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 3,
+        "total_coordinates": 3,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "alpha",
+            "status": "ok",
+            "wasserstein_sd": 2.057984397064305,
+            "mean_error_sd": 2.044296808461086,
+            "sd_ratio": 0.04625252856682115,
+            "quantile_errors_sd": [
+              3.589476870569454,
+              2.03838203597779,
+              0.4508511499874319
+            ]
+          },
+          {
+            "name": "beta",
+            "status": "ok",
+            "wasserstein_sd": 15.186802952852252,
+            "mean_error_sd": -1.5582544914250622,
+            "sd_ratio": 19.989321398748103,
+            "quantile_errors_sd": [
+              -32.744455245803316,
+              -1.4927145535649156,
+              29.540289037948753
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 43.45944692546526,
+            "mean_error_sd": 43.45944692546525,
+            "sd_ratio": 21.012624988830996,
+            "quantile_errors_sd": [
+              17.851197929812432,
+              39.87193140841617,
+              81.19636954398582
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 20.234744758460604,
+        "mean_abs_standardized_mean_error": 15.6873327417838,
+        "mean_sd_ratio": 13.68273297204864
+      },
+      {
+        "seed": 3,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 3,
+        "total_coordinates": 3,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "alpha",
+            "status": "ok",
+            "wasserstein_sd": 1.9815895771916852,
+            "mean_error_sd": 1.9626803279536076,
+            "sd_ratio": 0.027879078421251775,
+            "quantile_errors_sd": [
+              3.5369681028623416,
+              1.9573156550445223,
+              0.3389281136979351
+            ]
+          },
+          {
+            "name": "beta",
+            "status": "ok",
+            "wasserstein_sd": 15.46316133636374,
+            "mean_error_sd": -1.5408366311947652,
+            "sd_ratio": 20.39728237993277,
+            "quantile_errors_sd": [
+              -33.44545225580602,
+              -1.5568680873403233,
+              30.5581924503235
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 19.710723143072023,
+            "mean_error_sd": 19.71056940563691,
+            "sd_ratio": 10.63498283470004,
+            "quantile_errors_sd": [
+              7.310382242554308,
+              17.90449982350047,
+              37.8123541535779
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 12.385158018875815,
+        "mean_abs_standardized_mean_error": 7.738028788261761,
+        "mean_sd_ratio": 10.35338143101802
+      }
+    ]
+  },
+  {
+    "id": "earnings-logearn_interaction",
+    "status": "run_finished",
+    "fits": [
+      {
+        "seed": 0,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 10.091820574931077,
+            "mean_error_sd": -10.091820574931074,
+            "sd_ratio": 0.8121041689024492,
+            "quantile_errors_sd": [
+              -9.799182135714343,
+              -10.0863913406923,
+              -10.399899963858335
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 48.136306906515564,
+            "mean_error_sd": -1.7627442538927243,
+            "sd_ratio": 61.32959224081432,
+            "quantile_errors_sd": [
+              -101.11024092433875,
+              -1.9856618311465513,
+              95.96022490489058
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 0.44679987784266934,
+            "mean_error_sd": -0.44678929041787285,
+            "sd_ratio": 0.9475743721063119,
+            "quantile_errors_sd": [
+              -0.3786973257969356,
+              -0.44056027400678727,
+              -0.5070778574883756
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 19.117378864388055,
+            "mean_error_sd": 11.266887306102234,
+            "sd_ratio": 22.003230509996772,
+            "quantile_errors_sd": [
+              -23.10341114185972,
+              11.052625121858227,
+              45.99342278535144
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 26.945996390142955,
+            "mean_error_sd": 17.45914535653453,
+            "sd_ratio": 36.887341743100386,
+            "quantile_errors_sd": [
+              -22.690323089239705,
+              8.91780852770273,
+              87.17051310439854
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 20.947660522764064,
+        "mean_abs_standardized_mean_error": 8.205477356375686,
+        "mean_sd_ratio": 24.39596860698405
+      },
+      {
+        "seed": 1,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 9.322779632583291,
+            "mean_error_sd": -9.322779632583291,
+            "sd_ratio": 0.704794100444368,
+            "quantile_errors_sd": [
+              -8.841006509040783,
+              -9.313423320410626,
+              -9.801398047417319
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 18.497603908977485,
+            "mean_error_sd": -3.9894589455379252,
+            "sd_ratio": 23.823383718754553,
+            "quantile_errors_sd": [
+              -41.50474454431558,
+              -3.9774676362480537,
+              33.78880971826792
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 0.42479880232285405,
+            "mean_error_sd": -0.15689564385402835,
+            "sd_ratio": 0.49020318294000625,
+            "quantile_errors_sd": [
+              0.6651272982734192,
+              -0.14245224948764668,
+              -0.9817882572649445
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 14.107880566452796,
+            "mean_error_sd": 12.31956988417268,
+            "sd_ratio": 12.785155128791638,
+            "quantile_errors_sd": [
+              -6.640578630285112,
+              12.269886820984981,
+              31.869626536988438
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 141.24316272093515,
+            "mean_error_sd": 141.21562105331355,
+            "sd_ratio": 97.13357359475197,
+            "quantile_errors_sd": [
+              29.87238446742752,
+              120.78118163049393,
+              325.8219975849435
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 36.719245126254314,
+        "mean_abs_standardized_mean_error": 33.400865031892295,
+        "mean_sd_ratio": 26.98742194513651
+      },
+      {
+        "seed": 2,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 8.995495981729437,
+            "mean_error_sd": -8.995495981729437,
+            "sd_ratio": 0.7035135527215628,
+            "quantile_errors_sd": [
+              -8.539316730421065,
+              -8.980023480343231,
+              -9.490007513739638
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 22.087013621053373,
+            "mean_error_sd": 17.131035749721704,
+            "sd_ratio": 22.097177458598438,
+            "quantile_errors_sd": [
+              -17.024130226314146,
+              17.18007676591681,
+              51.75103887277008
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 0.2708209346955264,
+            "mean_error_sd": -0.01155752969025107,
+            "sd_ratio": 0.6629226303186849,
+            "quantile_errors_sd": [
+              0.5167522688873286,
+              -0.00963831525183653,
+              -0.5450860795514759
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 15.695464265749237,
+            "mean_error_sd": -8.556370815292578,
+            "sd_ratio": 18.746834435982283,
+            "quantile_errors_sd": [
+              -37.999770183597406,
+              -8.285124207980193,
+              20.525616142188056
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 122.25063804051976,
+            "mean_error_sd": 122.20416238352206,
+            "sd_ratio": 77.56466494881037,
+            "quantile_errors_sd": [
+              30.708367293360222,
+              106.94300934419385,
+              266.7721548355727
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 33.85988656874947,
+        "mean_abs_standardized_mean_error": 31.379724491991205,
+        "mean_sd_ratio": 23.955022605286267
+      },
+      {
+        "seed": 3,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 11.469993910652985,
+            "mean_error_sd": -11.469993910652985,
+            "sd_ratio": 0.7589625554337496,
+            "quantile_errors_sd": [
+              -11.098332420876325,
+              -11.465682887881579,
+              -11.85643958671841
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 47.61759998659286,
+            "mean_error_sd": 47.531262676654386,
+            "sd_ratio": 20.662629081998837,
+            "quantile_errors_sd": [
+              15.576973306548147,
+              47.181166086493974,
+              80.07142869608377
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 0.44432611583503784,
+            "mean_error_sd": 0.4441958735963547,
+            "sd_ratio": 1.128030394267919,
+            "quantile_errors_sd": [
+              0.25006318847942677,
+              0.43321670685994007,
+              0.6934991264644564
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 47.858064306121776,
+            "mean_error_sd": -47.81991239354625,
+            "sd_ratio": 18.823565999063447,
+            "quantile_errors_sd": [
+              -76.97063133163944,
+              -47.75090222821733,
+              -18.36513308439387
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 27.576191784224065,
+            "mean_error_sd": 16.656150087056496,
+            "sd_ratio": 39.81652449046696,
+            "quantile_errors_sd": [
+              -24.83982904198314,
+              7.272531924847316,
+              87.46071891476625
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 26.993235220685346,
+        "mean_abs_standardized_mean_error": 24.784302988301295,
+        "mean_sd_ratio": 16.237942504246185
+      },
+      {
+        "seed": 0,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 9.910873777676375,
+            "mean_error_sd": -9.910873777676374,
+            "sd_ratio": 0.7307515053481316,
+            "quantile_errors_sd": [
+              -9.486444325514377,
+              -9.903205687417163,
+              -10.32762211163956
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 31.17094468449916,
+            "mean_error_sd": 10.119118940607711,
+            "sd_ratio": 38.61969476216273,
+            "quantile_errors_sd": [
+              -51.471145995642786,
+              10.560600945966502,
+              72.24349046916356
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 0.5962096612764032,
+            "mean_error_sd": -0.5962096612764032,
+            "sd_ratio": 0.8636979959001457,
+            "quantile_errors_sd": [
+              -0.37247100367128716,
+              -0.5818926898642528,
+              -0.794593101147649
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 9.876377164957995,
+            "mean_error_sd": 1.3600044295428333,
+            "sd_ratio": 13.282777036489163,
+            "quantile_errors_sd": [
+              -19.02700426012798,
+              1.3254253888230503,
+              21.508913612850268
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 55.420203250464894,
+            "mean_error_sd": 54.1177236889602,
+            "sd_ratio": 50.62604378606935,
+            "quantile_errors_sd": [
+              -4.890897511790575,
+              43.227817449599705,
+              149.22184821752649
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 21.394921707774966,
+        "mean_abs_standardized_mean_error": 15.220786099612704,
+        "mean_sd_ratio": 20.824593017193905
+      },
+      {
+        "seed": 1,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 9.109265080194229,
+            "mean_error_sd": -9.109265080194225,
+            "sd_ratio": 0.6151413168164082,
+            "quantile_errors_sd": [
+              -8.5101430218441,
+              -9.090975591429904,
+              -9.741759107461906
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 12.397971339342025,
+            "mean_error_sd": 9.125457512779576,
+            "sd_ratio": 13.325741829665871,
+            "quantile_errors_sd": [
+              -11.349074833898381,
+              9.201432720471859,
+              29.512139187461564
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 0.5414866575767696,
+            "mean_error_sd": -0.32878208453022956,
+            "sd_ratio": 0.4068110077609445,
+            "quantile_errors_sd": [
+              0.6393104564064505,
+              -0.3225786804841983,
+              -1.289112865702506
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 5.355067878550684,
+            "mean_error_sd": 0.21187208826855564,
+            "sd_ratio": 7.686206904871068,
+            "quantile_errors_sd": [
+              -10.897055441247437,
+              0.1430064500305306,
+              11.285027538333498
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 209.29827520713565,
+            "mean_error_sd": 209.29827520713565,
+            "sd_ratio": 114.01703610944887,
+            "quantile_errors_sd": [
+              69.80083578984107,
+              187.6062673036572,
+              421.9401826144468
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 47.34041323255987,
+        "mean_abs_standardized_mean_error": 45.61473039458165,
+        "mean_sd_ratio": 27.210187433712633
+      },
+      {
+        "seed": 2,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 9.116773101429212,
+            "mean_error_sd": -9.11677310142921,
+            "sd_ratio": 0.5612072505645563,
+            "quantile_errors_sd": [
+              -8.422716828459818,
+              -9.103703064281495,
+              -9.840548269343696
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 11.766345128731349,
+            "mean_error_sd": 9.486134616083712,
+            "sd_ratio": 11.888594643296933,
+            "quantile_errors_sd": [
+              -8.28244226111478,
+              9.502068727261177,
+              27.51811470753516
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 0.3869561976944678,
+            "mean_error_sd": 0.0947457026386994,
+            "sd_ratio": 0.528696488826402,
+            "quantile_errors_sd": [
+              0.850890596863851,
+              0.10192510916787913,
+              -0.6637677431535417
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 7.229736926031774,
+            "mean_error_sd": -0.7732561733394167,
+            "sd_ratio": 10.031613043215412,
+            "quantile_errors_sd": [
+              -15.928392430357261,
+              -0.7511606998946628,
+              13.860690113148204
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 188.38920846712224,
+            "mean_error_sd": 188.38920846712224,
+            "sd_ratio": 97.57377465776081,
+            "quantile_errors_sd": [
+              66.25155725041915,
+              169.33571174148287,
+              370.7665112113008
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 43.37780396420181,
+        "mean_abs_standardized_mean_error": 41.572023612122656,
+        "mean_sd_ratio": 24.11677721673282
+      },
+      {
+        "seed": 3,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 11.971293052818575,
+            "mean_error_sd": -11.971293052818575,
+            "sd_ratio": 0.6998228760798876,
+            "quantile_errors_sd": [
+              -11.4828150992855,
+              -11.968576198913922,
+              -12.44253222187524
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 22.05170185150841,
+            "mean_error_sd": 21.88360808495788,
+            "sd_ratio": 11.871269694019395,
+            "quantile_errors_sd": [
+              4.302111896545118,
+              21.87314422870001,
+              39.56522623521505
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 0.9492691557633552,
+            "mean_error_sd": 0.9492691557633552,
+            "sd_ratio": 1.0582774084670958,
+            "quantile_errors_sd": [
+              0.8304899445185675,
+              0.9558182794971928,
+              1.0682817639440256
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 15.335220876474294,
+            "mean_error_sd": -14.450581845117599,
+            "sd_ratio": 11.758105289396482,
+            "quantile_errors_sd": [
+              -32.25051480204593,
+              -14.490074089365983,
+              3.0516761459035266
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 46.348462832382445,
+            "mean_error_sd": 43.40337560142595,
+            "sd_ratio": 50.71061970587399,
+            "quantile_errors_sd": [
+              -12.206399176694687,
+              31.754551632893666,
+              138.39982352181661
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 19.331189553789415,
+        "mean_abs_standardized_mean_error": 18.53162554801667,
+        "mean_sd_ratio": 15.21961899476737
+      }
+    ]
+  },
+  {
+    "id": "kidiq-kidscore_interaction",
+    "status": "run_finished",
+    "fits": [
+      {
+        "seed": 0,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 1.0290801089854373,
+            "mean_error_sd": 0.8277274898466095,
+            "sd_ratio": 0.04831620102539242,
+            "quantile_errors_sd": [
+              2.3799407063890086,
+              0.8308700622282391,
+              -0.7434295239414037
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 3.349278179287132,
+            "mean_error_sd": -3.3492404000548395,
+            "sd_ratio": 0.1361073412131838,
+            "quantile_errors_sd": [
+              -1.92446680467359,
+              -3.3581661638056124,
+              -4.798242286861325
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 5.549083631381675,
+            "mean_error_sd": -5.549083631381676,
+            "sd_ratio": 2.3634876051890563,
+            "quantile_errors_sd": [
+              -7.822735924803913,
+              -5.530625391796165,
+              -3.404854588532939
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 7.85296049164236,
+            "mean_error_sd": 7.85296049164236,
+            "sd_ratio": 1.7246316498359695,
+            "quantile_errors_sd": [
+              6.675103825141108,
+              7.858327507910512,
+              9.04407118462827
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 27.330034643979573,
+            "mean_error_sd": -27.330034643979555,
+            "sd_ratio": 1.0319292471121686,
+            "quantile_errors_sd": [
+              -26.938406977688874,
+              -27.5260248873186,
+              -27.11382552986433
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 9.022087411055235,
+        "mean_abs_standardized_mean_error": 8.981809331381008,
+        "mean_sd_ratio": 1.0608944088751542
+      },
+      {
+        "seed": 1,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 1.0347550578908606,
+            "mean_error_sd": 0.8383574792508317,
+            "sd_ratio": 0.050398852218853686,
+            "quantile_errors_sd": [
+              2.3863703201199318,
+              0.8419104364244434,
+              -0.7307005263623941
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 3.4023688237762,
+            "mean_error_sd": -3.4022669804259795,
+            "sd_ratio": 0.05361861854983711,
+            "quantile_errors_sd": [
+              -1.8413022705015305,
+              -3.41171190399542,
+              -4.984001549080071
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 3.644090719073409,
+            "mean_error_sd": -3.644090719073409,
+            "sd_ratio": 1.581392916484081,
+            "quantile_errors_sd": [
+              -4.618733584041752,
+              -3.643250009616845,
+              -2.7012984810699727
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 6.0612566768692995,
+            "mean_error_sd": 6.0612566768692995,
+            "sd_ratio": 1.4575458583087573,
+            "quantile_errors_sd": [
+              5.333670976026845,
+              6.0476613238270485,
+              6.826392502689496
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 23.375223832846377,
+            "mean_error_sd": -23.375176271278814,
+            "sd_ratio": 2.902675005396269,
+            "quantile_errors_sd": [
+              -25.203095652471614,
+              -23.94820896769141,
+              -19.657463342384425
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 7.503539022091229,
+        "mean_abs_standardized_mean_error": 7.464229625379668,
+        "mean_sd_ratio": 1.2091262501915598
+      },
+      {
+        "seed": 2,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 1.1226225195566046,
+            "mean_error_sd": 0.9724480282592951,
+            "sd_ratio": 0.05226421276908455,
+            "quantile_errors_sd": [
+              2.5179752239051827,
+              0.9758227702457956,
+              -0.5932606227982243
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 3.2828031023515565,
+            "mean_error_sd": -3.282647899475423,
+            "sd_ratio": 0.050538776002226796,
+            "quantile_errors_sd": [
+              -1.7150401992947202,
+              -3.2922890476716593,
+              -4.869291772381118
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 2.0066185656067836,
+            "mean_error_sd": -1.9797043282203888,
+            "sd_ratio": 2.077558581295691,
+            "quantile_errors_sd": [
+              -3.7538583591384787,
+              -1.979873345367763,
+              -0.1599511390419323
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 4.177627432635416,
+            "mean_error_sd": 4.1773117380745,
+            "sd_ratio": 2.3117939980993008,
+            "quantile_errors_sd": [
+              2.0782044836270015,
+              4.167550874472008,
+              6.345569701876638
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 22.88082712267524,
+            "mean_error_sd": -22.880827122675235,
+            "sd_ratio": 2.5080229185377263,
+            "quantile_errors_sd": [
+              -24.510104353237644,
+              -23.29646548334613,
+              -19.940384209483305
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 6.69409974856512,
+        "mean_abs_standardized_mean_error": 6.6585878233409685,
+        "mean_sd_ratio": 1.400035697340806
+      },
+      {
+        "seed": 3,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 1.0089176205463173,
+            "mean_error_sd": 0.7971695634721713,
+            "sd_ratio": 0.051836123933820165,
+            "quantile_errors_sd": [
+              2.342766156980657,
+              0.8008876271541111,
+              -0.7703310294717137
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 3.2518222853832985,
+            "mean_error_sd": -3.2516793655272367,
+            "sd_ratio": 0.062058283465854985,
+            "quantile_errors_sd": [
+              -1.7040674751122515,
+              -3.260566358502537,
+              -4.820707915008379
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 3.8063239417068235,
+            "mean_error_sd": -1.689735718868769,
+            "sd_ratio": 5.446633201680756,
+            "quantile_errors_sd": [
+              -8.825664546001292,
+              -1.7495523424669055,
+              5.69768680544687
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 1.4776384052417468,
+            "mean_error_sd": -1.1334942409636974,
+            "sd_ratio": 2.4306145159024912,
+            "quantile_errors_sd": [
+              -3.554108049736927,
+              -1.1061621493409712,
+              1.2186483019359884
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 27.49531388760551,
+            "mean_error_sd": -27.49531388760549,
+            "sd_ratio": 1.0886739300602426,
+            "quantile_errors_sd": [
+              -27.101315577971885,
+              -27.72500041271296,
+              -27.143101301928883
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 7.408003228096739,
+        "mean_abs_standardized_mean_error": 6.873478555287472,
+        "mean_sd_ratio": 1.8159632110086328
+      },
+      {
+        "seed": 0,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 1.0458792850655632,
+            "mean_error_sd": 0.8527802770518255,
+            "sd_ratio": 0.04636651858000725,
+            "quantile_errors_sd": [
+              2.4075419209774864,
+              0.8563763298983934,
+              -0.723032145209759
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 3.364998704126718,
+            "mean_error_sd": -3.364939014970749,
+            "sd_ratio": 0.11690006830736557,
+            "quantile_errors_sd": [
+              -1.9070428335407004,
+              -3.3738114708788314,
+              -4.844306193278659
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 3.787642667774056,
+            "mean_error_sd": -3.7876426677740564,
+            "sd_ratio": 1.3527634050965907,
+            "quantile_errors_sd": [
+              -4.354822436459363,
+              -3.759669136321082,
+              -3.2290233371014234
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 6.08199449367888,
+            "mean_error_sd": 6.081994493678879,
+            "sd_ratio": 0.9942495898675755,
+            "quantile_errors_sd": [
+              6.087103061525574,
+              6.087971541738174,
+              6.06245020662157
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 26.25611839820601,
+            "mean_error_sd": -26.256118398206002,
+            "sd_ratio": 1.3795226403008407,
+            "quantile_errors_sd": [
+              -26.37921665345456,
+              -26.48345365569224,
+              -25.39589367408047
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 8.107326709770245,
+        "mean_abs_standardized_mean_error": 8.068694970336303,
+        "mean_sd_ratio": 0.777960444430476
+      },
+      {
+        "seed": 1,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 1.053309812647958,
+            "mean_error_sd": 0.8637293765465772,
+            "sd_ratio": 0.04530906325846274,
+            "quantile_errors_sd": [
+              2.4208255537808863,
+              0.8675006100387105,
+              -0.7121304595932074
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 3.4137956384096992,
+            "mean_error_sd": -3.4136917627564034,
+            "sd_ratio": 0.04869664151305781,
+            "quantile_errors_sd": [
+              -1.8440145559742027,
+              -3.4229306866979416,
+              -5.005250702792641
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 2.0234317750854625,
+            "mean_error_sd": -2.023431775085463,
+            "sd_ratio": 1.0130474291389828,
+            "quantile_errors_sd": [
+              -2.041986855056097,
+              -2.0043794975638973,
+              -2.009327116820764
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 4.373776537218205,
+            "mean_error_sd": 4.373776537218205,
+            "sd_ratio": 0.9563253100408232,
+            "quantile_errors_sd": [
+              4.486076082673457,
+              4.370980094289677,
+              4.279132237621219
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 19.47036188967552,
+            "mean_error_sd": -19.46342083414907,
+            "sd_ratio": 4.1178938212646505,
+            "quantile_errors_sd": [
+              -23.103825629801282,
+              -20.222799809942785,
+              -13.525521758953834
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 6.066935130607369,
+        "mean_abs_standardized_mean_error": 6.0276100571511435,
+        "mean_sd_ratio": 1.2362544530431954
+      },
+      {
+        "seed": 2,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 1.1379688488788315,
+            "mean_error_sd": 0.9895348693647339,
+            "sd_ratio": 0.045022546141312986,
+            "quantile_errors_sd": [
+              2.5455781861226177,
+              0.9932586980353385,
+              -0.5874246528839007
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 3.2852661423778455,
+            "mean_error_sd": -3.285110303013054,
+            "sd_ratio": 0.046730322646534324,
+            "quantile_errors_sd": [
+              -1.7126879110621236,
+              -3.2938370046386196,
+              -4.879369917154308
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 1.2001806216860536,
+            "mean_error_sd": -1.200180621686055,
+            "sd_ratio": 1.3643482598321108,
+            "quantile_errors_sd": [
+              -1.7830167638637142,
+              -1.1860197073560874,
+              -0.6063077534347538
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 3.3458776664467487,
+            "mean_error_sd": 3.3458776664467487,
+            "sd_ratio": 1.478018770326975,
+            "quantile_errors_sd": [
+              2.581600603314349,
+              3.346224630497672,
+              4.15039419422194
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 18.353739585820716,
+            "mean_error_sd": -18.35307597697541,
+            "sd_ratio": 3.683275984279105,
+            "quantile_errors_sd": [
+              -21.710123477512816,
+              -18.925407638192112,
+              -13.161039035306452
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 5.464606573042039,
+        "mean_abs_standardized_mean_error": 5.434755887497201,
+        "mean_sd_ratio": 1.3234791766452076
+      },
+      {
+        "seed": 3,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 5,
+        "total_coordinates": 5,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 1.025288394008321,
+            "mean_error_sd": 0.8237559290474187,
+            "sd_ratio": 0.05106078894547224,
+            "quantile_errors_sd": [
+              2.372184085549604,
+              0.8271142071577922,
+              -0.7438618762521432
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 3.2226526957101043,
+            "mean_error_sd": -3.2224961722199708,
+            "sd_ratio": 0.0626240776168257,
+            "quantile_errors_sd": [
+              -1.6757497373587449,
+              -3.2314188512800217,
+              -4.79067139599755
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 1.8387949908637558,
+            "mean_error_sd": 0.6200449959084319,
+            "sd_ratio": 3.22183671531725,
+            "quantile_errors_sd": [
+              -3.0229986810720235,
+              0.6419897936089881,
+              4.306745154471181
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 1.5141675847788572,
+            "mean_error_sd": 1.513450464331514,
+            "sd_ratio": 1.5189463114459258,
+            "quantile_errors_sd": [
+              0.6500066614120023,
+              1.5222437522158148,
+              2.3477814650305793
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 27.00770855549182,
+            "mean_error_sd": -27.00770855549182,
+            "sd_ratio": 1.2353296293850464,
+            "quantile_errors_sd": [
+              -26.829268873951786,
+              -27.253562371335153,
+              -26.397695708651607
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 6.921722444170572,
+        "mean_abs_standardized_mean_error": 6.637491223399832,
+        "mean_sd_ratio": 1.217959504542104
+      }
+    ]
+  },
+  {
+    "id": "bball_drive_event_0-hmm_drive_0",
+    "status": "preflight_failed",
+    "fits": []
+  },
+  {
+    "id": "bball_drive_event_1-hmm_drive_1",
+    "status": "preflight_failed",
+    "fits": []
+  },
+  {
+    "id": "mesquite-logmesquite",
+    "status": "run_finished",
+    "fits": [
+      {
+        "seed": 0,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 8,
+        "total_coordinates": 8,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 32.10085602869431,
+            "mean_error_sd": -32.10085602869431,
+            "sd_ratio": 3.9737681880607614,
+            "quantile_errors_sd": [
+              -36.96848034825881,
+              -32.09611358338934,
+              -27.19564502420426
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 2.19596096402986,
+            "mean_error_sd": -2.0182527873766993,
+            "sd_ratio": 2.690438241913178,
+            "quantile_errors_sd": [
+              -4.826017183915966,
+              -1.9765903534272193,
+              0.7083181327767814
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 6.229702947772743,
+            "mean_error_sd": -6.1709660709538126,
+            "sd_ratio": 4.174679337900876,
+            "quantile_errors_sd": [
+              -11.324640654102165,
+              -6.159152231238522,
+              -1.0025759577586812
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 2.0994282241972355,
+            "mean_error_sd": 0.805887322599837,
+            "sd_ratio": 3.498388964366507,
+            "quantile_errors_sd": [
+              -3.2994184847147356,
+              0.7911963300109861,
+              4.910828080480701
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 2.619388534253645,
+            "mean_error_sd": -2.3875110943305926,
+            "sd_ratio": 3.0098358766335935,
+            "quantile_errors_sd": [
+              -5.635987108027984,
+              -2.3736976678121615,
+              0.9307479854347549
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 5.603910658410791,
+            "mean_error_sd": -3.8325758155123077,
+            "sd_ratio": 6.789959020645339,
+            "quantile_errors_sd": [
+              -13.390406113385458,
+              -3.8615529111786184,
+              5.641581216690795
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 26.94406993003063,
+            "mean_error_sd": 26.94361445905342,
+            "sd_ratio": 7.921013509950473,
+            "quantile_errors_sd": [
+              15.632486733306656,
+              26.899931338484933,
+              38.49086575885233
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 168.8905516024932,
+            "mean_error_sd": 168.7884420640343,
+            "sd_ratio": 372.2733775553587,
+            "quantile_errors_sd": [
+              2.8706299358498586,
+              71.64920634559537,
+              625.495895236194
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 30.835483611235297,
+        "mean_abs_standardized_mean_error": 30.381013205319412,
+        "mean_sd_ratio": 50.54143258685368
+      },
+      {
+        "seed": 1,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 8,
+        "total_coordinates": 8,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 23.020772998385215,
+            "mean_error_sd": -23.020772998385223,
+            "sd_ratio": 2.2500506698687115,
+            "quantile_errors_sd": [
+              -25.04959051247043,
+              -23.030081036933755,
+              -20.980318850904002
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 0.9397019531284833,
+            "mean_error_sd": 0.728584342657643,
+            "sd_ratio": 1.8809493394994983,
+            "quantile_errors_sd": [
+              -0.7717600004630033,
+              0.7509262192782922,
+              2.1510259124309847
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 1.2177864396191749,
+            "mean_error_sd": 0.494842300457274,
+            "sd_ratio": 2.4446719983035314,
+            "quantile_errors_sd": [
+              -1.8265221937288416,
+              0.4752445870853188,
+              2.8761293906180048
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 2.4753164376434054,
+            "mean_error_sd": 2.4753164376434054,
+            "sd_ratio": 1.5887629136039423,
+            "quantile_errors_sd": [
+              1.4886490307121136,
+              2.497123243903958,
+              3.4359180703256134
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 3.7473084625330566,
+            "mean_error_sd": 3.7473084625330566,
+            "sd_ratio": 1.6843568472378092,
+            "quantile_errors_sd": [
+              2.574993070184465,
+              3.7693842073671284,
+              4.861126722145812
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 3.7203732867028303,
+            "mean_error_sd": -2.8344724232978913,
+            "sd_ratio": 4.55050652085595,
+            "quantile_errors_sd": [
+              -8.593825766728482,
+              -2.941304267515915,
+              3.050447209052343
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 12.225008177209984,
+            "mean_error_sd": 12.225008177209984,
+            "sd_ratio": 3.7124681900812497,
+            "quantile_errors_sd": [
+              7.880054550703716,
+              12.223269639552006,
+              16.686417134652228
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 19.99151329937448,
+            "mean_error_sd": 19.99151329937448,
+            "sd_ratio": 10.677513747918166,
+            "quantile_errors_sd": [
+              7.794670951728209,
+              18.169554994957835,
+              38.28921861109871
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 8.417222631824579,
+        "mean_abs_standardized_mean_error": 8.18972730519487,
+        "mean_sd_ratio": 3.598660028421107
+      },
+      {
+        "seed": 2,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 8,
+        "total_coordinates": 8,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 13.958400559005474,
+            "mean_error_sd": -13.958400559005474,
+            "sd_ratio": 3.399410026832819,
+            "quantile_errors_sd": [
+              -17.834907204112238,
+              -13.969175626458625,
+              -9.957330598315815
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 5.74102280502933,
+            "mean_error_sd": 5.741022805029331,
+            "sd_ratio": 1.6177444274765496,
+            "quantile_errors_sd": [
+              4.739264639008872,
+              5.726249613718234,
+              6.752060376192557
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 1.0226638797354286,
+            "mean_error_sd": -0.6244216703818964,
+            "sd_ratio": 2.114061010261905,
+            "quantile_errors_sd": [
+              -2.443554539333924,
+              -0.5939995230004013,
+              1.1377721962882328
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 2.224088076327567,
+            "mean_error_sd": -2.2237210571314967,
+            "sd_ratio": 1.7361168564470022,
+            "quantile_errors_sd": [
+              -3.4596404339356015,
+              -2.226269608229464,
+              -0.9848498214403961
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 1.8160549256722855,
+            "mean_error_sd": 1.8157298135410194,
+            "sd_ratio": 1.6553640379205647,
+            "quantile_errors_sd": [
+              0.7300895912006016,
+              1.8140765755647847,
+              2.9170502300938783
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 2.3861354382364897,
+            "mean_error_sd": -2.028719493116127,
+            "sd_ratio": 3.0740825175804987,
+            "quantile_errors_sd": [
+              -5.526666801710356,
+              -2.0006314488389085,
+              1.3480244559708274
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 9.062554856997926,
+            "mean_error_sd": 9.06001838588303,
+            "sd_ratio": 4.2567603237922205,
+            "quantile_errors_sd": [
+              3.720152510365707,
+              9.099182762568182,
+              14.385282908792883
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 31.183770101599226,
+            "mean_error_sd": 31.181832812729688,
+            "sd_ratio": 25.14585838437031,
+            "quantile_errors_sd": [
+              5.88766288225566,
+              24.95439944793661,
+              77.17058507852644
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 8.424336330325467,
+        "mean_abs_standardized_mean_error": 8.329233324602258,
+        "mean_sd_ratio": 5.374924698085233
+      },
+      {
+        "seed": 3,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 8,
+        "total_coordinates": 8,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 34.121255695540405,
+            "mean_error_sd": -34.12125569554041,
+            "sd_ratio": 3.841833515961949,
+            "quantile_errors_sd": [
+              -38.82548006551053,
+              -34.10454510492253,
+              -29.55152197477186
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 2.871460999375628,
+            "mean_error_sd": 2.552908934583763,
+            "sd_ratio": 3.3349377598672407,
+            "quantile_errors_sd": [
+              -1.3654669594289965,
+              2.5286086620089647,
+              6.399727409732957
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 4.783380728584394,
+            "mean_error_sd": -3.6982589115769215,
+            "sd_ratio": 5.59623249457439,
+            "quantile_errors_sd": [
+              -11.23530746635293,
+              -3.6892233744634666,
+              3.6974426158256612
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 5.73345794102937,
+            "mean_error_sd": -4.780961370294884,
+            "sd_ratio": 6.087375886164377,
+            "quantile_errors_sd": [
+              -13.102984442388468,
+              -4.810682970037114,
+              3.5737619841182307
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 2.6333395639755213,
+            "mean_error_sd": -1.338709822352866,
+            "sd_ratio": 4.004407365422122,
+            "quantile_errors_sd": [
+              -6.266908136558685,
+              -1.3034640461727574,
+              3.612542243577227
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 6.474626239181825,
+            "mean_error_sd": -1.0636079590116425,
+            "sd_ratio": 9.030690895074848,
+            "quantile_errors_sd": [
+              -14.15639578491718,
+              -1.1273244779878282,
+              12.370253405686432
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 5.274922292766494,
+            "mean_error_sd": 4.6097889019074865,
+            "sd_ratio": 5.370359007215735,
+            "quantile_errors_sd": [
+              -2.612143325680852,
+              4.6408235867168735,
+              11.660898404028522
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 379.0334132171765,
+            "mean_error_sd": 379.0334132171765,
+            "sd_ratio": 391.33840908940334,
+            "quantile_errors_sd": [
+              63.18499988212843,
+              264.0822539286975,
+              1038.1173359790523
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 55.115732084703765,
+        "mean_abs_standardized_mean_error": 53.89986310155556,
+        "mean_sd_ratio": 53.575530751710495
+      },
+      {
+        "seed": 0,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 8,
+        "total_coordinates": 8,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 29.72744488832872,
+            "mean_error_sd": -29.727444888328726,
+            "sd_ratio": 3.5573796284061774,
+            "quantile_errors_sd": [
+              -33.861777222540965,
+              -29.71073612297766,
+              -25.518293689634053
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 1.3487226905205234,
+            "mean_error_sd": -0.6789261244297893,
+            "sd_ratio": 2.551829745059225,
+            "quantile_errors_sd": [
+              -3.2632595656001615,
+              -0.6780899401714134,
+              1.8592538217426706
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 4.814506665898334,
+            "mean_error_sd": -4.68168742706761,
+            "sd_ratio": 3.930039281317739,
+            "quantile_errors_sd": [
+              -9.356848787184088,
+              -4.705386856685391,
+              0.0737283554514928
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 2.084324304960703,
+            "mean_error_sd": 1.3456358510916386,
+            "sd_ratio": 3.235781278890744,
+            "quantile_errors_sd": [
+              -2.2766748280416635,
+              1.2986795355116112,
+              5.109536568753276
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 1.846834184444518,
+            "mean_error_sd": -1.2832018913960268,
+            "sd_ratio": 2.8972037017638694,
+            "quantile_errors_sd": [
+              -4.4152511049468295,
+              -1.275726908272586,
+              1.8975488584859173
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 3.9377257259983063,
+            "mean_error_sd": -1.369662947591453,
+            "sd_ratio": 5.74506550942131,
+            "quantile_errors_sd": [
+              -9.222820922833325,
+              -1.3584070760917806,
+              6.46068929666962
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 29.543351280184886,
+            "mean_error_sd": 29.543351280184886,
+            "sd_ratio": 7.315547058116489,
+            "quantile_errors_sd": [
+              19.176505387526237,
+              29.428114450995608,
+              40.035010261795485
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 192.13128543276082,
+            "mean_error_sd": 192.114859043383,
+            "sd_ratio": 312.7071561317388,
+            "quantile_errors_sd": [
+              10.55915783255624,
+              99.73721918107293,
+              643.6498203265963
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 33.1792743966371,
+        "mean_abs_standardized_mean_error": 32.59309618168414,
+        "mean_sd_ratio": 42.74250029183929
+      },
+      {
+        "seed": 1,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 8,
+        "total_coordinates": 8,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 16.259268001117686,
+            "mean_error_sd": -16.25926800111769,
+            "sd_ratio": 1.5907867020483704,
+            "quantile_errors_sd": [
+              -17.242421409036773,
+              -16.25812284931861,
+              -15.29213129676522
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 3.190132977348174,
+            "mean_error_sd": 3.190132977348174,
+            "sd_ratio": 1.3610511772210112,
+            "quantile_errors_sd": [
+              2.59489360850293,
+              3.1913429136469422,
+              3.783025907885484
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 0.9031530978769315,
+            "mean_error_sd": 0.5512825436202412,
+            "sd_ratio": 1.977359349914794,
+            "quantile_errors_sd": [
+              -1.0140105599698284,
+              0.5459352723651074,
+              2.1042153340430043
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 3.6454177339033182,
+            "mean_error_sd": -3.6454177339033187,
+            "sd_ratio": 1.767459729019457,
+            "quantile_errors_sd": [
+              -4.939094889876716,
+              -3.6472375742688463,
+              -2.3687221403432988
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 5.067332048351505,
+            "mean_error_sd": 5.0673320483515045,
+            "sd_ratio": 1.3529277072856045,
+            "quantile_errors_sd": [
+              4.514133427097092,
+              5.070212169771723,
+              5.659135652154249
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 2.4089366967262325,
+            "mean_error_sd": -1.8724771146932897,
+            "sd_ratio": 3.2791110751118255,
+            "quantile_errors_sd": [
+              -5.597422762401909,
+              -1.8931789849714542,
+              1.9103941272906155
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 13.856471863232747,
+            "mean_error_sd": 13.856471863232745,
+            "sd_ratio": 2.738049511509319,
+            "quantile_errors_sd": [
+              11.023500439163682,
+              13.836825391153027,
+              16.70303320096236
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 31.328888811143866,
+            "mean_error_sd": 31.328888811143866,
+            "sd_ratio": 13.18421155085044,
+            "quantile_errors_sd": [
+              15.380134246041127,
+              29.39597432731575,
+              54.09435114939915
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 9.582450153712557,
+        "mean_abs_standardized_mean_error": 9.471408886676354,
+        "mean_sd_ratio": 3.4063696003701027
+      },
+      {
+        "seed": 2,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 8,
+        "total_coordinates": 8,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 9.405564487560492,
+            "mean_error_sd": -9.405564487560488,
+            "sd_ratio": 2.0274300767202798,
+            "quantile_errors_sd": [
+              -11.092261543337877,
+              -9.418936311860937,
+              -7.73207028513493
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 6.4294157537167775,
+            "mean_error_sd": 6.4294157537167775,
+            "sd_ratio": 1.1191914870369006,
+            "quantile_errors_sd": [
+              6.224477106638039,
+              6.427044351782473,
+              6.623452912553002
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 3.4511604151604756,
+            "mean_error_sd": -3.4511604151604747,
+            "sd_ratio": 1.3971917682331039,
+            "quantile_errors_sd": [
+              -4.085276265015426,
+              -3.449914672582585,
+              -2.832378837850897
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 5.6093595638149285,
+            "mean_error_sd": -5.609359563814928,
+            "sd_ratio": 1.6282958328516692,
+            "quantile_errors_sd": [
+              -6.634006431365381,
+              -5.612099845480751,
+              -4.589832208879173
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 2.549260430815734,
+            "mean_error_sd": 2.549260430815734,
+            "sd_ratio": 1.1908604438750805,
+            "quantile_errors_sd": [
+              2.2346781160611355,
+              2.5690274989080324,
+              2.8825075804858247
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 3.1678280713540574,
+            "mean_error_sd": -3.164715713781418,
+            "sd_ratio": 2.229815065211233,
+            "quantile_errors_sd": [
+              -5.234489580797099,
+              -3.171929195329053,
+              -1.2082408169962207
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 6.711272273235422,
+            "mean_error_sd": 6.711272273235423,
+            "sd_ratio": 2.8724977161918863,
+            "quantile_errors_sd": [
+              3.6940561921286945,
+              6.692514372877935,
+              9.713323598566786
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 30.143330165087615,
+            "mean_error_sd": 30.143330165087605,
+            "sd_ratio": 19.8690322310614,
+            "quantile_errors_sd": [
+              8.671243491117123,
+              25.93955456469644,
+              65.87587791248829
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 8.433398895093188,
+        "mean_abs_standardized_mean_error": 8.433009850396607,
+        "mean_sd_ratio": 4.041789327647694
+      },
+      {
+        "seed": 3,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 8,
+        "total_coordinates": 8,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 24.04868564495979,
+            "mean_error_sd": -24.04868564495979,
+            "sd_ratio": 3.6438372157761942,
+            "quantile_errors_sd": [
+              -28.38992731715262,
+              -24.02819858363227,
+              -19.620236244225065
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 7.178773972891937,
+            "mean_error_sd": 7.1781437926502445,
+            "sd_ratio": 3.2333936309225133,
+            "quantile_errors_sd": [
+              3.5077211504057617,
+              7.17916128524643,
+              10.811785304614567
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 3.721598530320613,
+            "mean_error_sd": 0.11101641019184283,
+            "sd_ratio": 5.656569488484057,
+            "quantile_errors_sd": [
+              -7.590723411027015,
+              0.12641721788546476,
+              7.751861558822642
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 6.109745264224157,
+            "mean_error_sd": -4.73308963994466,
+            "sd_ratio": 6.806739868714119,
+            "quantile_errors_sd": [
+              -14.243247851233518,
+              -4.762111924756375,
+              4.911849549217631
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 3.42182974605912,
+            "mean_error_sd": 2.517755552184042,
+            "sd_ratio": 4.403538116084234,
+            "quantile_errors_sd": [
+              -2.969753801501441,
+              2.4812954428596092,
+              8.120320110153438
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 7.670234470365767,
+            "mean_error_sd": 5.221296604471777,
+            "sd_ratio": 8.953165131732156,
+            "quantile_errors_sd": [
+              -7.894386501106653,
+              5.170560251550551,
+              18.4502927572121
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 12.62941777673041,
+            "mean_error_sd": 12.447434823501776,
+            "sd_ratio": 7.774134547942218,
+            "quantile_errors_sd": [
+              1.2177862783364595,
+              12.574059394805577,
+              23.407807982534166
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 179.32894753233367,
+            "mean_error_sd": 179.32894753233367,
+            "sd_ratio": 133.0205691801742,
+            "quantile_errors_sd": [
+              46.30529124417108,
+              145.31136316247617,
+              429.7526174087049
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 30.51365411723568,
+        "mean_abs_standardized_mean_error": 29.448296250029724,
+        "mean_sd_ratio": 21.686493397478714
+      }
+    ]
+  },
+  {
+    "id": "hudson_lynx_hare-lotka_volterra",
+    "status": "preflight_failed",
+    "fits": []
+  },
+  {
+    "id": "nes2000-nes",
+    "status": "run_finished",
+    "fits": [
+      {
+        "seed": 0,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 10,
+        "total_coordinates": 10,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 2.250915367855532,
+            "mean_error_sd": -2.250915367855532,
+            "sd_ratio": 0.8659092119540038,
+            "quantile_errors_sd": [
+              -2.0305725516220283,
+              -2.2461876861887933,
+              -2.461469713860383
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 16.48599752622621,
+            "mean_error_sd": -16.4807234174433,
+            "sd_ratio": 6.448213268007857,
+            "quantile_errors_sd": [
+              -25.454041720952794,
+              -16.503680520704343,
+              -7.589126320145598
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 1.3098111587908314,
+            "mean_error_sd": 1.2947285929233487,
+            "sd_ratio": 1.689502500740609,
+            "quantile_errors_sd": [
+              0.17101904214532052,
+              1.307882198121895,
+              2.471655379247811
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 1.3941496198677745,
+            "mean_error_sd": 1.3639317099683548,
+            "sd_ratio": 1.8054465940730084,
+            "quantile_errors_sd": [
+              0.050031687315370936,
+              1.3427642614437354,
+              2.6787136046194795
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 0.7136562391126621,
+            "mean_error_sd": -0.08889305103035432,
+            "sd_ratio": 1.882977348284187,
+            "quantile_errors_sd": [
+              -1.542582097898824,
+              -0.07460657800536903,
+              1.3513125997243256
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 1.8617159539036956,
+            "mean_error_sd": 0.5050610604548704,
+            "sd_ratio": 3.271863226126347,
+            "quantile_errors_sd": [
+              -3.2348882290412813,
+              0.5304031490001676,
+              4.194295039575461
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 17.434319515105216,
+            "mean_error_sd": 17.434319515105216,
+            "sd_ratio": 3.062260209966372,
+            "quantile_errors_sd": [
+              13.992373833721254,
+              17.469522175182732,
+              20.819606905643717
+            ]
+          },
+          {
+            "name": "beta.8",
+            "status": "ok",
+            "wasserstein_sd": 3.7096333841378932,
+            "mean_error_sd": 3.6724192577257133,
+            "sd_ratio": 2.8965492378683537,
+            "quantile_errors_sd": [
+              0.5032908515447626,
+              3.7037446540330397,
+              6.673897019517142
+            ]
+          },
+          {
+            "name": "beta.9",
+            "status": "ok",
+            "wasserstein_sd": 6.927591248893791,
+            "mean_error_sd": -5.75404477723937,
+            "sd_ratio": 7.174157981526354,
+            "quantile_errors_sd": [
+              -15.885877795154233,
+              -5.820994005273785,
+              4.351123756920448
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 12.088003464881401,
+            "mean_error_sd": 7.490637614497491,
+            "sd_ratio": 16.541862353578125,
+            "quantile_errors_sd": [
+              -11.431969195934116,
+              4.320634095026451,
+              37.02267224118933
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 6.417579347877501,
+        "mean_abs_standardized_mean_error": 5.6335674364243555,
+        "mean_sd_ratio": 4.563874193212522
+      },
+      {
+        "seed": 1,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 10,
+        "total_coordinates": 10,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 0.2682883344396601,
+            "mean_error_sd": -0.26828530028256115,
+            "sd_ratio": 0.9975639702431623,
+            "quantile_errors_sd": [
+              -0.25504202778216445,
+              -0.2675791649925638,
+              -0.2581503959555377
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 10.59708610079816,
+            "mean_error_sd": -10.537241235252674,
+            "sd_ratio": 5.91760087566106,
+            "quantile_errors_sd": [
+              -18.515689354909018,
+              -10.628735487518197,
+              -2.352151075122387
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 7.031722939549771,
+            "mean_error_sd": 7.031709929275565,
+            "sd_ratio": 2.8854216218789666,
+            "quantile_errors_sd": [
+              3.9502545153762862,
+              7.0373117820325435,
+              10.198333902868283
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 6.5165390922899675,
+            "mean_error_sd": 6.5165390922899675,
+            "sd_ratio": 2.5612275955326704,
+            "quantile_errors_sd": [
+              3.951517406922709,
+              6.509440499052495,
+              9.04310936569857
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 6.4154817982358825,
+            "mean_error_sd": 6.415481798235883,
+            "sd_ratio": 2.532062781689663,
+            "quantile_errors_sd": [
+              3.8941232742659073,
+              6.414741091701888,
+              8.923842251564473
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 0.8290223189515704,
+            "mean_error_sd": 0.311180454226741,
+            "sd_ratio": 1.990242398086539,
+            "quantile_errors_sd": [
+              -1.3201087994802032,
+              0.29285420717727095,
+              1.9198951077585311
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 4.515705574837817,
+            "mean_error_sd": 4.227511723254083,
+            "sd_ratio": 4.235069228310978,
+            "quantile_errors_sd": [
+              -1.1102206938922718,
+              4.324101892889031,
+              9.487212552541216
+            ]
+          },
+          {
+            "name": "beta.8",
+            "status": "ok",
+            "wasserstein_sd": 2.205716324952912,
+            "mean_error_sd": 0.003167491629113686,
+            "sd_ratio": 3.770307816726184,
+            "quantile_errors_sd": [
+              -4.565971707270992,
+              -0.017010686237120834,
+              4.537817536262297
+            ]
+          },
+          {
+            "name": "beta.9",
+            "status": "ok",
+            "wasserstein_sd": 10.554868053820865,
+            "mean_error_sd": -10.511668651752935,
+            "sd_ratio": 5.730129170589871,
+            "quantile_errors_sd": [
+              -18.391146686676457,
+              -10.455188624405974,
+              -2.886343038004399
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 17.676405088507643,
+            "mean_error_sd": 11.397748336788933,
+            "sd_ratio": 25.126923975323425,
+            "quantile_errors_sd": [
+              -14.583268856073486,
+              5.083909147382865,
+              57.43817400216116
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 6.661083562638424,
+        "mean_abs_standardized_mean_error": 5.7220534012988455,
+        "mean_sd_ratio": 5.574654943404252
+      },
+      {
+        "seed": 2,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 10,
+        "total_coordinates": 10,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 0.7109813636848882,
+            "mean_error_sd": 0.7109449280660468,
+            "sd_ratio": 0.9171938354141945,
+            "quantile_errors_sd": [
+              0.8412731573821359,
+              0.7045471316963805,
+              0.5759305531577102
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 4.467916673349417,
+            "mean_error_sd": -0.012533326562905027,
+            "sd_ratio": 6.605934643079646,
+            "quantile_errors_sd": [
+              -9.284431032906223,
+              0.04595152290174093,
+              9.273117842115905
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 4.036034614911555,
+            "mean_error_sd": 4.0360346149115545,
+            "sd_ratio": 1.7278836217129927,
+            "quantile_errors_sd": [
+              2.842743135286762,
+              4.064159294763873,
+              5.249242701024828
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 1.4975953099408201,
+            "mean_error_sd": 1.4959970393358695,
+            "sd_ratio": 1.551143824739708,
+            "quantile_errors_sd": [
+              0.5978303857884208,
+              1.4806597667402188,
+              2.416322336204202
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 1.4885455770764062,
+            "mean_error_sd": 1.487512991442222,
+            "sd_ratio": 1.4604561053915672,
+            "quantile_errors_sd": [
+              0.7355874669049322,
+              1.483090454194922,
+              2.2567973468708207
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 0.9304261025996209,
+            "mean_error_sd": -0.7459487514053498,
+            "sd_ratio": 1.877090017631578,
+            "quantile_errors_sd": [
+              -2.2027540249390576,
+              -0.7387503089938193,
+              0.6573238008823404
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 5.849350846186143,
+            "mean_error_sd": -5.833868407300207,
+            "sd_ratio": 3.547424183166291,
+            "quantile_errors_sd": [
+              -9.984775047691578,
+              -5.800418093109024,
+              -1.6772007228878434
+            ]
+          },
+          {
+            "name": "beta.8",
+            "status": "ok",
+            "wasserstein_sd": 4.47520990711008,
+            "mean_error_sd": -4.463591700223954,
+            "sd_ratio": 2.924620655266841,
+            "quantile_errors_sd": [
+              -7.637465349899047,
+              -4.45704513248109,
+              -1.2627826016491779
+            ]
+          },
+          {
+            "name": "beta.9",
+            "status": "ok",
+            "wasserstein_sd": 4.718813491284994,
+            "mean_error_sd": 3.4745282388260446,
+            "sd_ratio": 5.678094965574665,
+            "quantile_errors_sd": [
+              -4.14255260834083,
+              3.4710969760151316,
+              11.164217433415851
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 11.871905881984752,
+            "mean_error_sd": -6.686255492008132,
+            "sd_ratio": 13.50956635648529,
+            "quantile_errors_sd": [
+              -20.22191896527626,
+              -9.660578082441162,
+              16.769895093744708
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 4.004677976812867,
+        "mean_abs_standardized_mean_error": 2.8947215490082283,
+        "mean_sd_ratio": 3.979940820846278
+      },
+      {
+        "seed": 3,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 10,
+        "total_coordinates": 10,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 2.4704858652050476,
+            "mean_error_sd": -2.4704858652050476,
+            "sd_ratio": 0.7548823294065029,
+            "quantile_errors_sd": [
+              -2.0512095229534046,
+              -2.4691253238897444,
+              -2.875661863018567
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 6.019913051360194,
+            "mean_error_sd": 1.7597043015568772,
+            "sd_ratio": 8.325057609225082,
+            "quantile_errors_sd": [
+              -10.049403462123129,
+              1.692230095418447,
+              13.844149047631065
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 3.966490549990197,
+            "mean_error_sd": 3.966490549990197,
+            "sd_ratio": 1.4264888658043822,
+            "quantile_errors_sd": [
+              3.2338150820858536,
+              3.9821268418393183,
+              4.682538290632307
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 1.8168106049629753,
+            "mean_error_sd": -1.8168106049629758,
+            "sd_ratio": 1.492430763874262,
+            "quantile_errors_sd": [
+              -2.6103207544647486,
+              -1.8439225740856817,
+              -1.0072844497173128
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 1.0887363664414207,
+            "mean_error_sd": 1.0878172318764134,
+            "sd_ratio": 1.3714486525823875,
+            "quantile_errors_sd": [
+              0.44721410197143646,
+              1.0901607101089554,
+              1.6484924405449095
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 0.6386229828602373,
+            "mean_error_sd": -0.19605071924392434,
+            "sd_ratio": 1.7694500504040622,
+            "quantile_errors_sd": [
+              -1.438633591362419,
+              -0.20563128830479557,
+              1.0435970179089955
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 3.4716491220720838,
+            "mean_error_sd": -3.470283829681983,
+            "sd_ratio": 2.233749344091647,
+            "quantile_errors_sd": [
+              -5.51511256005258,
+              -3.4695463472821784,
+              -1.44947661894148
+            ]
+          },
+          {
+            "name": "beta.8",
+            "status": "ok",
+            "wasserstein_sd": 13.535591068999503,
+            "mean_error_sd": 13.535591068999503,
+            "sd_ratio": 1.8680996216820935,
+            "quantile_errors_sd": [
+              12.11149944706983,
+              13.539776495367702,
+              15.023749853279332
+            ]
+          },
+          {
+            "name": "beta.9",
+            "status": "ok",
+            "wasserstein_sd": 7.60285392019652,
+            "mean_error_sd": -7.601867620573771,
+            "sd_ratio": 3.3400828835315726,
+            "quantile_errors_sd": [
+              -11.372668564965068,
+              -7.599611850146168,
+              -3.6736024261819753
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 13.65735435640084,
+            "mean_error_sd": 12.239166963999761,
+            "sd_ratio": 14.730912997142848,
+            "quantile_errors_sd": [
+              -5.526692039304957,
+              9.894643833794737,
+              37.93070746239396
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 5.426850788848902,
+        "mean_abs_standardized_mean_error": 4.814426875609046,
+        "mean_sd_ratio": 3.7312603117744843
+      },
+      {
+        "seed": 0,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 10,
+        "total_coordinates": 10,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 2.2937639239432035,
+            "mean_error_sd": -2.293763923943203,
+            "sd_ratio": 0.6414257800259886,
+            "quantile_errors_sd": [
+              -1.7043157970602143,
+              -2.3024849655708803,
+              -2.8751508871258413
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 8.094731420737851,
+            "mean_error_sd": -8.083193201678142,
+            "sd_ratio": 4.225989791839661,
+            "quantile_errors_sd": [
+              -13.320200555841405,
+              -8.09190843261863,
+              -2.6788175590463568
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 1.0278360186401423,
+            "mean_error_sd": 1.0278245895131037,
+            "sd_ratio": 1.2186859151225604,
+            "quantile_errors_sd": [
+              0.659907523908953,
+              1.0257092423406906,
+              1.4087392103190943
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 1.0696272956489372,
+            "mean_error_sd": 1.0696047413739043,
+            "sd_ratio": 1.2382031002086853,
+            "quantile_errors_sd": [
+              0.667492475050597,
+              1.0698056746707008,
+              1.4582478617296697
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 0.5629130156271582,
+            "mean_error_sd": 0.507918412055399,
+            "sd_ratio": 1.4483297483104578,
+            "quantile_errors_sd": [
+              -0.2368691505412701,
+              0.5054265570795191,
+              1.2541124336843041
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 1.5567969671468802,
+            "mean_error_sd": 1.2705486459914594,
+            "sd_ratio": 2.412269234281066,
+            "quantile_errors_sd": [
+              -1.0303815119925819,
+              1.2619016631032351,
+              3.611366408686697
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 12.07521486044098,
+            "mean_error_sd": 12.07521486044098,
+            "sd_ratio": 1.9496215567075295,
+            "quantile_errors_sd": [
+              10.514418447697425,
+              12.069613427172524,
+              13.707119776557242
+            ]
+          },
+          {
+            "name": "beta.8",
+            "status": "ok",
+            "wasserstein_sd": 2.245765031566301,
+            "mean_error_sd": 2.2440691030351885,
+            "sd_ratio": 1.8188994261155413,
+            "quantile_errors_sd": [
+              0.8733373857856948,
+              2.2550650205986154,
+              3.624792618990517
+            ]
+          },
+          {
+            "name": "beta.9",
+            "status": "ok",
+            "wasserstein_sd": 5.47337032976518,
+            "mean_error_sd": -5.240559088089232,
+            "sd_ratio": 4.613983260016023,
+            "quantile_errors_sd": [
+              -11.2230959773398,
+              -5.254674488150458,
+              0.6923537260809697
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 26.614984282211232,
+            "mean_error_sd": 26.30664915005704,
+            "sd_ratio": 20.786834529041897,
+            "quantile_errors_sd": [
+              0.4867297342914655,
+              23.01191258005084,
+              63.775108606313836
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 6.101500314572787,
+        "mean_abs_standardized_mean_error": 6.011934571617766,
+        "mean_sd_ratio": 4.035424234166941
+      },
+      {
+        "seed": 1,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 10,
+        "total_coordinates": 10,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 0.3488035635556449,
+            "mean_error_sd": -0.27759969307340604,
+            "sd_ratio": 0.6709983237606031,
+            "quantile_errors_sd": [
+              0.27015443615814627,
+              -0.2682791025505443,
+              -0.8166175913591038
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 8.002870918568124,
+            "mean_error_sd": -8.002870918568126,
+            "sd_ratio": 3.1128090365566825,
+            "quantile_errors_sd": [
+              -11.440921413001664,
+              -8.027862312193509,
+              -4.492524337539501
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 6.564389455959198,
+            "mean_error_sd": 6.564389455959196,
+            "sd_ratio": 1.5393836764543567,
+            "quantile_errors_sd": [
+              5.659259026782777,
+              6.593559975928383,
+              7.4649645734276815
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 6.000224705116781,
+            "mean_error_sd": 6.000224705116781,
+            "sd_ratio": 1.396248397045396,
+            "quantile_errors_sd": [
+              5.366169183639521,
+              5.992851083277518,
+              6.63547176093325
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 5.869723343050103,
+            "mean_error_sd": 5.869723343050103,
+            "sd_ratio": 1.7651363944108462,
+            "quantile_errors_sd": [
+              4.596748601896474,
+              5.862022450975767,
+              7.1149142240838374
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 1.971427141764039,
+            "mean_error_sd": 1.9714271417640383,
+            "sd_ratio": 1.3175161978579844,
+            "quantile_errors_sd": [
+              1.4476965355611389,
+              1.9684536668798638,
+              2.4863852385220255
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 4.014134342864555,
+            "mean_error_sd": 4.012996071262262,
+            "sd_ratio": 2.2259334229426826,
+            "quantile_errors_sd": [
+              1.972034050442091,
+              4.037985666909441,
+              6.0230497418001745
+            ]
+          },
+          {
+            "name": "beta.8",
+            "status": "ok",
+            "wasserstein_sd": 1.0420020253623528,
+            "mean_error_sd": -0.46808957245139476,
+            "sd_ratio": 2.2220942098722922,
+            "quantile_errors_sd": [
+              -2.4311821944560905,
+              -0.45944838368538393,
+              1.569111471427465
+            ]
+          },
+          {
+            "name": "beta.9",
+            "status": "ok",
+            "wasserstein_sd": 9.009374264887304,
+            "mean_error_sd": -9.009374264887304,
+            "sd_ratio": 3.340928177143765,
+            "quantile_errors_sd": [
+              -12.821123754835908,
+              -9.036439417482988,
+              -5.184030462677045
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 22.97176303660366,
+            "mean_error_sd": 20.680956157796352,
+            "sd_ratio": 26.775910961181616,
+            "quantile_errors_sd": [
+              -8.650348482926024,
+              14.843378038838523,
+              69.8755822423989
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 6.579471279773176,
+        "mean_abs_standardized_mean_error": 6.285765132392896,
+        "mean_sd_ratio": 4.436695879722622
+      },
+      {
+        "seed": 2,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 10,
+        "total_coordinates": 10,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 0.7023009913313368,
+            "mean_error_sd": 0.7002271061603794,
+            "sd_ratio": 0.7139411108316364,
+            "quantile_errors_sd": [
+              1.1773439960829473,
+              0.7002663862888532,
+              0.24552101950113944
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 2.6756993907563404,
+            "mean_error_sd": -0.4206038389530107,
+            "sd_ratio": 4.345206363750529,
+            "quantile_errors_sd": [
+              -5.922609802215023,
+              -0.41355648736663575,
+              5.074441081646651
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 3.7557020630761166,
+            "mean_error_sd": 3.755702063076116,
+            "sd_ratio": 1.1679783168676714,
+            "quantile_errors_sd": [
+              3.4949282169189377,
+              3.744332165935273,
+              4.087901529641924
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 1.1363695664582805,
+            "mean_error_sd": 1.1363695664582807,
+            "sd_ratio": 1.0536420489795533,
+            "quantile_errors_sd": [
+              1.0275398855890103,
+              1.1206363238718793,
+              1.2128338506769738
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 1.0796890183551118,
+            "mean_error_sd": 1.0796890183551122,
+            "sd_ratio": 0.9521636423068731,
+            "quantile_errors_sd": [
+              1.1681103509783273,
+              1.0694695277667128,
+              1.0038040168969637
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 0.4045224422224441,
+            "mean_error_sd": 0.3460629744902359,
+            "sd_ratio": 1.3402555985808604,
+            "quantile_errors_sd": [
+              -0.21691908285744196,
+              0.34636235055091674,
+              0.8813535969602515
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 5.090421321398289,
+            "mean_error_sd": -5.0904213213982885,
+            "sd_ratio": 2.2374004864945443,
+            "quantile_errors_sd": [
+              -7.151910941899568,
+              -5.102903505814263,
+              -2.9996226446239445
+            ]
+          },
+          {
+            "name": "beta.8",
+            "status": "ok",
+            "wasserstein_sd": 3.931142602934584,
+            "mean_error_sd": -3.931142602934584,
+            "sd_ratio": 1.88713328412124,
+            "quantile_errors_sd": [
+              -5.393009648561635,
+              -3.945579582473043,
+              -2.4112092523498787
+            ]
+          },
+          {
+            "name": "beta.9",
+            "status": "ok",
+            "wasserstein_sd": 3.1946467261802196,
+            "mean_error_sd": 2.7337126573594435,
+            "sd_ratio": 3.7435070114379716,
+            "quantile_errors_sd": [
+              -1.7856853870902507,
+              2.7238163052702538,
+              7.27927194645279
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 12.721080247030837,
+            "mean_error_sd": 7.443760093342522,
+            "sd_ratio": 17.773232564404267,
+            "quantile_errors_sd": [
+              -12.291316881911428,
+              3.806938465816669,
+              39.27047742603473
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 3.4691574369743563,
+        "mean_abs_standardized_mean_error": 2.663769124252797,
+        "mean_sd_ratio": 3.521446042777515
+      },
+      {
+        "seed": 3,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 10,
+        "total_coordinates": 10,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "beta.1",
+            "status": "ok",
+            "wasserstein_sd": 2.6124601446395186,
+            "mean_error_sd": -2.6124601446395186,
+            "sd_ratio": 0.4165314615542508,
+            "quantile_errors_sd": [
+              -1.6525008832310766,
+              -2.6100533445254475,
+              -3.572751190965457
+            ]
+          },
+          {
+            "name": "beta.2",
+            "status": "ok",
+            "wasserstein_sd": 2.792526246899107,
+            "mean_error_sd": 1.010494809596649,
+            "sd_ratio": 4.349089134024638,
+            "quantile_errors_sd": [
+              -4.499633892281267,
+              1.0111015220079804,
+              6.494243078489884
+            ]
+          },
+          {
+            "name": "beta.3",
+            "status": "ok",
+            "wasserstein_sd": 2.9515224981727846,
+            "mean_error_sd": 2.951522498172784,
+            "sd_ratio": 0.8019792709152496,
+            "quantile_errors_sd": [
+              3.287964792704899,
+              2.9507913227448954,
+              2.642144756833234
+            ]
+          },
+          {
+            "name": "beta.4",
+            "status": "ok",
+            "wasserstein_sd": 0.5382489248946093,
+            "mean_error_sd": -0.5382199180616231,
+            "sd_ratio": 0.9428782231189485,
+            "quantile_errors_sd": [
+              -0.44603318200550335,
+              -0.5499423281799699,
+              -0.6354693798625649
+            ]
+          },
+          {
+            "name": "beta.5",
+            "status": "ok",
+            "wasserstein_sd": 0.3336071352645936,
+            "mean_error_sd": 0.33353464849977477,
+            "sd_ratio": 0.9099542738489794,
+            "quantile_errors_sd": [
+              0.48754382316946376,
+              0.3134286855500814,
+              0.1935119190395012
+            ]
+          },
+          {
+            "name": "beta.6",
+            "status": "ok",
+            "wasserstein_sd": 0.7966408669641258,
+            "mean_error_sd": -0.7966173791808837,
+            "sd_ratio": 1.1472067798102041,
+            "quantile_errors_sd": [
+              -1.042771826612089,
+              -0.7937146908868506,
+              -0.570513925732977
+            ]
+          },
+          {
+            "name": "beta.7",
+            "status": "ok",
+            "wasserstein_sd": 2.0659341212054887,
+            "mean_error_sd": -2.0659341212054887,
+            "sd_ratio": 1.1778212914084671,
+            "quantile_errors_sd": [
+              -2.3181582519011554,
+              -2.0511343014184686,
+              -1.7417391279276992
+            ]
+          },
+          {
+            "name": "beta.8",
+            "status": "ok",
+            "wasserstein_sd": 9.34532928583538,
+            "mean_error_sd": 9.34532928583538,
+            "sd_ratio": 1.0525053997863025,
+            "quantile_errors_sd": [
+              9.241226574981102,
+              9.344384918823245,
+              9.481016224352299
+            ]
+          },
+          {
+            "name": "beta.9",
+            "status": "ok",
+            "wasserstein_sd": 3.431424577607478,
+            "mean_error_sd": -3.431424577607478,
+            "sd_ratio": 1.742559143423357,
+            "quantile_errors_sd": [
+              -4.670428412512978,
+              -3.4282356347940666,
+              -2.200882841311436
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 21.029115427562175,
+            "mean_error_sd": 20.924034756663936,
+            "sd_ratio": 14.482624669852457,
+            "quantile_errors_sd": [
+              2.428960854325688,
+              19.023488024612227,
+              45.80964085231883
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 4.589680922904526,
+        "mean_abs_standardized_mean_error": 4.400957213946351,
+        "mean_sd_ratio": 2.7023149647742857
+      }
+    ]
+  },
+  {
+    "id": "diamonds-diamonds",
+    "status": "run_finished",
+    "fits": [
+      {
+        "seed": 0,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 26,
+        "total_coordinates": 26,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "b.1",
+            "status": "ok",
+            "wasserstein_sd": 29.508037329824386,
+            "mean_error_sd": -29.508037329824386,
+            "sd_ratio": 1.9277316650155816,
+            "quantile_errors_sd": [
+              -31.073875847254538,
+              -29.505374883940064,
+              -27.996720871077756
+            ]
+          },
+          {
+            "name": "b.2",
+            "status": "ok",
+            "wasserstein_sd": 19.743621118315936,
+            "mean_error_sd": -19.74362111831594,
+            "sd_ratio": 2.194245555059408,
+            "quantile_errors_sd": [
+              -21.746524777235543,
+              -19.706524691585336,
+              -17.75231851089852
+            ]
+          },
+          {
+            "name": "b.3",
+            "status": "ok",
+            "wasserstein_sd": 14.191300311665008,
+            "mean_error_sd": 14.191300311665008,
+            "sd_ratio": 2.131032581933197,
+            "quantile_errors_sd": [
+              12.368284136372978,
+              14.182188939210945,
+              16.04061643362802
+            ]
+          },
+          {
+            "name": "b.4",
+            "status": "ok",
+            "wasserstein_sd": 5.345503003797747,
+            "mean_error_sd": -5.345503003797747,
+            "sd_ratio": 2.293609274385525,
+            "quantile_errors_sd": [
+              -7.466766111767712,
+              -5.368191202395924,
+              -3.253836721995049
+            ]
+          },
+          {
+            "name": "b.5",
+            "status": "ok",
+            "wasserstein_sd": 39.55974591133715,
+            "mean_error_sd": 29.37275562842513,
+            "sd_ratio": 39.9597405006805,
+            "quantile_errors_sd": [
+              -33.781450838275596,
+              29.562120899306393,
+              93.85383932363547
+            ]
+          },
+          {
+            "name": "b.6",
+            "status": "ok",
+            "wasserstein_sd": 102.10120282601127,
+            "mean_error_sd": -100.40556734305352,
+            "sd_ratio": 58.38948504869799,
+            "quantile_errors_sd": [
+              -196.02503325710632,
+              -100.0466303303063,
+              -7.146359749273079
+            ]
+          },
+          {
+            "name": "b.7",
+            "status": "ok",
+            "wasserstein_sd": 195.52342960234418,
+            "mean_error_sd": 195.4264335303117,
+            "sd_ratio": 70.74250976732866,
+            "quantile_errors_sd": [
+              81.50766563549944,
+              195.321391464528,
+              309.52823494797894
+            ]
+          },
+          {
+            "name": "b.8",
+            "status": "ok",
+            "wasserstein_sd": 80.00896421513156,
+            "mean_error_sd": -70.0255924206343,
+            "sd_ratio": 67.17795741237299,
+            "quantile_errors_sd": [
+              -178.85508495203894,
+              -70.98050276946564,
+              39.5205840152276
+            ]
+          },
+          {
+            "name": "b.9",
+            "status": "ok",
+            "wasserstein_sd": 45.82405292987325,
+            "mean_error_sd": 4.034704752856789,
+            "sd_ratio": 58.18874583340517,
+            "quantile_errors_sd": [
+              -90.64097042705222,
+              4.260270325754469,
+              97.84698265358762
+            ]
+          },
+          {
+            "name": "b.10",
+            "status": "ok",
+            "wasserstein_sd": 44.76340257237398,
+            "mean_error_sd": -0.48923751191585224,
+            "sd_ratio": 56.90336940244369,
+            "quantile_errors_sd": [
+              -92.20856734643962,
+              -0.4214539460669556,
+              91.778195913989
+            ]
+          },
+          {
+            "name": "b.11",
+            "status": "ok",
+            "wasserstein_sd": 68.6082133119197,
+            "mean_error_sd": 6.41827408465194,
+            "sd_ratio": 87.04354791067676,
+            "quantile_errors_sd": [
+              -135.99279055477567,
+              7.1737097917754715,
+              147.85385557279403
+            ]
+          },
+          {
+            "name": "b.12",
+            "status": "ok",
+            "wasserstein_sd": 65.75732357473728,
+            "mean_error_sd": 5.920362121299963,
+            "sd_ratio": 83.01669862601167,
+            "quantile_errors_sd": [
+              -129.75212420651454,
+              6.515495369237399,
+              140.5503849473854
+            ]
+          },
+          {
+            "name": "b.13",
+            "status": "ok",
+            "wasserstein_sd": 80.33909383282477,
+            "mean_error_sd": 1.9109481879430907,
+            "sd_ratio": 101.4848406063911,
+            "quantile_errors_sd": [
+              -160.6294094294415,
+              0.4005125642330211,
+              167.98775479082573
+            ]
+          },
+          {
+            "name": "b.14",
+            "status": "ok",
+            "wasserstein_sd": 69.67299197874443,
+            "mean_error_sd": -2.1770623476403586,
+            "sd_ratio": 87.9592052671685,
+            "quantile_errors_sd": [
+              -144.30843013321828,
+              -2.8079375009283662,
+              140.19634694474658
+            ]
+          },
+          {
+            "name": "b.15",
+            "status": "ok",
+            "wasserstein_sd": 101.46645289713253,
+            "mean_error_sd": -101.22612198888085,
+            "sd_ratio": 43.58795006308052,
+            "quantile_errors_sd": [
+              -171.9174557840021,
+              -101.09132660861802,
+              -31.25558119986975
+            ]
+          },
+          {
+            "name": "b.16",
+            "status": "ok",
+            "wasserstein_sd": 136.38762671604528,
+            "mean_error_sd": 136.37603361565905,
+            "sd_ratio": 39.160335491029166,
+            "quantile_errors_sd": [
+              73.9837870125616,
+              136.58257425205568,
+              199.68035731615063
+            ]
+          },
+          {
+            "name": "b.17",
+            "status": "ok",
+            "wasserstein_sd": 44.48897341385796,
+            "mean_error_sd": -28.266165211949897,
+            "sd_ratio": 48.495388333747776,
+            "quantile_errors_sd": [
+              -105.6459028571717,
+              -28.63063537407923,
+              51.068797460897954
+            ]
+          },
+          {
+            "name": "b.18",
+            "status": "ok",
+            "wasserstein_sd": 154.79724440902436,
+            "mean_error_sd": 154.68179071195507,
+            "sd_ratio": 58.57588904231667,
+            "quantile_errors_sd": [
+              60.344353262332504,
+              154.37439691260656,
+              249.64754594007425
+            ]
+          },
+          {
+            "name": "b.19",
+            "status": "ok",
+            "wasserstein_sd": 121.81578861354495,
+            "mean_error_sd": 120.18803011962474,
+            "sd_ratio": 65.55704365310147,
+            "quantile_errors_sd": [
+              15.872606575625985,
+              120.15068881011514,
+              226.02421913536048
+            ]
+          },
+          {
+            "name": "b.20",
+            "status": "ok",
+            "wasserstein_sd": 72.69044569022905,
+            "mean_error_sd": 44.906360995078906,
+            "sd_ratio": 79.58258193116644,
+            "quantile_errors_sd": [
+              -83.31831690010554,
+              45.04002299693137,
+              175.1712256901027
+            ]
+          },
+          {
+            "name": "b.21",
+            "status": "ok",
+            "wasserstein_sd": 46.69987072274283,
+            "mean_error_sd": 0.11102026451356634,
+            "sd_ratio": 59.58383231199545,
+            "quantile_errors_sd": [
+              -97.20759330649261,
+              -0.19457242660326246,
+              97.09847596452774
+            ]
+          },
+          {
+            "name": "b.22",
+            "status": "ok",
+            "wasserstein_sd": 24.995531146874715,
+            "mean_error_sd": 24.995531146874725,
+            "sd_ratio": 1.477653857219474,
+            "quantile_errors_sd": [
+              24.226716211413176,
+              25.0122849842617,
+              25.76377690061939
+            ]
+          },
+          {
+            "name": "b.23",
+            "status": "ok",
+            "wasserstein_sd": 16.634778169080416,
+            "mean_error_sd": -16.634778169080416,
+            "sd_ratio": 1.8279470888165357,
+            "quantile_errors_sd": [
+              -17.98576381840013,
+              -16.651607832883627,
+              -15.263344582508534
+            ]
+          },
+          {
+            "name": "b.24",
+            "status": "ok",
+            "wasserstein_sd": 11.309619666045373,
+            "mean_error_sd": 11.309619666045373,
+            "sd_ratio": 2.2716050002880452,
+            "quantile_errors_sd": [
+              9.228625709494123,
+              11.34366413858619,
+              13.398171882499595
+            ]
+          },
+          {
+            "name": "Intercept",
+            "status": "ok",
+            "wasserstein_sd": 3500.266479258665,
+            "mean_error_sd": -3500.266479258664,
+            "sd_ratio": 281.51285770054864,
+            "quantile_errors_sd": [
+              -3962.071382068494,
+              -3499.292935552253,
+              -3044.147747566904
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 2381.614241699919,
+            "mean_error_sd": 2381.614241699919,
+            "sd_ratio": 783.6431473629245,
+            "quantile_errors_sd": [
+              1332.06747580318,
+              2263.93958956029,
+              3840.25159052177
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 287.4659205739255,
+        "mean_abs_standardized_mean_error": 269.44406048233003,
+        "mean_sd_ratio": 84.02649812645406
+      },
+      {
+        "seed": 1,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 26,
+        "total_coordinates": 26,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "b.1",
+            "status": "ok",
+            "wasserstein_sd": 29.70706498242718,
+            "mean_error_sd": -29.707064982427184,
+            "sd_ratio": 2.0262664241191666,
+            "quantile_errors_sd": [
+              -31.42474875362647,
+              -29.72406112404604,
+              -28.037309411188183
+            ]
+          },
+          {
+            "name": "b.2",
+            "status": "ok",
+            "wasserstein_sd": 22.13342024989904,
+            "mean_error_sd": -22.13342024989904,
+            "sd_ratio": 1.3167070861706147,
+            "quantile_errors_sd": [
+              -22.680275255586114,
+              -22.110060711522202,
+              -21.622483827575753
+            ]
+          },
+          {
+            "name": "b.3",
+            "status": "ok",
+            "wasserstein_sd": 14.498377693385805,
+            "mean_error_sd": 14.498377693385805,
+            "sd_ratio": 1.4777043545834545,
+            "quantile_errors_sd": [
+              13.724413995478752,
+              14.503356478929785,
+              15.31238918521019
+            ]
+          },
+          {
+            "name": "b.4",
+            "status": "ok",
+            "wasserstein_sd": 6.63007837081634,
+            "mean_error_sd": -6.617257008228247,
+            "sd_ratio": 3.635578328771021,
+            "quantile_errors_sd": [
+              -10.965840820272819,
+              -6.616818716318373,
+              -2.296467737734619
+            ]
+          },
+          {
+            "name": "b.5",
+            "status": "ok",
+            "wasserstein_sd": 86.7706745114711,
+            "mean_error_sd": 78.5638858103355,
+            "sd_ratio": 68.78659277449165,
+            "quantile_errors_sd": [
+              -31.873476156217034,
+              79.26865730179729,
+              189.01372349512496
+            ]
+          },
+          {
+            "name": "b.6",
+            "status": "ok",
+            "wasserstein_sd": 120.85827013246991,
+            "mean_error_sd": -112.55755198011208,
+            "sd_ratio": 88.75262880591615,
+            "quantile_errors_sd": [
+              -256.15404103998236,
+              -112.99402605991241,
+              30.43756623494574
+            ]
+          },
+          {
+            "name": "b.7",
+            "status": "ok",
+            "wasserstein_sd": 100.66031438588557,
+            "mean_error_sd": 52.442316370815895,
+            "sd_ratio": 115.22713879059981,
+            "quantile_errors_sd": [
+              -136.0580871479025,
+              52.69151549265131,
+              237.28702791770496
+            ]
+          },
+          {
+            "name": "b.8",
+            "status": "ok",
+            "wasserstein_sd": 138.94874404438028,
+            "mean_error_sd": -78.6763373643497,
+            "sd_ratio": 155.80023485657665,
+            "quantile_errors_sd": [
+              -335.23309052322213,
+              -78.45292737142935,
+              176.06891595212358
+            ]
+          },
+          {
+            "name": "b.9",
+            "status": "ok",
+            "wasserstein_sd": 58.53943926001799,
+            "mean_error_sd": -43.27477170344397,
+            "sd_ratio": 59.047068107770286,
+            "quantile_errors_sd": [
+              -138.96271935139322,
+              -42.795766967246536,
+              52.486519630802164
+            ]
+          },
+          {
+            "name": "b.10",
+            "status": "ok",
+            "wasserstein_sd": 74.81291478025155,
+            "mean_error_sd": -56.383345083307674,
+            "sd_ratio": 73.92252794559043,
+            "quantile_errors_sd": [
+              -175.19090192450685,
+              -57.50017579986795,
+              62.419347407672106
+            ]
+          },
+          {
+            "name": "b.11",
+            "status": "ok",
+            "wasserstein_sd": 73.16362976306323,
+            "mean_error_sd": -27.731705883989566,
+            "sd_ratio": 88.53407625361714,
+            "quantile_errors_sd": [
+              -172.27781668575545,
+              -27.632918334791665,
+              115.72983541528865
+            ]
+          },
+          {
+            "name": "b.12",
+            "status": "ok",
+            "wasserstein_sd": 72.21127348603996,
+            "mean_error_sd": -40.80480360471735,
+            "sd_ratio": 81.3873315539716,
+            "quantile_errors_sd": [
+              -174.41553374077836,
+              -41.29146232708551,
+              92.1215217542297
+            ]
+          },
+          {
+            "name": "b.13",
+            "status": "ok",
+            "wasserstein_sd": 44.780651541138035,
+            "mean_error_sd": -24.287106804907584,
+            "sd_ratio": 51.294708314830714,
+            "quantile_errors_sd": [
+              -106.42310862666343,
+              -24.77315937656634,
+              58.82328896273166
+            ]
+          },
+          {
+            "name": "b.14",
+            "status": "ok",
+            "wasserstein_sd": 40.78077395931497,
+            "mean_error_sd": 4.458016473921799,
+            "sd_ratio": 51.64489843256353,
+            "quantile_errors_sd": [
+              -79.21577937237797,
+              4.6590406016287,
+              89.00242166038625
+            ]
+          },
+          {
+            "name": "b.15",
+            "status": "ok",
+            "wasserstein_sd": 41.057306630271846,
+            "mean_error_sd": -23.959628683964898,
+            "sd_ratio": 46.272132498138994,
+            "quantile_errors_sd": [
+              -99.72972606694982,
+              -23.86259543873662,
+              49.26224691724657
+            ]
+          },
+          {
+            "name": "b.16",
+            "status": "ok",
+            "wasserstein_sd": 42.98578285832896,
+            "mean_error_sd": -7.40929056808373,
+            "sd_ratio": 54.435702635087196,
+            "quantile_errors_sd": [
+              -94.99722368641028,
+              -7.596231813505,
+              81.42401815529894
+            ]
+          },
+          {
+            "name": "b.17",
+            "status": "ok",
+            "wasserstein_sd": 36.30941749590946,
+            "mean_error_sd": -15.92903272548127,
+            "sd_ratio": 43.34746818435321,
+            "quantile_errors_sd": [
+              -85.77401984419821,
+              -16.210763525584625,
+              53.96617420696566
+            ]
+          },
+          {
+            "name": "b.18",
+            "status": "ok",
+            "wasserstein_sd": 41.087227194832174,
+            "mean_error_sd": 5.725986360453213,
+            "sd_ratio": 52.23126267083619,
+            "quantile_errors_sd": [
+              -79.07031449655008,
+              5.90503286517657,
+              89.56284435963423
+            ]
+          },
+          {
+            "name": "b.19",
+            "status": "ok",
+            "wasserstein_sd": 77.66958554268109,
+            "mean_error_sd": 42.142997450645574,
+            "sd_ratio": 88.40621757655389,
+            "quantile_errors_sd": [
+              -99.73531095628864,
+              41.86107952537371,
+              186.05441083912316
+            ]
+          },
+          {
+            "name": "b.20",
+            "status": "ok",
+            "wasserstein_sd": 119.52059514683118,
+            "mean_error_sd": 108.47637020324541,
+            "sd_ratio": 93.16366643997132,
+            "quantile_errors_sd": [
+              -46.02924086936416,
+              109.1755341749867,
+              258.1122350076816
+            ]
+          },
+          {
+            "name": "b.21",
+            "status": "ok",
+            "wasserstein_sd": 247.04756337681434,
+            "mean_error_sd": 245.70647400195776,
+            "sd_ratio": 118.30542616393376,
+            "quantile_errors_sd": [
+              53.79043157517033,
+              247.39309638737424,
+              437.9971216601353
+            ]
+          },
+          {
+            "name": "b.22",
+            "status": "ok",
+            "wasserstein_sd": 24.849791573908323,
+            "mean_error_sd": 24.849791573908334,
+            "sd_ratio": 1.0954481243336653,
+            "quantile_errors_sd": [
+              24.720211736121232,
+              24.843177362491378,
+              25.01945814284099
+            ]
+          },
+          {
+            "name": "b.23",
+            "status": "ok",
+            "wasserstein_sd": 15.916638931223027,
+            "mean_error_sd": -15.91663893122302,
+            "sd_ratio": 0.8556337927275831,
+            "quantile_errors_sd": [
+              -15.69840443897797,
+              -15.91214213810808,
+              -16.13672007804086
+            ]
+          },
+          {
+            "name": "b.24",
+            "status": "ok",
+            "wasserstein_sd": 11.965723711460612,
+            "mean_error_sd": 11.96572371146061,
+            "sd_ratio": 3.064340593479008,
+            "quantile_errors_sd": [
+              8.632227300169054,
+              11.995584343942314,
+              15.372333293376146
+            ]
+          },
+          {
+            "name": "Intercept",
+            "status": "ok",
+            "wasserstein_sd": 3664.870326390902,
+            "mean_error_sd": -3664.870326390901,
+            "sd_ratio": 397.07553048725856,
+            "quantile_errors_sd": [
+              -4319.265179910322,
+              -3664.4979073226023,
+              -3008.12068826735
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 752.3820471941712,
+            "mean_error_sd": 752.3820471941712,
+            "sd_ratio": 313.49245212096264,
+            "quantile_errors_sd": [
+              344.27015703965606,
+              699.3367567767192,
+              1341.4740105520875
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 229.2368320464575,
+        "mean_abs_standardized_mean_error": 211.97962572343602,
+        "mean_sd_ratio": 79.02302858912341
+      },
+      {
+        "seed": 2,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 26,
+        "total_coordinates": 26,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "b.1",
+            "status": "ok",
+            "wasserstein_sd": 20.83193758303425,
+            "mean_error_sd": -20.83193758303425,
+            "sd_ratio": 3.2730844310393206,
+            "quantile_errors_sd": [
+              -24.609688253416866,
+              -20.844956028582395,
+              -17.075315174747022
+            ]
+          },
+          {
+            "name": "b.2",
+            "status": "ok",
+            "wasserstein_sd": 16.374974106479108,
+            "mean_error_sd": -16.37497410647911,
+            "sd_ratio": 3.280900868999758,
+            "quantile_errors_sd": [
+              -20.10951503829131,
+              -16.409399309728446,
+              -12.6112549723485
+            ]
+          },
+          {
+            "name": "b.3",
+            "status": "ok",
+            "wasserstein_sd": 15.590312633637302,
+            "mean_error_sd": 15.590312633637305,
+            "sd_ratio": 1.7409879213144828,
+            "quantile_errors_sd": [
+              14.396433408817035,
+              15.573505754311887,
+              16.804015075617436
+            ]
+          },
+          {
+            "name": "b.4",
+            "status": "ok",
+            "wasserstein_sd": 8.356109002842619,
+            "mean_error_sd": -8.347166231315603,
+            "sd_ratio": 4.292267361347627,
+            "quantile_errors_sd": [
+              -13.766294013424588,
+              -8.363228788498816,
+              -2.9476370768955236
+            ]
+          },
+          {
+            "name": "b.5",
+            "status": "ok",
+            "wasserstein_sd": 49.6958936823586,
+            "mean_error_sd": 16.98464830383352,
+            "sd_ratio": 61.03679548260654,
+            "quantile_errors_sd": [
+              -81.80637057719441,
+              17.198090217282036,
+              115.95977879843898
+            ]
+          },
+          {
+            "name": "b.6",
+            "status": "ok",
+            "wasserstein_sd": 56.60079309558393,
+            "mean_error_sd": -30.672549571046904,
+            "sd_ratio": 64.68321133694027,
+            "quantile_errors_sd": [
+              -135.1605604582055,
+              -30.840082769775137,
+              75.25563141019963
+            ]
+          },
+          {
+            "name": "b.7",
+            "status": "ok",
+            "wasserstein_sd": 58.69920220872088,
+            "mean_error_sd": 38.27805816406681,
+            "sd_ratio": 63.2154780573125,
+            "quantile_errors_sd": [
+              -64.74849979453525,
+              37.812345726092694,
+              138.9282160007104
+            ]
+          },
+          {
+            "name": "b.8",
+            "status": "ok",
+            "wasserstein_sd": 108.17448634989294,
+            "mean_error_sd": -42.675181659115324,
+            "sd_ratio": 129.51235966346778,
+            "quantile_errors_sd": [
+              -251.01093026276772,
+              -44.13145112587391,
+              169.23712677908918
+            ]
+          },
+          {
+            "name": "b.9",
+            "status": "ok",
+            "wasserstein_sd": 128.29224892551798,
+            "mean_error_sd": 121.72617406896111,
+            "sd_ratio": 87.97897543546027,
+            "quantile_errors_sd": [
+              -21.474784746751595,
+              122.04397625533204,
+              262.80798436467836
+            ]
+          },
+          {
+            "name": "b.10",
+            "status": "ok",
+            "wasserstein_sd": 51.103247177760856,
+            "mean_error_sd": 27.976397988041512,
+            "sd_ratio": 58.28944949119327,
+            "quantile_errors_sd": [
+              -64.74176590121539,
+              27.660174916325584,
+              121.9590133452442
+            ]
+          },
+          {
+            "name": "b.11",
+            "status": "ok",
+            "wasserstein_sd": 150.58420541132105,
+            "mean_error_sd": 67.7230333196373,
+            "sd_ratio": 176.8431352268768,
+            "quantile_errors_sd": [
+              -223.85293859045342,
+              68.37396805630404,
+              356.12063954483324
+            ]
+          },
+          {
+            "name": "b.12",
+            "status": "ok",
+            "wasserstein_sd": 137.96796360876093,
+            "mean_error_sd": 52.39022139329993,
+            "sd_ratio": 165.36050569911174,
+            "quantile_errors_sd": [
+              -222.97477773920087,
+              52.87409942093963,
+              321.9847277888173
+            ]
+          },
+          {
+            "name": "b.13",
+            "status": "ok",
+            "wasserstein_sd": 54.19362809021101,
+            "mean_error_sd": 0.5933594760303784,
+            "sd_ratio": 68.85879901237826,
+            "quantile_errors_sd": [
+              -112.33441192279986,
+              1.3526321109558428,
+              110.94299024753039
+            ]
+          },
+          {
+            "name": "b.14",
+            "status": "ok",
+            "wasserstein_sd": 126.2572250454769,
+            "mean_error_sd": -65.70055553173992,
+            "sd_ratio": 144.0516270213559,
+            "quantile_errors_sd": [
+              -299.2216134345815,
+              -67.21166769776832,
+              170.43816443291453
+            ]
+          },
+          {
+            "name": "b.15",
+            "status": "ok",
+            "wasserstein_sd": 56.30943236894919,
+            "mean_error_sd": -49.08958295932596,
+            "sd_ratio": 47.92840468330077,
+            "quantile_errors_sd": [
+              -125.45474028550645,
+              -49.74348811492164,
+              28.638976329937446
+            ]
+          },
+          {
+            "name": "b.16",
+            "status": "ok",
+            "wasserstein_sd": 45.05167471374741,
+            "mean_error_sd": 10.623983760326404,
+            "sd_ratio": 56.518636847383064,
+            "quantile_errors_sd": [
+              -81.64088853613559,
+              10.49782326397593,
+              101.13413102382587
+            ]
+          },
+          {
+            "name": "b.17",
+            "status": "ok",
+            "wasserstein_sd": 34.993157738265126,
+            "mean_error_sd": -0.5372076994269381,
+            "sd_ratio": 44.94106430867598,
+            "quantile_errors_sd": [
+              -72.12301094967034,
+              -0.6719503159644648,
+              71.45410146868207
+            ]
+          },
+          {
+            "name": "b.18",
+            "status": "ok",
+            "wasserstein_sd": 54.76924701410463,
+            "mean_error_sd": -16.971502678990685,
+            "sd_ratio": 67.44656423042902,
+            "quantile_errors_sd": [
+              -126.53170098768759,
+              -16.406420120022222,
+              92.13133833125148
+            ]
+          },
+          {
+            "name": "b.19",
+            "status": "ok",
+            "wasserstein_sd": 80.40047449308884,
+            "mean_error_sd": 61.97421913586189,
+            "sd_ratio": 78.74679955039373,
+            "quantile_errors_sd": [
+              -65.00498358618651,
+              61.56780879129108,
+              189.9870994210188
+            ]
+          },
+          {
+            "name": "b.20",
+            "status": "ok",
+            "wasserstein_sd": 101.70768236208653,
+            "mean_error_sd": 78.42239394198788,
+            "sd_ratio": 98.20780687500765,
+            "quantile_errors_sd": [
+              -84.51538256240127,
+              78.81453730414066,
+              234.00944812786548
+            ]
+          },
+          {
+            "name": "b.21",
+            "status": "ok",
+            "wasserstein_sd": 180.78448444722872,
+            "mean_error_sd": 171.82311993892648,
+            "sd_ratio": 123.79751875452526,
+            "quantile_errors_sd": [
+              -28.533362304842683,
+              171.78396590247954,
+              371.56421870979693
+            ]
+          },
+          {
+            "name": "b.22",
+            "status": "ok",
+            "wasserstein_sd": 24.48559501126332,
+            "mean_error_sd": 24.485595011263324,
+            "sd_ratio": 1.634558122675448,
+            "quantile_errors_sd": [
+              23.414357294927253,
+              24.47227717456359,
+              25.554846032468124
+            ]
+          },
+          {
+            "name": "b.23",
+            "status": "ok",
+            "wasserstein_sd": 18.99891618837703,
+            "mean_error_sd": -18.99891618837703,
+            "sd_ratio": 1.3482830194364313,
+            "quantile_errors_sd": [
+              -19.570172386083343,
+              -19.005062812940487,
+              -18.407739838094933
+            ]
+          },
+          {
+            "name": "b.24",
+            "status": "ok",
+            "wasserstein_sd": 7.69541269125833,
+            "mean_error_sd": 7.693672251104369,
+            "sd_ratio": 3.5901292951720696,
+            "quantile_errors_sd": [
+              3.4102594997293196,
+              7.684971454558542,
+              11.922845153212359
+            ]
+          },
+          {
+            "name": "Intercept",
+            "status": "ok",
+            "wasserstein_sd": 4167.100636320584,
+            "mean_error_sd": -4167.100636320583,
+            "sd_ratio": 480.2472823757566,
+            "quantile_errors_sd": [
+              -4955.656421767469,
+              -4163.80794949227,
+              -3379.2924887050676
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 2747.091225498164,
+            "mean_error_sd": 2747.0912254981645,
+            "sd_ratio": 1759.101882405301,
+            "quantile_errors_sd": [
+              853.7648478239236,
+              2330.9069227502737,
+              6017.874012547635
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 327.0042371449506,
+        "mean_abs_standardized_mean_error": 303.1029471313299,
+        "mean_sd_ratio": 145.99717336451775
+      },
+      {
+        "seed": 3,
+        "horizon": 250,
+        "fit_status": "ok",
+        "steps": 250,
+        "valid_coordinates": 26,
+        "total_coordinates": 26,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "b.1",
+            "status": "ok",
+            "wasserstein_sd": 31.229415915707495,
+            "mean_error_sd": -31.2294159157075,
+            "sd_ratio": 2.3123890695612626,
+            "quantile_errors_sd": [
+              -33.32130395627423,
+              -31.249499436378304,
+              -29.025697751440426
+            ]
+          },
+          {
+            "name": "b.2",
+            "status": "ok",
+            "wasserstein_sd": 16.88557874847667,
+            "mean_error_sd": -16.88557874847667,
+            "sd_ratio": 2.460397607986762,
+            "quantile_errors_sd": [
+              -19.339275573678698,
+              -16.856980732118245,
+              -14.522850850364453
+            ]
+          },
+          {
+            "name": "b.3",
+            "status": "ok",
+            "wasserstein_sd": 14.849183272154429,
+            "mean_error_sd": 14.849183272154429,
+            "sd_ratio": 2.795587320860232,
+            "quantile_errors_sd": [
+              11.83964000055216,
+              14.847431170352802,
+              17.80977374648692
+            ]
+          },
+          {
+            "name": "b.4",
+            "status": "ok",
+            "wasserstein_sd": 19.378477350213462,
+            "mean_error_sd": -19.37847735021346,
+            "sd_ratio": 6.215333289974377,
+            "quantile_errors_sd": [
+              -27.897318003593902,
+              -19.42678866323644,
+              -10.759473178541
+            ]
+          },
+          {
+            "name": "b.5",
+            "status": "ok",
+            "wasserstein_sd": 63.82078784114687,
+            "mean_error_sd": -15.251859216819142,
+            "sd_ratio": 79.7455487729983,
+            "quantile_errors_sd": [
+              -146.93048715419508,
+              -14.847184958410912,
+              113.8309170485784
+            ]
+          },
+          {
+            "name": "b.6",
+            "status": "ok",
+            "wasserstein_sd": 50.306927097357274,
+            "mean_error_sd": 11.16972792241837,
+            "sd_ratio": 62.9851104850443,
+            "quantile_errors_sd": [
+              -90.25071549456023,
+              10.50653034355074,
+              111.50529901431447
+            ]
+          },
+          {
+            "name": "b.7",
+            "status": "ok",
+            "wasserstein_sd": 69.07443994650637,
+            "mean_error_sd": -35.514345599543894,
+            "sd_ratio": 79.35417817506236,
+            "quantile_errors_sd": [
+              -162.76886964481773,
+              -36.25377219124856,
+              93.20234934337687
+            ]
+          },
+          {
+            "name": "b.8",
+            "status": "ok",
+            "wasserstein_sd": 148.59526418958853,
+            "mean_error_sd": 127.62639005110306,
+            "sd_ratio": 127.97808101055954,
+            "quantile_errors_sd": [
+              -82.84475050538498,
+              128.89242549122022,
+              335.9886906892139
+            ]
+          },
+          {
+            "name": "b.9",
+            "status": "ok",
+            "wasserstein_sd": 60.8340214128305,
+            "mean_error_sd": -6.337287744367687,
+            "sd_ratio": 76.95073104638425,
+            "quantile_errors_sd": [
+              -132.1274947073408,
+              -5.977304167664217,
+              118.2326727777071
+            ]
+          },
+          {
+            "name": "b.10",
+            "status": "ok",
+            "wasserstein_sd": 65.32892226644856,
+            "mean_error_sd": 43.17741319888204,
+            "sd_ratio": 69.7703946396585,
+            "quantile_errors_sd": [
+              -71.14837724277166,
+              43.318826080936546,
+              155.84019811421416
+            ]
+          },
+          {
+            "name": "b.11",
+            "status": "ok",
+            "wasserstein_sd": 114.57122624469969,
+            "mean_error_sd": 111.25338083030265,
+            "sd_ratio": 70.48079126576808,
+            "quantile_errors_sd": [
+              -4.812197076606281,
+              111.71868857009144,
+              227.34032073265138
+            ]
+          },
+          {
+            "name": "b.12",
+            "status": "ok",
+            "wasserstein_sd": 204.37676045972736,
+            "mean_error_sd": 204.33102963305618,
+            "sd_ratio": 62.90957692379098,
+            "quantile_errors_sd": [
+              102.17200720539034,
+              204.11432882491638,
+              307.3186220003289
+            ]
+          },
+          {
+            "name": "b.13",
+            "status": "ok",
+            "wasserstein_sd": 79.2348463145973,
+            "mean_error_sd": 52.42482890081244,
+            "sd_ratio": 84.16863695604528,
+            "quantile_errors_sd": [
+              -85.13343405365289,
+              53.405634763155945,
+              188.54942814466858
+            ]
+          },
+          {
+            "name": "b.14",
+            "status": "ok",
+            "wasserstein_sd": 93.36894719476523,
+            "mean_error_sd": 32.88063503063562,
+            "sd_ratio": 114.08313721540961,
+            "quantile_errors_sd": [
+              -152.41108199677603,
+              30.99236630675396,
+              221.8932679533479
+            ]
+          },
+          {
+            "name": "b.15",
+            "status": "ok",
+            "wasserstein_sd": 161.28609984220847,
+            "mean_error_sd": -161.28609984220842,
+            "sd_ratio": 22.250108946075063,
+            "quantile_errors_sd": [
+              -196.5365277483295,
+              -161.3490730784434,
+              -126.78557083463318
+            ]
+          },
+          {
+            "name": "b.16",
+            "status": "ok",
+            "wasserstein_sd": 42.5973683437479,
+            "mean_error_sd": 35.31261062714194,
+            "sd_ratio": 39.14385455421898,
+            "quantile_errors_sd": [
+              -27.424962887661813,
+              35.12245171682054,
+              98.4587594952635
+            ]
+          },
+          {
+            "name": "b.17",
+            "status": "ok",
+            "wasserstein_sd": 113.97469959189428,
+            "mean_error_sd": -113.85698247068119,
+            "sd_ratio": 44.59194825276954,
+            "quantile_errors_sd": [
+              -185.34308500078092,
+              -114.29402620475206,
+              -43.24260083526562
+            ]
+          },
+          {
+            "name": "b.18",
+            "status": "ok",
+            "wasserstein_sd": 57.54468446556463,
+            "mean_error_sd": -3.8430395157623636,
+            "sd_ratio": 72.90324796306804,
+            "quantile_errors_sd": [
+              -122.48165631138963,
+              -3.885344429866654,
+              115.79488065311212
+            ]
+          },
+          {
+            "name": "b.19",
+            "status": "ok",
+            "wasserstein_sd": 118.00723205698138,
+            "mean_error_sd": -117.36920961808097,
+            "sd_ratio": 56.45513047785495,
+            "quantile_errors_sd": [
+              -207.7063544963119,
+              -117.00549154925214,
+              -26.387461461293636
+            ]
+          },
+          {
+            "name": "b.20",
+            "status": "ok",
+            "wasserstein_sd": 130.35702326502454,
+            "mean_error_sd": -128.1294520061302,
+            "sd_ratio": 73.82005253472991,
+            "quantile_errors_sd": [
+              -248.95728894305668,
+              -127.33087022254627,
+              -8.878203535079411
+            ]
+          },
+          {
+            "name": "b.21",
+            "status": "ok",
+            "wasserstein_sd": 71.53366249658546,
+            "mean_error_sd": -29.152776467181692,
+            "sd_ratio": 85.71308589992256,
+            "quantile_errors_sd": [
+              -166.96055397865248,
+              -29.2970431975599,
+              111.60662208752895
+            ]
+          },
+          {
+            "name": "b.22",
+            "status": "ok",
+            "wasserstein_sd": 24.827029325345478,
+            "mean_error_sd": 24.827029325345485,
+            "sd_ratio": 1.83657766183168,
+            "quantile_errors_sd": [
+              23.48986323688542,
+              24.82527330544283,
+              26.2296302506555
+            ]
+          },
+          {
+            "name": "b.23",
+            "status": "ok",
+            "wasserstein_sd": 16.48332806592464,
+            "mean_error_sd": -16.483328065924642,
+            "sd_ratio": 2.2332397908621764,
+            "quantile_errors_sd": [
+              -18.448604474663394,
+              -16.495778294134208,
+              -14.424110257108595
+            ]
+          },
+          {
+            "name": "b.24",
+            "status": "ok",
+            "wasserstein_sd": 14.168088903910714,
+            "mean_error_sd": 14.16808890391071,
+            "sd_ratio": 2.005818489229654,
+            "quantile_errors_sd": [
+              12.523289806309704,
+              14.15656185844715,
+              15.850325477213099
+            ]
+          },
+          {
+            "name": "Intercept",
+            "status": "ok",
+            "wasserstein_sd": 3430.691159482125,
+            "mean_error_sd": -3430.6911594821245,
+            "sd_ratio": 368.18295546422206,
+            "quantile_errors_sd": [
+              -4025.7965204968577,
+              -3430.273073981043,
+              -2828.744312710212
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 4045.4734116342543,
+            "mean_error_sd": 4045.4734116342543,
+            "sd_ratio": 1776.9321503963529,
+            "quantile_errors_sd": [
+              1838.5183713129259,
+              3724.5866068669234,
+              7268.868413970236
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 356.1076379126071,
+        "mean_abs_standardized_mean_error": 340.1116438989708,
+        "mean_sd_ratio": 130.3183870850093
+      },
+      {
+        "seed": 0,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 26,
+        "total_coordinates": 26,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "b.1",
+            "status": "ok",
+            "wasserstein_sd": 29.321994386172186,
+            "mean_error_sd": -29.32199438617219,
+            "sd_ratio": 1.4804746342118735,
+            "quantile_errors_sd": [
+              -30.111731011059568,
+              -29.3366934552153,
+              -28.52926561426673
+            ]
+          },
+          {
+            "name": "b.2",
+            "status": "ok",
+            "wasserstein_sd": 18.56541123230939,
+            "mean_error_sd": -18.5654112323094,
+            "sd_ratio": 1.6175699820116063,
+            "quantile_errors_sd": [
+              -19.574496086874568,
+              -18.562153555035845,
+              -17.5139583754311
+            ]
+          },
+          {
+            "name": "b.3",
+            "status": "ok",
+            "wasserstein_sd": 15.388056066552004,
+            "mean_error_sd": 15.388056066552007,
+            "sd_ratio": 1.6061109443102837,
+            "quantile_errors_sd": [
+              14.405434385397033,
+              15.36645557598042,
+              16.4059116618996
+            ]
+          },
+          {
+            "name": "b.4",
+            "status": "ok",
+            "wasserstein_sd": 2.8819898738048995,
+            "mean_error_sd": -2.87733338540255,
+            "sd_ratio": 2.1698946143412865,
+            "quantile_errors_sd": [
+              -4.779185591544662,
+              -2.8609010838234408,
+              -1.0171780684768825
+            ]
+          },
+          {
+            "name": "b.5",
+            "status": "ok",
+            "wasserstein_sd": 45.20845826015333,
+            "mean_error_sd": 43.06299644886033,
+            "sd_ratio": 31.10248876086425,
+            "quantile_errors_sd": [
+              -6.9243899881074995,
+              43.12454631712876,
+              92.50103532542235
+            ]
+          },
+          {
+            "name": "b.6",
+            "status": "ok",
+            "wasserstein_sd": 76.20523125253048,
+            "mean_error_sd": -74.5430445060395,
+            "sd_ratio": 44.74661077765186,
+            "quantile_errors_sd": [
+              -146.71561390020275,
+              -74.64591042852005,
+              -2.1317826565780433
+            ]
+          },
+          {
+            "name": "b.7",
+            "status": "ok",
+            "wasserstein_sd": 102.5119218902746,
+            "mean_error_sd": 101.40497897288904,
+            "sd_ratio": 53.55140004028252,
+            "quantile_errors_sd": [
+              16.310964973996338,
+              101.12941231593832,
+              188.24902630315893
+            ]
+          },
+          {
+            "name": "b.8",
+            "status": "ok",
+            "wasserstein_sd": 62.098660701286214,
+            "mean_error_sd": -54.5320568714844,
+            "sd_ratio": 52.35172783844073,
+            "quantile_errors_sd": [
+              -139.00574555415622,
+              -55.01011292107677,
+              29.630166358581025
+            ]
+          },
+          {
+            "name": "b.9",
+            "status": "ok",
+            "wasserstein_sd": 34.991189572058595,
+            "mean_error_sd": -1.360253338239964,
+            "sd_ratio": 44.87860218067787,
+            "quantile_errors_sd": [
+              -73.46333508448174,
+              -1.4876511427314172,
+              72.06012932448506
+            ]
+          },
+          {
+            "name": "b.10",
+            "status": "ok",
+            "wasserstein_sd": 35.66573956107732,
+            "mean_error_sd": -5.795536410588495,
+            "sd_ratio": 45.27546749982239,
+            "quantile_errors_sd": [
+              -78.7672402444761,
+              -5.391470540464673,
+              67.33535648002477
+            ]
+          },
+          {
+            "name": "b.11",
+            "status": "ok",
+            "wasserstein_sd": 52.9815497504051,
+            "mean_error_sd": 3.5219066285837997,
+            "sd_ratio": 66.95293464893656,
+            "quantile_errors_sd": [
+              -106.07907201119555,
+              3.710063202270843,
+              112.27306128814729
+            ]
+          },
+          {
+            "name": "b.12",
+            "status": "ok",
+            "wasserstein_sd": 49.83711586847517,
+            "mean_error_sd": -1.190428986238558,
+            "sd_ratio": 63.52017713349863,
+            "quantile_errors_sd": [
+              -103.35784693117408,
+              -1.6112827127732516,
+              103.3872247206703
+            ]
+          },
+          {
+            "name": "b.13",
+            "status": "ok",
+            "wasserstein_sd": 60.304264933811105,
+            "mean_error_sd": 0.583932164699154,
+            "sd_ratio": 76.43478365111137,
+            "quantile_errors_sd": [
+              -122.54093843544393,
+              0.8320252136760846,
+              123.03839460902596
+            ]
+          },
+          {
+            "name": "b.14",
+            "status": "ok",
+            "wasserstein_sd": 51.17072073700202,
+            "mean_error_sd": 0.9550984576349572,
+            "sd_ratio": 65.48765164328717,
+            "quantile_errors_sd": [
+              -105.17914208139187,
+              1.3084025620189483,
+              107.75246943682889
+            ]
+          },
+          {
+            "name": "b.15",
+            "status": "ok",
+            "wasserstein_sd": 63.43733167598779,
+            "mean_error_sd": -62.87083695482631,
+            "sd_ratio": 32.65238611548548,
+            "quantile_errors_sd": [
+              -114.90534424037737,
+              -62.5015994845838,
+              -10.8985724861032
+            ]
+          },
+          {
+            "name": "b.16",
+            "status": "ok",
+            "wasserstein_sd": 76.88384949737244,
+            "mean_error_sd": 76.80389565282172,
+            "sd_ratio": 31.391796213108687,
+            "quantile_errors_sd": [
+              26.487831276831507,
+              76.49662651313598,
+              127.5362736821487
+            ]
+          },
+          {
+            "name": "b.17",
+            "status": "ok",
+            "wasserstein_sd": 35.23823975571847,
+            "mean_error_sd": -23.674730954689654,
+            "sd_ratio": 38.035694515163485,
+            "quantile_errors_sd": [
+              -85.07123937282182,
+              -23.612348791494664,
+              36.44848437423126
+            ]
+          },
+          {
+            "name": "b.18",
+            "status": "ok",
+            "wasserstein_sd": 83.02077898056437,
+            "mean_error_sd": 82.0355648591952,
+            "sd_ratio": 44.6345004945275,
+            "quantile_errors_sd": [
+              10.51341677329921,
+              81.96110947282878,
+              154.39017766465392
+            ]
+          },
+          {
+            "name": "b.19",
+            "status": "ok",
+            "wasserstein_sd": 53.32781779680524,
+            "mean_error_sd": 40.99573108189728,
+            "sd_ratio": 52.50611265028094,
+            "quantile_errors_sd": [
+              -44.08023835062289,
+              40.428319111597965,
+              125.45599597354902
+            ]
+          },
+          {
+            "name": "b.20",
+            "status": "ok",
+            "wasserstein_sd": 59.84855501864676,
+            "mean_error_sd": 44.97006607221182,
+            "sd_ratio": 59.5566062210825,
+            "quantile_errors_sd": [
+              -50.97985258693916,
+              44.96679042437061,
+              141.02568960074677
+            ]
+          },
+          {
+            "name": "b.21",
+            "status": "ok",
+            "wasserstein_sd": 37.066848236015595,
+            "mean_error_sd": 3.364925130734033,
+            "sd_ratio": 47.375740826938625,
+            "quantile_errors_sd": [
+              -72.29472421713645,
+              2.625828846863677,
+              80.00536459119593
+            ]
+          },
+          {
+            "name": "b.22",
+            "status": "ok",
+            "wasserstein_sd": 24.752923781913378,
+            "mean_error_sd": 24.75292378191338,
+            "sd_ratio": 1.0889356499802054,
+            "quantile_errors_sd": [
+              24.60458508266301,
+              24.755025387763556,
+              24.87788878243271
+            ]
+          },
+          {
+            "name": "b.23",
+            "status": "ok",
+            "wasserstein_sd": 16.80915487276999,
+            "mean_error_sd": -16.809154872769987,
+            "sd_ratio": 1.314733841746617,
+            "quantile_errors_sd": [
+              -17.33181437550049,
+              -16.80208262430894,
+              -16.27715122770818
+            ]
+          },
+          {
+            "name": "b.24",
+            "status": "ok",
+            "wasserstein_sd": 10.757191445024807,
+            "mean_error_sd": 10.757191445024807,
+            "sd_ratio": 1.689910048028614,
+            "quantile_errors_sd": [
+              9.643532850638657,
+              10.77269931155517,
+              11.909967499693556
+            ]
+          },
+          {
+            "name": "Intercept",
+            "status": "ok",
+            "wasserstein_sd": 2598.135511283388,
+            "mean_error_sd": -2598.135511283388,
+            "sd_ratio": 226.49418237375053,
+            "quantile_errors_sd": [
+              -2967.5496923429637,
+              -2596.725222822817,
+              -2231.6229100757528
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 3905.417577830342,
+            "mean_error_sd": 3905.417577830342,
+            "sd_ratio": 1030.8368631602514,
+            "quantile_errors_sd": [
+              2447.518234658161,
+              3781.4290313341776,
+              5779.08186858494
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 292.378003240787,
+        "mean_abs_standardized_mean_error": 278.60350529905804,
+        "mean_sd_ratio": 81.49051370999203
+      },
+      {
+        "seed": 1,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 26,
+        "total_coordinates": 26,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "b.1",
+            "status": "ok",
+            "wasserstein_sd": 29.79193863337563,
+            "mean_error_sd": -29.791938633375633,
+            "sd_ratio": 1.547256406880361,
+            "quantile_errors_sd": [
+              -30.718472997647023,
+              -29.801364351720068,
+              -28.924955626676045
+            ]
+          },
+          {
+            "name": "b.2",
+            "status": "ok",
+            "wasserstein_sd": 21.090829673535843,
+            "mean_error_sd": -21.090829673535843,
+            "sd_ratio": 1.0640243271510907,
+            "quantile_errors_sd": [
+              -21.208509416403142,
+              -21.0675819023845,
+              -20.986216043627973
+            ]
+          },
+          {
+            "name": "b.3",
+            "status": "ok",
+            "wasserstein_sd": 15.58977363864858,
+            "mean_error_sd": 15.58977363864858,
+            "sd_ratio": 1.1202308429170091,
+            "quantile_errors_sd": [
+              15.38495085234412,
+              15.599476417550301,
+              15.768595109114543
+            ]
+          },
+          {
+            "name": "b.4",
+            "status": "ok",
+            "wasserstein_sd": 4.07410358649348,
+            "mean_error_sd": -4.064123137668206,
+            "sd_ratio": 2.6941706259006524,
+            "quantile_errors_sd": [
+              -6.818488316766711,
+              -4.063740536414877,
+              -1.249462594720241
+            ]
+          },
+          {
+            "name": "b.5",
+            "status": "ok",
+            "wasserstein_sd": 69.76099171838861,
+            "mean_error_sd": 63.20597413552244,
+            "sd_ratio": 55.34623605512009,
+            "quantile_errors_sd": [
+              -26.921773212522925,
+              62.76985386920965,
+              152.33166523583336
+            ]
+          },
+          {
+            "name": "b.6",
+            "status": "ok",
+            "wasserstein_sd": 90.57900016562074,
+            "mean_error_sd": -83.54182118853919,
+            "sd_ratio": 68.16313371755272,
+            "quantile_errors_sd": [
+              -195.2577074355825,
+              -84.18552406130397,
+              28.74855550727375
+            ]
+          },
+          {
+            "name": "b.7",
+            "status": "ok",
+            "wasserstein_sd": 88.83442115936184,
+            "mean_error_sd": 61.560392041824436,
+            "sd_ratio": 92.48075735080297,
+            "quantile_errors_sd": [
+              -88.43760718856738,
+              60.54392220643045,
+              212.8482145310187
+            ]
+          },
+          {
+            "name": "b.8",
+            "status": "ok",
+            "wasserstein_sd": 102.01510708350321,
+            "mean_error_sd": -41.56503769708507,
+            "sd_ratio": 121.73402440773805,
+            "quantile_errors_sd": [
+              -238.24693777695995,
+              -40.795622779553575,
+              159.30573692028727
+            ]
+          },
+          {
+            "name": "b.9",
+            "status": "ok",
+            "wasserstein_sd": 37.48183146870751,
+            "mean_error_sd": -14.788516343247176,
+            "sd_ratio": 45.52576915404447,
+            "quantile_errors_sd": [
+              -88.47289689507484,
+              -15.062297361039041,
+              58.55461143822116
+            ]
+          },
+          {
+            "name": "b.10",
+            "status": "ok",
+            "wasserstein_sd": 47.99212792983311,
+            "mean_error_sd": -26.558462606043445,
+            "sd_ratio": 54.802808887426615,
+            "quantile_errors_sd": [
+              -114.40193183814488,
+              -25.80785991091457,
+              60.43954507747346
+            ]
+          },
+          {
+            "name": "b.11",
+            "status": "ok",
+            "wasserstein_sd": 54.98304487564599,
+            "mean_error_sd": -11.366926175792312,
+            "sd_ratio": 68.90823019776427,
+            "quantile_errors_sd": [
+              -123.02224172514563,
+              -11.142211952806548,
+              101.61069715350486
+            ]
+          },
+          {
+            "name": "b.12",
+            "status": "ok",
+            "wasserstein_sd": 51.01147425110398,
+            "mean_error_sd": -13.557180882090735,
+            "sd_ratio": 63.690153731562944,
+            "quantile_errors_sd": [
+              -118.88427290734734,
+              -12.68267797664781,
+              87.90310428760674
+            ]
+          },
+          {
+            "name": "b.13",
+            "status": "ok",
+            "wasserstein_sd": 31.984107591137043,
+            "mean_error_sd": -12.914073310935832,
+            "sd_ratio": 39.09059781780307,
+            "quantile_errors_sd": [
+              -76.10997289620578,
+              -12.583843746019982,
+              49.74947583284694
+            ]
+          },
+          {
+            "name": "b.14",
+            "status": "ok",
+            "wasserstein_sd": 30.948928324120224,
+            "mean_error_sd": -3.4558163118778875,
+            "sd_ratio": 39.49976526307419,
+            "quantile_errors_sd": [
+              -67.06759793892554,
+              -3.368910702613767,
+              59.194489179577985
+            ]
+          },
+          {
+            "name": "b.15",
+            "status": "ok",
+            "wasserstein_sd": 34.72669556099029,
+            "mean_error_sd": -23.774469438275485,
+            "sd_ratio": 36.942482591685604,
+            "quantile_errors_sd": [
+              -82.63380502803663,
+              -24.00062957698364,
+              34.87847226535431
+            ]
+          },
+          {
+            "name": "b.16",
+            "status": "ok",
+            "wasserstein_sd": 32.983502156742254,
+            "mean_error_sd": -2.8788911589153963,
+            "sd_ratio": 42.44207431979194,
+            "quantile_errors_sd": [
+              -71.61824025517414,
+              -2.755136382624378,
+              65.30100892797655
+            ]
+          },
+          {
+            "name": "b.17",
+            "status": "ok",
+            "wasserstein_sd": 25.809665165121636,
+            "mean_error_sd": -4.569494646422076,
+            "sd_ratio": 32.88341838269263,
+            "quantile_errors_sd": [
+              -56.759050123358215,
+              -4.7719168934605065,
+              47.0839424582366
+            ]
+          },
+          {
+            "name": "b.18",
+            "status": "ok",
+            "wasserstein_sd": 32.7320279545038,
+            "mean_error_sd": 9.859690363345273,
+            "sd_ratio": 40.87077934005861,
+            "quantile_errors_sd": [
+              -56.062243833016105,
+              9.902590630998374,
+              76.35203742290808
+            ]
+          },
+          {
+            "name": "b.19",
+            "status": "ok",
+            "wasserstein_sd": 57.59876481562414,
+            "mean_error_sd": 21.709275563622445,
+            "sd_ratio": 69.98444308640626,
+            "quantile_errors_sd": [
+              -90.81416866161969,
+              21.213845861295738,
+              134.53925563781425
+            ]
+          },
+          {
+            "name": "b.20",
+            "status": "ok",
+            "wasserstein_sd": 76.59817020829851,
+            "mean_error_sd": 59.64441958428811,
+            "sd_ratio": 73.74471275634606,
+            "quantile_errors_sd": [
+              -61.04227647199321,
+              59.97879720742263,
+              178.70395107582996
+            ]
+          },
+          {
+            "name": "b.21",
+            "status": "ok",
+            "wasserstein_sd": 129.56080480772795,
+            "mean_error_sd": 122.66909045135567,
+            "sd_ratio": 90.49868599377143,
+            "quantile_errors_sd": [
+              -23.29370351249444,
+              122.59636476247377,
+              270.31963594029884
+            ]
+          },
+          {
+            "name": "b.22",
+            "status": "ok",
+            "wasserstein_sd": 24.619175655606156,
+            "mean_error_sd": 24.619175655606163,
+            "sd_ratio": 0.8424933040265689,
+            "quantile_errors_sd": [
+              24.906275030021156,
+              24.608824299738522,
+              24.372994128010593
+            ]
+          },
+          {
+            "name": "b.23",
+            "status": "ok",
+            "wasserstein_sd": 16.145625100493294,
+            "mean_error_sd": -16.145625100493287,
+            "sd_ratio": 0.6647235907901407,
+            "quantile_errors_sd": [
+              -15.613134487818986,
+              -16.145943590069123,
+              -16.676432152239904
+            ]
+          },
+          {
+            "name": "b.24",
+            "status": "ok",
+            "wasserstein_sd": 11.461365819597034,
+            "mean_error_sd": 11.461365819597034,
+            "sd_ratio": 2.3222015428836174,
+            "quantile_errors_sd": [
+              9.295629351169326,
+              11.474816304596171,
+              13.63729353908553
+            ]
+          },
+          {
+            "name": "Intercept",
+            "status": "ok",
+            "wasserstein_sd": 2969.8581470686145,
+            "mean_error_sd": -2969.8581470686145,
+            "sd_ratio": 326.8897653379174,
+            "quantile_errors_sd": [
+              -3501.6608920255057,
+              -2967.131711558461,
+              -2439.1493876344125
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 1711.8798355958013,
+            "mean_error_sd": 1711.8798355958013,
+            "sd_ratio": 583.0796939627832,
+            "quantile_errors_sd": [
+              932.304129558008,
+              1630.0161604980321,
+              2780.339386696422
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 223.08121000033063,
+        "mean_abs_standardized_mean_error": 207.0046287008663,
+        "mean_sd_ratio": 75.26279357672661
+      },
+      {
+        "seed": 2,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 26,
+        "total_coordinates": 26,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "b.1",
+            "status": "ok",
+            "wasserstein_sd": 20.769435545546493,
+            "mean_error_sd": -20.769435545546497,
+            "sd_ratio": 2.755270401680056,
+            "quantile_errors_sd": [
+              -23.756863160440627,
+              -20.749708959139635,
+              -17.93920436847107
+            ]
+          },
+          {
+            "name": "b.2",
+            "status": "ok",
+            "wasserstein_sd": 16.235309554073257,
+            "mean_error_sd": -16.235309554073265,
+            "sd_ratio": 2.462562794928881,
+            "quantile_errors_sd": [
+              -18.648676088441945,
+              -16.213151875994463,
+              -13.85923716734191
+            ]
+          },
+          {
+            "name": "b.3",
+            "status": "ok",
+            "wasserstein_sd": 15.859828614563993,
+            "mean_error_sd": 15.85982861456399,
+            "sd_ratio": 1.4288107003375703,
+            "quantile_errors_sd": [
+              15.165053172326843,
+              15.837083574982612,
+              16.591084112466554
+            ]
+          },
+          {
+            "name": "b.4",
+            "status": "ok",
+            "wasserstein_sd": 7.7582419253135315,
+            "mean_error_sd": -7.754517445149178,
+            "sd_ratio": 3.5141737808167943,
+            "quantile_errors_sd": [
+              -11.931412390072225,
+              -7.77830680476881,
+              -3.749112250228895
+            ]
+          },
+          {
+            "name": "b.5",
+            "status": "ok",
+            "wasserstein_sd": 37.66991880052812,
+            "mean_error_sd": 8.91018471961578,
+            "sd_ratio": 47.366755385142135,
+            "quantile_errors_sd": [
+              -67.04318624588596,
+              8.391872427803364,
+              85.74395516571477
+            ]
+          },
+          {
+            "name": "b.6",
+            "status": "ok",
+            "wasserstein_sd": 41.70949737905502,
+            "mean_error_sd": -20.673944329072828,
+            "sd_ratio": 49.30108854520489,
+            "quantile_errors_sd": [
+              -99.53783252312724,
+              -20.357728760538787,
+              59.074951794799865
+            ]
+          },
+          {
+            "name": "b.7",
+            "status": "ok",
+            "wasserstein_sd": 42.91989072919421,
+            "mean_error_sd": 24.01963500805197,
+            "sd_ratio": 48.84689019338775,
+            "quantile_errors_sd": [
+              -54.47544581989569,
+              23.89998392460559,
+              102.57309172942558
+            ]
+          },
+          {
+            "name": "b.8",
+            "status": "ok",
+            "wasserstein_sd": 81.74092467959025,
+            "mean_error_sd": -16.803708307004854,
+            "sd_ratio": 102.11278700100895,
+            "quantile_errors_sd": [
+              -184.03779605502166,
+              -16.29694177524194,
+              150.634317322918
+            ]
+          },
+          {
+            "name": "b.9",
+            "status": "ok",
+            "wasserstein_sd": 84.655480780803,
+            "mean_error_sd": 76.1128096723805,
+            "sd_ratio": 67.96310905030303,
+            "quantile_errors_sd": [
+              -34.55718509689386,
+              75.72437197038889,
+              188.56352314218182
+            ]
+          },
+          {
+            "name": "b.10",
+            "status": "ok",
+            "wasserstein_sd": 40.712949081095225,
+            "mean_error_sd": 27.63384300350075,
+            "sd_ratio": 43.40255761717303,
+            "quantile_errors_sd": [
+              -41.73836133004231,
+              27.613345050497546,
+              97.6287025047261
+            ]
+          },
+          {
+            "name": "b.11",
+            "status": "ok",
+            "wasserstein_sd": 116.56271250410389,
+            "mean_error_sd": 49.893637648977936,
+            "sd_ratio": 137.683047982324,
+            "quantile_errors_sd": [
+              -175.85174595428168,
+              50.81844268471459,
+              274.98858155385403
+            ]
+          },
+          {
+            "name": "b.12",
+            "status": "ok",
+            "wasserstein_sd": 113.97981258326779,
+            "mean_error_sd": 31.92097261003394,
+            "sd_ratio": 140.16296531619787,
+            "quantile_errors_sd": [
+              -196.84214648075672,
+              31.75163865999782,
+              259.998653971847
+            ]
+          },
+          {
+            "name": "b.13",
+            "status": "ok",
+            "wasserstein_sd": 41.12249639466817,
+            "mean_error_sd": 3.1114710562759544,
+            "sd_ratio": 52.666529341610456,
+            "quantile_errors_sd": [
+              -82.0949517306865,
+              3.6490950718784374,
+              88.56909837682754
+            ]
+          },
+          {
+            "name": "b.14",
+            "status": "ok",
+            "wasserstein_sd": 89.9836579736764,
+            "mean_error_sd": -16.28060616205113,
+            "sd_ratio": 112.29371827802684,
+            "quantile_errors_sd": [
+              -199.7839916949384,
+              -15.775978218406493,
+              162.9459650052389
+            ]
+          },
+          {
+            "name": "b.15",
+            "status": "ok",
+            "wasserstein_sd": 44.86387556456296,
+            "mean_error_sd": -39.52692055236435,
+            "sd_ratio": 37.97315475861507,
+            "quantile_errors_sd": [
+              -100.88099018993971,
+              -38.99574672391861,
+              21.125782481877348
+            ]
+          },
+          {
+            "name": "b.16",
+            "status": "ok",
+            "wasserstein_sd": 32.96056154217311,
+            "mean_error_sd": 0.3839168579442436,
+            "sd_ratio": 42.25514346238899,
+            "quantile_errors_sd": [
+              -68.21728347385252,
+              0.9123576346642043,
+              67.41094072566924
+            ]
+          },
+          {
+            "name": "b.17",
+            "status": "ok",
+            "wasserstein_sd": 26.189859350042784,
+            "mean_error_sd": -7.030577736559449,
+            "sd_ratio": 33.09941649685097,
+            "quantile_errors_sd": [
+              -58.88601386055874,
+              -6.811175825328259,
+              45.84756262411651
+            ]
+          },
+          {
+            "name": "b.18",
+            "status": "ok",
+            "wasserstein_sd": 40.04978202100254,
+            "mean_error_sd": 4.432674357397684,
+            "sd_ratio": 51.003728263600614,
+            "quantile_errors_sd": [
+              -78.33671708940767,
+              3.975377778590559,
+              86.31187225190114
+            ]
+          },
+          {
+            "name": "b.19",
+            "status": "ok",
+            "wasserstein_sd": 53.98056885831374,
+            "mean_error_sd": 30.73940759030363,
+            "sd_ratio": 61.132269447408575,
+            "quantile_errors_sd": [
+              -68.03268072745726,
+              30.351870012760813,
+              131.94147751316726
+            ]
+          },
+          {
+            "name": "b.20",
+            "status": "ok",
+            "wasserstein_sd": 72.23462791799257,
+            "mean_error_sd": 47.38565070983053,
+            "sd_ratio": 77.73409821980874,
+            "quantile_errors_sd": [
+              -77.32914731572147,
+              47.36822118521502,
+              174.7892694690459
+            ]
+          },
+          {
+            "name": "b.21",
+            "status": "ok",
+            "wasserstein_sd": 93.40037193727407,
+            "mean_error_sd": 65.53862353724415,
+            "sd_ratio": 96.08709093468367,
+            "quantile_errors_sd": [
+              -91.43941506646435,
+              66.08995794318744,
+              220.79069717636747
+            ]
+          },
+          {
+            "name": "b.22",
+            "status": "ok",
+            "wasserstein_sd": 24.516148663357026,
+            "mean_error_sd": 24.516148663357022,
+            "sd_ratio": 1.2899561462845859,
+            "quantile_errors_sd": [
+              24.043096313517918,
+              24.494402936063047,
+              24.992325007412603
+            ]
+          },
+          {
+            "name": "b.23",
+            "status": "ok",
+            "wasserstein_sd": 19.012365017819786,
+            "mean_error_sd": -19.012365017819786,
+            "sd_ratio": 1.0493433613829632,
+            "quantile_errors_sd": [
+              -19.135076695523214,
+              -18.994584220089543,
+              -18.949571464440872
+            ]
+          },
+          {
+            "name": "b.24",
+            "status": "ok",
+            "wasserstein_sd": 7.6773090418523795,
+            "mean_error_sd": 7.6773090418523795,
+            "sd_ratio": 2.6148042743723625,
+            "quantile_errors_sd": [
+              4.981604018096804,
+              7.682277712237586,
+              10.261678386895477
+            ]
+          },
+          {
+            "name": "Intercept",
+            "status": "ok",
+            "wasserstein_sd": 3484.51923601043,
+            "mean_error_sd": -3484.51923601043,
+            "sd_ratio": 417.8235066473158,
+            "quantile_errors_sd": [
+              -4164.997622291599,
+              -3486.0942910322274,
+              -2798.197048384901
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 4994.577720841121,
+            "mean_error_sd": 4994.577720841122,
+            "sd_ratio": 2623.2162126544413,
+            "quantile_errors_sd": [
+              1934.7933198459473,
+              4426.767444261228,
+              9966.491112664631
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 370.98702243505466,
+        "mean_abs_standardized_mean_error": 348.5123251766355,
+        "mean_sd_ratio": 163.73996119443444
+      },
+      {
+        "seed": 3,
+        "horizon": 1000,
+        "fit_status": "ok",
+        "steps": 1000,
+        "valid_coordinates": 26,
+        "total_coordinates": 26,
+        "status": "ok",
+        "coordinates": [
+          {
+            "name": "b.1",
+            "status": "ok",
+            "wasserstein_sd": 31.097472310186436,
+            "mean_error_sd": -31.09747231018644,
+            "sd_ratio": 1.7083864157669544,
+            "quantile_errors_sd": [
+              -32.29174877808978,
+              -31.108754650178096,
+              -29.919716348303755
+            ]
+          },
+          {
+            "name": "b.2",
+            "status": "ok",
+            "wasserstein_sd": 16.331374777161066,
+            "mean_error_sd": -16.331374777161077,
+            "sd_ratio": 1.7892158982225648,
+            "quantile_errors_sd": [
+              -17.65295569959841,
+              -16.31226306602806,
+              -15.032091962183285
+            ]
+          },
+          {
+            "name": "b.3",
+            "status": "ok",
+            "wasserstein_sd": 15.482117432963047,
+            "mean_error_sd": 15.482117432963049,
+            "sd_ratio": 2.1139615595147965,
+            "quantile_errors_sd": [
+              13.641850120973617,
+              15.47899504517638,
+              17.301535591505335
+            ]
+          },
+          {
+            "name": "b.4",
+            "status": "ok",
+            "wasserstein_sd": 17.355018718555076,
+            "mean_error_sd": -17.355018718555076,
+            "sd_ratio": 4.257821845936627,
+            "quantile_errors_sd": [
+              -22.78628071703601,
+              -17.332580858092545,
+              -12.080038325521995
+            ]
+          },
+          {
+            "name": "b.5",
+            "status": "ok",
+            "wasserstein_sd": 42.88585903948453,
+            "mean_error_sd": -10.002368010052061,
+            "sd_ratio": 53.79973369435049,
+            "quantile_errors_sd": [
+              -98.20329518646768,
+              -9.288580081713599,
+              76.3805263841922
+            ]
+          },
+          {
+            "name": "b.6",
+            "status": "ok",
+            "wasserstein_sd": 34.482137420818695,
+            "mean_error_sd": 9.018883487133657,
+            "sd_ratio": 43.23865695665365,
+            "quantile_errors_sd": [
+              -61.21715117500809,
+              9.097615884875442,
+              78.30420459385908
+            ]
+          },
+          {
+            "name": "b.7",
+            "status": "ok",
+            "wasserstein_sd": 42.630599603406495,
+            "mean_error_sd": -7.98526392482602,
+            "sd_ratio": 53.82578720437455,
+            "quantile_errors_sd": [
+              -93.56089763257052,
+              -7.959727728229023,
+              79.24204560163217
+            ]
+          },
+          {
+            "name": "b.8",
+            "status": "ok",
+            "wasserstein_sd": 70.87793929049676,
+            "mean_error_sd": 24.0120856267218,
+            "sd_ratio": 86.69742748916012,
+            "quantile_errors_sd": [
+              -116.04046512002215,
+              23.625539808904236,
+              166.7821854840494
+            ]
+          },
+          {
+            "name": "b.9",
+            "status": "ok",
+            "wasserstein_sd": 43.100501780170525,
+            "mean_error_sd": 9.040428100812171,
+            "sd_ratio": 54.34591716453964,
+            "quantile_errors_sd": [
+              -78.15022238546958,
+              9.175347575740851,
+              96.54163209466198
+            ]
+          },
+          {
+            "name": "b.10",
+            "status": "ok",
+            "wasserstein_sd": 40.26730781251041,
+            "mean_error_sd": 4.508181147068216,
+            "sd_ratio": 51.31407175993958,
+            "quantile_errors_sd": [
+              -79.42229988660534,
+              4.337106388056297,
+              87.57256441846344
+            ]
+          },
+          {
+            "name": "b.11",
+            "status": "ok",
+            "wasserstein_sd": 45.51050482198928,
+            "mean_error_sd": 28.05470860639952,
+            "sd_ratio": 50.36501697270712,
+            "quantile_errors_sd": [
+              -52.75296577419242,
+              27.527012039223425,
+              110.3128520878693
+            ]
+          },
+          {
+            "name": "b.12",
+            "status": "ok",
+            "wasserstein_sd": 53.76945557845994,
+            "mean_error_sd": 47.18258599593078,
+            "sd_ratio": 45.419007251098925,
+            "quantile_errors_sd": [
+              -25.53341780655764,
+              47.61882986432615,
+              119.66325038466405
+            ]
+          },
+          {
+            "name": "b.13",
+            "status": "ok",
+            "wasserstein_sd": 47.298915334107924,
+            "mean_error_sd": 8.028838093152688,
+            "sd_ratio": 59.723407771213644,
+            "quantile_errors_sd": [
+              -89.59203337141095,
+              8.218845481698478,
+              104.10527922599218
+            ]
+          },
+          {
+            "name": "b.14",
+            "status": "ok",
+            "wasserstein_sd": 63.04945399427788,
+            "mean_error_sd": 8.168743127565037,
+            "sd_ratio": 79.60185780522175,
+            "quantile_errors_sd": [
+              -119.98896944463635,
+              8.165322751923936,
+              138.5397410481567
+            ]
+          },
+          {
+            "name": "b.15",
+            "status": "ok",
+            "wasserstein_sd": 98.36364573139538,
+            "mean_error_sd": -98.36364573139538,
+            "sd_ratio": 23.482396783470662,
+            "quantile_errors_sd": [
+              -135.48267195333207,
+              -98.48086427404569,
+              -61.31090479023299
+            ]
+          },
+          {
+            "name": "b.16",
+            "status": "ok",
+            "wasserstein_sd": 31.784927290004525,
+            "mean_error_sd": 25.11106480123215,
+            "sd_ratio": 30.928978424821487,
+            "quantile_errors_sd": [
+              -23.616884484212918,
+              25.27706731606049,
+              74.40441914595266
+            ]
+          },
+          {
+            "name": "b.17",
+            "status": "ok",
+            "wasserstein_sd": 64.91586205012372,
+            "mean_error_sd": -64.43583233927569,
+            "sd_ratio": 32.7068567555665,
+            "quantile_errors_sd": [
+              -116.00615524632518,
+              -64.47077022787437,
+              -11.992301663553727
+            ]
+          },
+          {
+            "name": "b.18",
+            "status": "ok",
+            "wasserstein_sd": 42.95979508215244,
+            "mean_error_sd": 22.378006718563014,
+            "sd_ratio": 49.765561039481454,
+            "quantile_errors_sd": [
+              -57.311000449288535,
+              22.713198849839603,
+              101.32023595831217
+            ]
+          },
+          {
+            "name": "b.19",
+            "status": "ok",
+            "wasserstein_sd": 50.933651095034676,
+            "mean_error_sd": -45.454487352749496,
+            "sd_ratio": 41.959039256969206,
+            "quantile_errors_sd": [
+              -114.07524381913755,
+              -45.676444618556516,
+              22.032522095721884
+            ]
+          },
+          {
+            "name": "b.20",
+            "status": "ok",
+            "wasserstein_sd": 44.3283621660305,
+            "mean_error_sd": -17.028849132179406,
+            "sd_ratio": 54.089243765408796,
+            "quantile_errors_sd": [
+              -104.25154036822654,
+              -17.139944514792354,
+              70.05694791827653
+            ]
+          },
+          {
+            "name": "b.21",
+            "status": "ok",
+            "wasserstein_sd": 55.64214948055456,
+            "mean_error_sd": -31.36093977234475,
+            "sd_ratio": 62.85859427964126,
+            "quantile_errors_sd": [
+              -132.28201569703018,
+              -32.02723657749637,
+              69.89438103679188
+            ]
+          },
+          {
+            "name": "b.22",
+            "status": "ok",
+            "wasserstein_sd": 24.670042928009405,
+            "mean_error_sd": 24.670042928009405,
+            "sd_ratio": 1.219768842543109,
+            "quantile_errors_sd": [
+              24.31251568027652,
+              24.662319027614103,
+              25.04684029956868
+            ]
+          },
+          {
+            "name": "b.23",
+            "status": "ok",
+            "wasserstein_sd": 16.585423473243782,
+            "mean_error_sd": -16.58542347324378,
+            "sd_ratio": 1.4767154203374275,
+            "quantile_errors_sd": [
+              -17.36288508476103,
+              -16.57930187102218,
+              -15.79886190037136
+            ]
+          },
+          {
+            "name": "b.24",
+            "status": "ok",
+            "wasserstein_sd": 13.801043814138254,
+            "mean_error_sd": 13.80104381413825,
+            "sd_ratio": 1.2953873632898767,
+            "quantile_errors_sd": [
+              13.331254925777555,
+              13.813774699649105,
+              14.278705407887207
+            ]
+          },
+          {
+            "name": "Intercept",
+            "status": "ok",
+            "wasserstein_sd": 2143.263121322865,
+            "mean_error_sd": -2143.263121322865,
+            "sd_ratio": 260.2230883024458,
+            "quantile_errors_sd": [
+              -2564.5445862216484,
+              -2143.53756415832,
+              -1716.892805958961
+            ]
+          },
+          {
+            "name": "sigma",
+            "status": "ok",
+            "wasserstein_sd": 4288.77561709422,
+            "mean_error_sd": 4288.77561709422,
+            "sd_ratio": 1425.8992391047866,
+            "quantile_errors_sd": [
+              2373.3599721464534,
+              4074.997054179273,
+              6911.883321550048
+            ]
+          }
+        ],
+        "mean_wasserstein_sd": 286.1600884400908,
+        "mean_abs_standardized_mean_error": 270.2883132245671,
+        "mean_sd_ratio": 99.0040438125947
+      }
+    ]
+  },
+  {
+    "id": "mcycle_gp-accel_gp",
+    "status": "preflight_failed",
+    "fits": []
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "main_used_TEUs": 3170304,
+  "main_limit": 5283840,
+  "profiles_planned": 20,
+  "profiles_generated": 12,
+  "complete_profiles": 6,
+  "complete_fits": 48,
+  "fit_endpoints_planned": 80,
+  "profile_csv_sha256": "742bc2ed780398c3198eff6c4b2504f9e1bc0d66dac0bdf2bffb6cdd21cf0eac",
+  "per_fit_csv_sha256": "c0cbdf65d9f5a43b969ac20a6f9720480bb4a402e0d37f8449c4157e19532ca7",
+  "primitive_counts": {
+    "f": 1609728,
+    "g": 1554432,
+    "h": 6144,
+    "used": 3170304,
+    "attempts": 24144,
+    "failed": 0,
+    "denied": 0,
+    "completed": 24144
+  },
+  "native_attempts": {
+    "value": 49152,
+    "value_grad": 1554432,
+    "value_hvp": 6144
+  },
+  "preflight_used_TEUs": 924,
+  "combined_TEUs": 3171228,
+  "reference_evaluations_ok": 48,
+  "raw_archives": 7,
+  "raw_files_verified": 60,
+  "main_wall_seconds": 126.104,
+  "independent_evaluation_wall_seconds": 15.339,
+  "verification": "All native call counts and logical TEU reconciled; every compressed raw member byte-matches original."
+}

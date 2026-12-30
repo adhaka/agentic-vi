@@ -1,0 +1,32 @@
+/workspace/scratch/57302b05edb6/atlas-run/env/lib/python3.12/site-packages/bridgestan/model.py:140: UserWarning: Loading a shared object /workspace/scratch/57302b05edb6/atlas-run/build/kilpisjarvi_mod-kilpisjarvi/kilpisjarvi_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+kilpisjarvi_mod-kilpisjarvi evaluation 8
+/workspace/scratch/57302b05edb6/atlas-run/env/lib/python3.12/site-packages/bridgestan/model.py:140: UserWarning: Loading a shared object /workspace/scratch/57302b05edb6/atlas-run/build/earnings-logearn_interaction/logearn_interaction_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+earnings-logearn_interaction evaluation 8
+/workspace/scratch/57302b05edb6/atlas-run/env/lib/python3.12/site-packages/bridgestan/model.py:140: UserWarning: Loading a shared object /workspace/scratch/57302b05edb6/atlas-run/build/kidiq-kidscore_interaction/kidscore_interaction_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+kidiq-kidscore_interaction evaluation 8
+bball_drive_event_0-hmm_drive_0 evaluation 0
+bball_drive_event_1-hmm_drive_1 evaluation 0
+/workspace/scratch/57302b05edb6/atlas-run/env/lib/python3.12/site-packages/bridgestan/model.py:140: UserWarning: Loading a shared object /workspace/scratch/57302b05edb6/atlas-run/build/mesquite-logmesquite/logmesquite_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+mesquite-logmesquite evaluation 8
+hudson_lynx_hare-lotka_volterra evaluation 0
+/workspace/scratch/57302b05edb6/atlas-run/env/lib/python3.12/site-packages/bridgestan/model.py:140: UserWarning: Loading a shared object /workspace/scratch/57302b05edb6/atlas-run/build/nes2000-nes/nes_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+nes2000-nes evaluation 8
+/workspace/scratch/57302b05edb6/atlas-run/env/lib/python3.12/site-packages/bridgestan/model.py:140: UserWarning: Loading a shared object /workspace/scratch/57302b05edb6/atlas-run/build/diamonds-diamonds/diamonds_model.so that has already been loaded.
+If the file has changed since the last time it was loaded, this load may not update the library!
+  warnings.warn(
+diamonds-diamonds evaluation 8
+mcycle_gp-accel_gp evaluation 0
+
+real	0m15.339s
+user	0m14.040s
+sys	0m1.099s

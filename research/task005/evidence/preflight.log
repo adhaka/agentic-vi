@@ -1,0 +1,24 @@
+PREFLIGHT kilpisjarvi_mod-kilpisjarvi
+kilpisjarvi_mod-kilpisjarvi passed 0.19001274800007195
+PREFLIGHT earnings-logearn_interaction
+earnings-logearn_interaction passed 35.257092246999946
+PREFLIGHT kidiq-kidscore_interaction
+kidiq-kidscore_interaction passed 34.015260663999925
+PREFLIGHT bball_drive_event_0-hmm_drive_0
+FloatingPointError: nonfinite target value/derivative
+bball_drive_event_0-hmm_drive_0 failed 44.6058168630002
+PREFLIGHT bball_drive_event_1-hmm_drive_1
+FloatingPointError: nonfinite target value/derivative
+bball_drive_event_1-hmm_drive_1 failed 48.282713263999995
+PREFLIGHT mesquite-logmesquite
+mesquite-logmesquite passed 44.553138510999815
+PREFLIGHT hudson_lynx_hare-lotka_volterra
+CalledProcessError: Command '['make', '-C', '/workspace/scratch/57302b05edb6/atlas-run/bridgestan-2.6.2', 'BRIDGESTAN_AD_HESSIAN=true', 'O=1', '-j1', '/workspace/scratch/57302b05edb6/atlas-run/build/hudson_lynx_hare-lotka_volterra/lotka_volterra_model.so']' returned non-zero exit status 2.
+hudson_lynx_hare-lotka_volterra failed 36.62600412000029
+PREFLIGHT nes2000-nes
+nes2000-nes passed 41.857763048999914
+PREFLIGHT diamonds-diamonds
+diamonds-diamonds passed 52.07083976900003
+PREFLIGHT mcycle_gp-accel_gp
+FloatingPointError: nonfinite target value/derivative
+mcycle_gp-accel_gp failed 70.38819968200005

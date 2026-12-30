@@ -1,0 +1,313 @@
+{
+  "source_commit": "22a1b2566d78336ddb6ea5d4adf7db1031ef9b11",
+  "freeze": {
+    "protocol": "task005/1",
+    "source_commit": "22a1b2566d78336ddb6ea5d4adf7db1031ef9b11",
+    "preflight_sha256": "bf3380b4f7e2021012d3c90ed7b4da9979da688863c7c20910249e0769c15bb6",
+    "main_limit": 5283840,
+    "wallscope": "main inference only; preflight and independent evaluation separately timed",
+    "wall_seconds": 600,
+    "wall_limit_rationale": "six legal preflight projections sum to approximately 170 seconds; 600 seconds reserves over 3x for Python and difficult samples; per-target gates retain all failed rows and no TEU redistribution",
+    "posteriorDB_commit": "5f3bdb64799058fd76bcab0d3fb42f7f4b8f309a",
+    "preflight_limit": 10240,
+    "preflight_used": 924,
+    "preflight_original_base_commit": "a2eb33537ebd95c361461cd1dd3f4a5bd4b39288",
+    "preflight_code_sha256": {
+      "preflight.py": "82303bc4402b56aa62b709ea2c754c13380d627ba721c979560f0d5f8a87c9df",
+      "backend.py": "46e71228cbaf6778e1036f85c55b5d33a286a4f565910e03352d719fd55ea0a3"
+    },
+    "bridge_release_archive_sha256": "2af6ebf53e917e2d68212068917a7ccd105d21b3c75c8d2fce52e009c24efa3b",
+    "stanc_sha256": "1e1da91ad6b0ea9d75fd656403836e91075563b86923ba3875ebff132263b63e",
+    "build_flags": [
+      "BRIDGESTAN_AD_HESSIAN=true",
+      "O=1",
+      "-j1"
+    ],
+    "bootstrap_compile_wall_seconds": 144.632,
+    "versions": {
+      "python": "3.12.16",
+      "numpy": "2.2.6",
+      "torch": "2.6.0+cpu",
+      "scipy": "1.15.3",
+      "arviz": "0.21.0",
+      "pandas": "2.2.3",
+      "xarray": "2025.6.1",
+      "matplotlib": "3.10.3",
+      "bridgestan": "2.6.2"
+    },
+    "validation_log_sha256": "1381ed189e74671545725cfe973b82476b68de312f6b3c9c4a8d2e81c90a14ff"
+  },
+  "targets": [
+    {
+      "id": "kilpisjarvi_mod-kilpisjarvi",
+      "d": 3,
+      "status": "run_finished",
+      "checkpoints": [
+        {
+          "horizon": 250,
+          "profile": "kilpisjarvi_mod-kilpisjarvi-250-profile.json",
+          "used": 136192,
+          "steps": [
+            250,
+            250,
+            250,
+            250
+          ],
+          "statuses": [
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        },
+        {
+          "horizon": 1000,
+          "profile": "kilpisjarvi_mod-kilpisjarvi-1000-profile.json",
+          "used": 528384,
+          "steps": [
+            1000,
+            1000,
+            1000,
+            1000
+          ],
+          "statuses": [
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "earnings-logearn_interaction",
+      "d": 5,
+      "status": "run_finished",
+      "checkpoints": [
+        {
+          "horizon": 250,
+          "profile": "earnings-logearn_interaction-250-profile.json",
+          "used": 136192,
+          "steps": [
+            250,
+            250,
+            250,
+            250
+          ],
+          "statuses": [
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        },
+        {
+          "horizon": 1000,
+          "profile": "earnings-logearn_interaction-1000-profile.json",
+          "used": 528384,
+          "steps": [
+            1000,
+            1000,
+            1000,
+            1000
+          ],
+          "statuses": [
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kidiq-kidscore_interaction",
+      "d": 5,
+      "status": "run_finished",
+      "checkpoints": [
+        {
+          "horizon": 250,
+          "profile": "kidiq-kidscore_interaction-250-profile.json",
+          "used": 136192,
+          "steps": [
+            250,
+            250,
+            250,
+            250
+          ],
+          "statuses": [
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        },
+        {
+          "horizon": 1000,
+          "profile": "kidiq-kidscore_interaction-1000-profile.json",
+          "used": 528384,
+          "steps": [
+            1000,
+            1000,
+            1000,
+            1000
+          ],
+          "statuses": [
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bball_drive_event_0-hmm_drive_0",
+      "d": 6,
+      "status": "preflight_failed",
+      "reason": "FloatingPointError: nonfinite target value/derivative"
+    },
+    {
+      "id": "bball_drive_event_1-hmm_drive_1",
+      "d": 6,
+      "status": "preflight_failed",
+      "reason": "FloatingPointError: nonfinite target value/derivative"
+    },
+    {
+      "id": "mesquite-logmesquite",
+      "d": 8,
+      "status": "run_finished",
+      "checkpoints": [
+        {
+          "horizon": 250,
+          "profile": "mesquite-logmesquite-250-profile.json",
+          "used": 136192,
+          "steps": [
+            250,
+            250,
+            250,
+            250
+          ],
+          "statuses": [
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        },
+        {
+          "horizon": 1000,
+          "profile": "mesquite-logmesquite-1000-profile.json",
+          "used": 528384,
+          "steps": [
+            1000,
+            1000,
+            1000,
+            1000
+          ],
+          "statuses": [
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hudson_lynx_hare-lotka_volterra",
+      "d": 8,
+      "status": "preflight_failed",
+      "reason": "CalledProcessError: Command '['make', '-C', '/workspace/scratch/57302b05edb6/atlas-run/bridgestan-2.6.2', 'BRIDGESTAN_AD_HESSIAN=true', 'O=1', '-j1', '/workspace/scratch/57302b05edb6/atlas-run/build/hudson_lynx_hare-lotka_volterra/lotka_volterra_model.so']' returned non-zero exit status 2."
+    },
+    {
+      "id": "nes2000-nes",
+      "d": 10,
+      "status": "run_finished",
+      "checkpoints": [
+        {
+          "horizon": 250,
+          "profile": "nes2000-nes-250-profile.json",
+          "used": 136192,
+          "steps": [
+            250,
+            250,
+            250,
+            250
+          ],
+          "statuses": [
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        },
+        {
+          "horizon": 1000,
+          "profile": "nes2000-nes-1000-profile.json",
+          "used": 528384,
+          "steps": [
+            1000,
+            1000,
+            1000,
+            1000
+          ],
+          "statuses": [
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diamonds-diamonds",
+      "d": 26,
+      "status": "run_finished",
+      "checkpoints": [
+        {
+          "horizon": 250,
+          "profile": "diamonds-diamonds-250-profile.json",
+          "used": 136192,
+          "steps": [
+            250,
+            250,
+            250,
+            250
+          ],
+          "statuses": [
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        },
+        {
+          "horizon": 1000,
+          "profile": "diamonds-diamonds-1000-profile.json",
+          "used": 528384,
+          "steps": [
+            1000,
+            1000,
+            1000,
+            1000
+          ],
+          "statuses": [
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcycle_gp-accel_gp",
+      "d": 66,
+      "status": "preflight_failed",
+      "reason": "FloatingPointError: nonfinite target value/derivative"
+    }
+  ],
+  "status": "finished"
+}
