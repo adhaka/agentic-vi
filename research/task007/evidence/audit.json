@@ -1,0 +1,15 @@
+{
+  "status": "finished",
+  "profiles_planned": 16,
+  "complete_profiles": 15,
+  "persisted_profiles": 16,
+  "fit_endpoints_planned": 64,
+  "completed_fit_endpoints": 64,
+  "main_limit": 20627456,
+  "main_used": 20632448,
+  "approved_interruption_extra": 4992,
+  "amended_main_limit": 20632448,
+  "original_run_preserved": true,
+  "wall_seconds_original_upper_bound": 960,
+  "continuation_wall_allowance": 840
+}

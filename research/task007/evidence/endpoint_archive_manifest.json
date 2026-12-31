@@ -1,0 +1,842 @@
+[
+  {
+    "id": "radon_mn-radon_hierarchical_intercept_centered",
+    "arm": "adam_1e-3",
+    "archive": "centered__adam_1e-3.tar.gz",
+    "sha256": "dedcf97ccbbe7abd470d747bf86ffab88568928f5430b32886d09b94216bc27b",
+    "bytes": 3071717,
+    "files": [
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/1000-profile.json",
+        "sha256": "e05e6a78db1bb5332e9d0afaaff1aa156121794fbb23430d58fa93eba08af9e6",
+        "bytes": 552497
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/10000-profile.json",
+        "sha256": "e37080af93d9ff1def24a53e58f412d6cf5c96bffe5d6f8052aef346ba3bc6fc",
+        "bytes": 553562
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/250-profile.json",
+        "sha256": "488c80c5c30f20d4fb0e3d2392831a5e392dfcb036adb20c8543be4033d04cd3",
+        "bytes": 552147
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/5000-profile.json",
+        "sha256": "df6e09750fd267787c486a3e8f5865eaa78f5b5c32b23af63a882637e28b9f04",
+        "bytes": 552647
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/continuation-journal.jsonl",
+        "sha256": "05728622a695bd7b3ad0675d3e2d5bad447d3dd0ece1ce05e8467b165c4dd87f",
+        "bytes": 3324737
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/continuation-worker.log",
+        "sha256": "8114d6b24bc0f8bfa200fb107202f482ef416fac4fcde543009c28da5cbbb7d8",
+        "bytes": 391
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/initial.json",
+        "sha256": "7415cff02553c5ce3fdea876ec4abe92700e33681c41a70e36140408bd855b72",
+        "bytes": 632
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/journal.jsonl",
+        "sha256": "9ce3844f748f216b70f8047ce0407b8722d68a68a996f83be8465313c7eb7e53",
+        "bytes": 9200744
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root0/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root0/start.json",
+        "sha256": "093a6179794319ca5847a52669d6867d154e9b6207abfae382eeb0754594be7a",
+        "bytes": 15113
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root0/updates-00225-00250.npz",
+        "sha256": "1bbcd8cba5b2cd738a6d09f622cc5631116f10bcf1eaf7fd194c4595e05172a9",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root0/updates-00975-01000.npz",
+        "sha256": "022a412ab83a4ef75905f8d129d33a3f287fa75b6ad7c6c71e1f536bc2a1a7e5",
+        "bytes": 78312
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root0/updates-04975-05000.npz",
+        "sha256": "651ad5f75266e24a8fbdfa1810839440e6851bf28605684465198a44de860264",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root0/updates-09975-10000.npz",
+        "sha256": "ecebef7ef950e19ca7ecfb82d6b5cd98a3a3977f722dff90ba603972a4d83dca",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root1/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root1/start.json",
+        "sha256": "bbe28ab0c31adb7120643c67c1e5efa531b69875014a39fce5630e523ed7ded2",
+        "bytes": 15089
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root1/updates-00225-00250.npz",
+        "sha256": "ef350a178fa17f2905ae91c5c405effb40fd301be75dbcf7155f69832703fe49",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root1/updates-00975-01000.npz",
+        "sha256": "32b13e9ceceb03ec73313ca7cd74e656849f44b3dbb6cd74482aad7b19d77080",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root1/updates-04975-05000.npz",
+        "sha256": "541b458b0b255db2cdace15a3d1c0c2ee8d002b18f9db4487e1c1994fd32c5c5",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root1/updates-09975-10000.npz",
+        "sha256": "adac2e0ffbe23c236d5ace2301d0618ce45779d7b3217b9162c52d2c0c588ae3",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root2/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root2/start.json",
+        "sha256": "b7d727a70b47d11a545f9ab1c6da0f2105e8a385c436770c387b90ba941e612d",
+        "bytes": 15086
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root2/updates-00225-00250.npz",
+        "sha256": "683355611de65ec8af222dbf808ee529f268329fb9c1f54839b04c356c247c06",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root2/updates-00975-01000.npz",
+        "sha256": "f7a7856cf2e72ce08fb464a84c949fd6406fa4901f6fc35094c7fab7059a1b04",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root2/updates-04975-05000.npz",
+        "sha256": "74587f697bcda0c11b933823f9e427c767c21a423d08c9d481278457c6cf6d66",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root2/updates-09975-10000.npz",
+        "sha256": "1497e6107d2aed166cdd504c1ad9eedf4addbbb7be58a49b3e07be08155e4f3c",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root3/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root3/start.json",
+        "sha256": "452a44afc2d4f7abc470e27c8039634ea19ad461dbd667b871d1a0ada5acd8f9",
+        "bytes": 15127
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root3/updates-00225-00250.npz",
+        "sha256": "8b876357e2a28309c55d253b6ce2cc6f049bcbb8218cc30eaaf544c74c24a381",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root3/updates-00975-01000.npz",
+        "sha256": "ec63a907e1eb01505d30b8b024511c0df788c45cfe450f23beb8d068f40227f4",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root3/updates-04975-05000.npz",
+        "sha256": "b1e925618034801dc31e1d3f543a1f829eaa3a7dc761034894bdb4bde2321417",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/root3/updates-09975-10000.npz",
+        "sha256": "17f8f111d089fdff2a1c8d99dd373caf49464bc787115d5a178867fbeaebf719",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/terminal.json",
+        "sha256": "fdec16d266f742db0d63f0d2c802af3c66ad3f9aec61d179f68ed714024ad5f7",
+        "bytes": 53678
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-3/worker.log",
+        "sha256": "d9804ef4b226930f12a811a876bf7cf9767ed12c18dec993edc1ef492a766d0b",
+        "bytes": 308
+      }
+    ],
+    "raw_trace_summary": [
+      {
+        "root": 0,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "00d747f12c4ff60943de74955a1fe9f384c859fbf34c5c378279814aada7b277",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      },
+      {
+        "root": 1,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "c8f4b09038abc81a9f86dfbbdc491d5cfc7e47c699799c75abd556ed84455bea",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      },
+      {
+        "root": 2,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "27240eb323d9b9c341cdb1b8c7b9df91f812192655024c5bbba0ba200895e8e1",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      },
+      {
+        "root": 3,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "b3115a71a0d91fcf7191cda835f75426583e9cf5ba70ecd0da2799287b67c2b1",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      }
+    ],
+    "verified_original_chunks": 1170
+  },
+  {
+    "id": "radon_mn-radon_hierarchical_intercept_centered",
+    "arm": "adam_1e-4",
+    "archive": "centered__adam_1e-4.tar.gz",
+    "sha256": "eca42b36dd36dce713577df854d6e1cd8124a2dd2cea93e59306b47cb26bbc6e",
+    "bytes": 3062591,
+    "files": [
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/1000-profile.json",
+        "sha256": "fa60e2ea1dadc7e93e788ea629e5d1aec25d1f20cb7791db1cde27cf6a92e8ad",
+        "bytes": 552600
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/10000-profile.json",
+        "sha256": "0e6c4cbc99a0ebf6d3265a7cfe94e0ce6eef818818eff5bcc091feaed41b5789",
+        "bytes": 553689
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/250-profile.json",
+        "sha256": "8814404769a4684d91a73a02f03d6ab4934801f818f88e8a159bf20ce6b501b5",
+        "bytes": 552669
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/5000-profile.json",
+        "sha256": "1f549c5e3401154dd82209559af523952eb0d9a7dea102928a12e89cffb69d6e",
+        "bytes": 552622
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/continuation-journal.jsonl",
+        "sha256": "2389c8669f039ff7184cdde678d9f94a8e0db5445d3f78d8f73411f20445b169",
+        "bytes": 3217809
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/continuation-worker.log",
+        "sha256": "2a44cddc0aa288e66aa90ec4c036a1f2ac4b87159598ee8838e3356f9d54cb83",
+        "bytes": 391
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/initial.json",
+        "sha256": "7415cff02553c5ce3fdea876ec4abe92700e33681c41a70e36140408bd855b72",
+        "bytes": 632
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/journal.jsonl",
+        "sha256": "8da4e7e4838d54eeba78ceff42e5748780d5e94217c217524de2e66ddde96f76",
+        "bytes": 9316629
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root0/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root0/start.json",
+        "sha256": "093a6179794319ca5847a52669d6867d154e9b6207abfae382eeb0754594be7a",
+        "bytes": 15113
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root0/updates-00225-00250.npz",
+        "sha256": "4c94a24c8d7393b913fd2822b759c9710212e95ad67085f0f3a10885e959b40c",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root0/updates-00975-01000.npz",
+        "sha256": "45a5476acb88595aad955d62f00327dccdd46753a43e9f5c3ff9761b73af5b9b",
+        "bytes": 78312
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root0/updates-04975-05000.npz",
+        "sha256": "c5f15e23926c2b0d48c2d254d0c0521b6ed838540b07de82d4298e5515bc0d4a",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root0/updates-09975-10000.npz",
+        "sha256": "9c4e8cf28c54f4aa4c9aed06cd783fa4f24c09d7206bceab271e6f2b2ca71589",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root1/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root1/start.json",
+        "sha256": "bbe28ab0c31adb7120643c67c1e5efa531b69875014a39fce5630e523ed7ded2",
+        "bytes": 15089
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root1/updates-00225-00250.npz",
+        "sha256": "cbcc86b659d5988df956a0818fcf810dbcfaac386cb931dd10e1d09893da91cc",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root1/updates-00975-01000.npz",
+        "sha256": "8bbbe8761263cd34de03d2cd5bb2309a42a7050ee596179ee2036d0455acb3f7",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root1/updates-04975-05000.npz",
+        "sha256": "7fe4c4ff5cedb9faf69970a125036f559227fd9f47934c54af024247c0edc104",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root1/updates-09975-10000.npz",
+        "sha256": "160f3825d3747d8b12e97716a36b493d78bf069582b4a250f8ebdc58c1ed3021",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root2/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root2/start.json",
+        "sha256": "b7d727a70b47d11a545f9ab1c6da0f2105e8a385c436770c387b90ba941e612d",
+        "bytes": 15086
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root2/updates-00225-00250.npz",
+        "sha256": "3361d602c4fe1334b09a0d7ee54bcd48b966e4a7181189e3fccbd56b43af2916",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root2/updates-00975-01000.npz",
+        "sha256": "8c2f5ecabf4f5c66fa29cb2e28f4778d961a35d16d6c53958af77a3a0a8c08d7",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root2/updates-04975-05000.npz",
+        "sha256": "9ee3641a2f92c35b687a67387f681fdd469adb9644e3f05660d728ce841938be",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root2/updates-09975-10000.npz",
+        "sha256": "909b8a72a631e057d0b71f1a22ee8625b5fa9103565e0c478fc7046b61693016",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root3/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root3/start.json",
+        "sha256": "452a44afc2d4f7abc470e27c8039634ea19ad461dbd667b871d1a0ada5acd8f9",
+        "bytes": 15127
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root3/updates-00225-00250.npz",
+        "sha256": "0e2e28949e58f9dd65f76d9b0d77d4d255ba85acc61dbb5379eb7e2052d006ce",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root3/updates-00975-01000.npz",
+        "sha256": "510f66e549790360897845351fd85a88491a06c069668d7aa1c22916e58fd167",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root3/updates-04975-05000.npz",
+        "sha256": "09b593cd95b952fdbc8f09096bc24ba70048416c1a9fbe8db3b18a87a03d45b1",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/root3/updates-09975-10000.npz",
+        "sha256": "1023aafa25b413328d2e0b7d36c8356dc7f6891fb762c90ab440c028ee083bea",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/terminal.json",
+        "sha256": "60f52bbaeb940553d97771691efafc58be495adf731cea931f2ad54a8c122c83",
+        "bytes": 53680
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_centered/adam_1e-4/worker.log",
+        "sha256": "318a8fc4813542d7e22db23f12876a09911c636d6be16443f261ee05897c4028",
+        "bytes": 308
+      }
+    ],
+    "raw_trace_summary": [
+      {
+        "root": 0,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "f842a232bc153a38d81c4b175f1c2c2b97f6ee605eeaa8504e7eaffe543f7518",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      },
+      {
+        "root": 1,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "53a6079f7b44d489e5045f9b31b6e23725373b8a89954ca2665f803c5c8fb730",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      },
+      {
+        "root": 2,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "795baae1861ccc75c69929c5945118e4b610adbe6d10a79580f50f44b4bace34",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      },
+      {
+        "root": 3,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "5e1e5c11b4b9c8250c9da4ffec033ab3bfffbbc85e623196186a311ff86dfd07",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      }
+    ],
+    "verified_original_chunks": 1184
+  },
+  {
+    "id": "radon_mn-radon_hierarchical_intercept_noncentered",
+    "arm": "adam_1e-3",
+    "archive": "noncentered__adam_1e-3.tar.gz",
+    "sha256": "917d9366261e4b1529194d81fb241d62d948a81b6fb381535c0470bbf15fbf11",
+    "bytes": 3071241,
+    "files": [
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/1000-profile.json",
+        "sha256": "0c1905cf8e103eed3bfe2806214dbc268c7ddc6f31c22a93d3eb51665ea184b1",
+        "bytes": 552428
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/10000-profile.json",
+        "sha256": "d9c3aed46045d5a1fd8dddc6fc83a376209cb19631f565cbf8aba26df133b5d6",
+        "bytes": 554796
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/250-profile.json",
+        "sha256": "5156f88e3526bef0e6f6f074867ba81be34a8acf69c757a377b2499aa84c902d",
+        "bytes": 552199
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/5000-profile.json",
+        "sha256": "0ac385cda4a46a79687903f8fe6455faa7c5e7f68828acbc252a79e176cae22c",
+        "bytes": 553372
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/continuation-journal.jsonl",
+        "sha256": "d013c225fd7e5d786ca018407c023322cde767ddfa5a15ab9b2c90a86a0e1e7a",
+        "bytes": 3370815
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/continuation-worker.log",
+        "sha256": "0e5474f4fb916e71e0a1e057a40c8538662e3090346957ce0c18852285c515ce",
+        "bytes": 406
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/initial.json",
+        "sha256": "2c0638e9344a3c6738630e60d4979383d14bac304fb4918fe66c08ad5a399269",
+        "bytes": 635
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/journal.jsonl",
+        "sha256": "555ee00954e55c247f61f1381c4abbe8765d46483c66ed6fe7b939b3594f03de",
+        "bytes": 9157039
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root0/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root0/start.json",
+        "sha256": "2cf6f9f6e8a9013601f8c6fd1d2a22a3481be053b8537a92870d804b427b858c",
+        "bytes": 15104
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root0/updates-00225-00250.npz",
+        "sha256": "ec116461126f88f1dd9b0893ef01cec313cfc9b7f6ce3b0e136e9de276ffd23d",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root0/updates-00975-01000.npz",
+        "sha256": "50e03a33795fae4a4ec9cbfba37dc04cad75d691b55232e6321cc52e31bdbde4",
+        "bytes": 78312
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root0/updates-04975-05000.npz",
+        "sha256": "702a69d5ab34f2c5040c9a4dd038aaa6007f5758f9633434f2474921e22e0577",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root0/updates-09975-10000.npz",
+        "sha256": "c359162e92b16643b1045cee127ae08b0a58664962e3554734136247e0792c3e",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root1/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root1/start.json",
+        "sha256": "c95b8507ab9f22a4670edd132bd4b06c8d60042c9fcb36507096c8fb78d25b32",
+        "bytes": 15056
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root1/updates-00225-00250.npz",
+        "sha256": "b5ff36c79257d4cfd40ebc990396d32be838b6a9bf9339e935c3acffb5f932bf",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root1/updates-00975-01000.npz",
+        "sha256": "110f0c04d0224bf31d622a42b3fb83362dfbe15c435a2627a8a4689ff44a7090",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root1/updates-04975-05000.npz",
+        "sha256": "e6ef22ad393b10d9bb2dcd6d2ea4928a452ac950c0e6af452ccde8c99f8d8c66",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root1/updates-09975-10000.npz",
+        "sha256": "c644fb36d3f3a91d21f240a2746fd0882ff3741470e0981cbfc3c66c3d9c34c6",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root2/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root2/start.json",
+        "sha256": "fae577acf1df76d219eb634d9a507220a4e7f2bc9782bdfb7cf2a30702422a44",
+        "bytes": 15086
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root2/updates-00225-00250.npz",
+        "sha256": "60df42b8aae6433ea95a81e32c871d8257449f152105301ae17ff9a83a21ab2d",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root2/updates-00975-01000.npz",
+        "sha256": "22fc94c0a771fec95e002757e3e1d751a314171dc6326201d4f5d513f64769ed",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root2/updates-04975-05000.npz",
+        "sha256": "6d542268ccfd1b6b15d100c7612f626576a6a8e62dc59301b4bec64a11cce92d",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root2/updates-09975-10000.npz",
+        "sha256": "51ee8e7fc7af84fd5325587caedbf29631a243a295c4a15570de9dc2ef0ee71f",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root3/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root3/start.json",
+        "sha256": "b3d2881c29d5a0194338a141eb2b205fb500f2e064e3bf230b368cc7c2aef6ca",
+        "bytes": 15048
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root3/updates-00225-00250.npz",
+        "sha256": "e3a7d27503cd4184f1bfef9c7c4e9f05a9c416189e6766aeb48e0ff1397d93bd",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root3/updates-00975-01000.npz",
+        "sha256": "cf9890e4aa68883256d9d32c2731eccb13110a9d00a2933d3d48d6101723ec70",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root3/updates-04975-05000.npz",
+        "sha256": "38dd9aec6b0f4555f969507c9eea711ebc22394dfc902713388f31885583922f",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/root3/updates-09975-10000.npz",
+        "sha256": "592237987af362a03b522eacd05d2b401501f84b769f8168392cf1bf68d1a89f",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/terminal.json",
+        "sha256": "15439b17f66335743e78c3d93d91ac0baeb9c58a47f1a74cd98433fb102b9864",
+        "bytes": 53679
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-3/worker.log",
+        "sha256": "5c80726966670f6196389659239dd65c3a6d91474d9fe88a0a9c99b6c2e8737b",
+        "bytes": 317
+      }
+    ],
+    "raw_trace_summary": [
+      {
+        "root": 0,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "ba44d4b70fdf0da1b4719ed554247c92b3733eeb0cb2d4fe213c906f7f2541dc",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      },
+      {
+        "root": 1,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "148e9b42eceedcb9cd0ca05929b34571aed6739143cc281360c09389b804b2e7",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      },
+      {
+        "root": 2,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "c8734b8a7ca484b64042a9231c4a23a9b95f0e28d7adffc23313afcaf1ce4a02",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      },
+      {
+        "root": 3,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "9e38764ed01bfc75046d9a12637c2e1dc24deddf841d04752aa67b73c3018bd7",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      }
+    ],
+    "verified_original_chunks": 1164
+  },
+  {
+    "id": "radon_mn-radon_hierarchical_intercept_noncentered",
+    "arm": "adam_1e-4",
+    "archive": "noncentered__adam_1e-4.tar.gz",
+    "sha256": "63c167ec4a1ef1c8560238d23c261fc567ce3a5cbc14e4f0dc576768e1450cda",
+    "bytes": 3059992,
+    "files": [
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/1000-profile.json",
+        "sha256": "ad0402a19c2b4b632fda5b217bfe723bc598b646cb49b0d4d85ba3cd6ee91ec0",
+        "bytes": 552609
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/10000-profile.json",
+        "sha256": "aab858773ea7c0d5e703e23e113f5ed7ad1c98fbd89fb59b25aefd390c9cc6b0",
+        "bytes": 553424
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/250-profile.json",
+        "sha256": "c85530f01f5f96b94e7e14fe7f38fb96569769bb09be52d66736d3d2c10a63cc",
+        "bytes": 553250
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/5000-profile.json",
+        "sha256": "00e2c6bbdf2294d01afaf4e0b983795eeda3a85b6ad450d39134115621c407f1",
+        "bytes": 552758
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/continuation-journal.jsonl",
+        "sha256": "2b341a21de856e250b260a7d86e4d8ad20cf7907d779801ecb7716476f8bced6",
+        "bytes": 3555792
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/continuation-worker.log",
+        "sha256": "e829c044bcb18d0e41ad00727fa1bb53f2cfe65f84c8dde05ad2434b11e2635a",
+        "bytes": 406
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/initial.json",
+        "sha256": "2c0638e9344a3c6738630e60d4979383d14bac304fb4918fe66c08ad5a399269",
+        "bytes": 635
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/journal.jsonl",
+        "sha256": "867d5d4c9f72e6a554f061e9aa8d86f7b2508495977de57f9d17904251d2e4c4",
+        "bytes": 8964377
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root0/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root0/start.json",
+        "sha256": "2cf6f9f6e8a9013601f8c6fd1d2a22a3481be053b8537a92870d804b427b858c",
+        "bytes": 15104
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root0/updates-00225-00250.npz",
+        "sha256": "726f2fbe527ebd6bb8d248b6f9729642788bc2aa9e6c077ebde6fc0608c1274d",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root0/updates-00975-01000.npz",
+        "sha256": "90f9012ec9e991179b427c3ea2a964341be66393f4601887d6ee826ec5b60afc",
+        "bytes": 78312
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root0/updates-04975-05000.npz",
+        "sha256": "e21bd899bf9d9d639c11f9d0aee47e530d50ef16c10362a0f5106330cf50c3f4",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root0/updates-09975-10000.npz",
+        "sha256": "7fba967037ef1037ad336bc2c38c805e0d34e69913f52b954993c4924ec5a133",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root1/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root1/start.json",
+        "sha256": "c95b8507ab9f22a4670edd132bd4b06c8d60042c9fcb36507096c8fb78d25b32",
+        "bytes": 15056
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root1/updates-00225-00250.npz",
+        "sha256": "a38c85973ff29bc4ea6e3c2c69fa5793ef837da99fe0bd710728a2b040223d9c",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root1/updates-00975-01000.npz",
+        "sha256": "557006bddcc75db6386fd9926f5e35f5b9210b3f5a5c5c1191f7928fa0cc6620",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root1/updates-04975-05000.npz",
+        "sha256": "72bed582439fd3cb9c0cbf4865f893e1744deb2a68fd6c9beae37314d206bedc",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root1/updates-09975-10000.npz",
+        "sha256": "8506d2475d80a7f246f34209c759d0ffba368f90f974d3e39773e4a3fa3716d3",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root2/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root2/start.json",
+        "sha256": "fae577acf1df76d219eb634d9a507220a4e7f2bc9782bdfb7cf2a30702422a44",
+        "bytes": 15086
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root2/updates-00225-00250.npz",
+        "sha256": "5dcfdd4790ab0e50bb137fca46212e395c97aa4ad6f3390df16315f1bab7a245",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root2/updates-00975-01000.npz",
+        "sha256": "33500b9f9874ae3d7f4122378c7abbdc9871eaa996ad401232623b04a8602296",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root2/updates-04975-05000.npz",
+        "sha256": "50a765fbf96a77d5f1e95893f9ee03e8c0ea1f54b9bcc5e605708eca6d0e35a6",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root2/updates-09975-10000.npz",
+        "sha256": "22167be4f69c5be5359a1f71d9b4fa8d1169c019d5a0a6bec7d69d378d923676",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root3/progress.json",
+        "sha256": "506b580908a69b231a635d0de25ddc7b7a8015c9b50eda4232f47a405eb7f6f0",
+        "bytes": 100
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root3/start.json",
+        "sha256": "b3d2881c29d5a0194338a141eb2b205fb500f2e064e3bf230b368cc7c2aef6ca",
+        "bytes": 15048
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root3/updates-00225-00250.npz",
+        "sha256": "dab4d3ef8a087659f057fdfd1bf52ecc2a8d93d25dd7f825b5cee9e5d83eebaa",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root3/updates-00975-01000.npz",
+        "sha256": "e94896222f468e638b2d4717d932eccb30a1730d6e413115a34c33c8424dcaac",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root3/updates-04975-05000.npz",
+        "sha256": "6841bb18642a7f24e7fac0cba3ddd4b03f72e3e84bca668b084f337ed4baa279",
+        "bytes": 78316
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/root3/updates-09975-10000.npz",
+        "sha256": "97b10ed26029760843dcf682a4958273a1364887f5917c51abb6c88977472a6c",
+        "bytes": 78320
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/terminal.json",
+        "sha256": "0f6b21e56dc5d5d7580f41b0285c77bfdb0585b48fa15a3d269ed86fa0b929d9",
+        "bytes": 53682
+      },
+      {
+        "path": "radon_mn-radon_hierarchical_intercept_noncentered/adam_1e-4/worker.log",
+        "sha256": "2edfbb546c63a1b6b8a2035aefe7ec919e23654145ebddc0826e4821adeb6c4d",
+        "bytes": 317
+      }
+    ],
+    "raw_trace_summary": [
+      {
+        "root": 0,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "8d512215243a543540d4b89ad5cdeb4c57748a782305ae9471ea7a8dd6dd2fc0",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      },
+      {
+        "root": 1,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "397e13a843f59551d6c91943f21446047c513dae9def2b701c19cd1eca338796",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      },
+      {
+        "root": 2,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "503d4807874f9a37fac0285e0526a159b683525f9276664f7b2c78fa745d9e02",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      },
+      {
+        "root": 3,
+        "chunk_count": 400,
+        "ordered_filename_sha256_digest": "f7baea573e9dcd0a9d30ddacf9caa03aca78b99cf857b6be8b8e5dcb30148015",
+        "first_chunk": "updates-00000-00025.npz",
+        "last_chunk": "updates-09975-10000.npz"
+      }
+    ],
+    "verified_original_chunks": 1140
+  }
+]
