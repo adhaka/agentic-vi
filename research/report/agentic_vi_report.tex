@@ -4,9 +4,9 @@
 \usepackage{lmodern,amsmath,amssymb,booktabs,array,graphicx,xcolor,tikz,fancyhdr,hyperref,microtype}
 \definecolor{ink}{HTML}{19334A}
 \definecolor{muted}{HTML}{536477}
-\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Agentic and Automated Black-Box Variational Inference},pdfsubject={Working report v0.1.4, Tasks 001--003 and proposed Task 005 benchmark}}
-\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{muted}{AGENTIC VI / RESEARCH WORKING REPORT}}\rhead{\small\textcolor{muted}{v0.1.4}}
-\lfoot{\small\textcolor{muted}{Evidence through 27 November 2026}}\rfoot{\small\textcolor{muted}{\thepage}}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Agentic and Automated Black-Box Variational Inference},pdfsubject={Working report v0.1.5, Optimization stability and Radon}}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{muted}{AGENTIC VI / RESEARCH WORKING REPORT}}\rhead{\small\textcolor{muted}{v0.1.5}}
+\lfoot{\small\textcolor{muted}{Evidence through 31 December 2026}}\rfoot{\small\textcolor{muted}{\thepage}}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
 \setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
 \renewcommand{\arraystretch}{1.14}
@@ -18,11 +18,11 @@
 \newcommand{\source}[1]{\par\smallskip{\footnotesize\textcolor{muted}{Source: #1}}\par}
 \begin{document}
 \thispagestyle{fancy}
-{\small\bfseries\textcolor{muted}{WORKING REPORT \enspace / \enspace VERSION 0.1.4 \enspace / \enspace TASKS 001--003}}\\[4pt]
+{\small\bfseries\textcolor{muted}{WORKING REPORT \enspace / \enspace VERSION 0.1.5 \enspace / \enspace TASKS 001--003 AND 007}}\\[4pt]
 {\huge\bfseries\textcolor{ink}{Agentic and Automated Black-Box\\Variational Inference}}\\[4pt]
 {\large\bfseries Towards a Diagnostic-Driven, Budget-Constrained Bayesian Workflow}\par
 \vspace{2mm}\hrule\vspace{3mm}
-\textbf{Abstract.} We investigate whether inexpensive mean-field variational inference (MFVI) can serve as a probe of inference difficulty, using only an unnormalized posterior density and its derivatives. A Posterior Difficulty Profile (PDP) collects evidence about optimization, dependence, tail coverage, changing curvature and distinct fitted solutions from four independent MFVI runs. A protected computational budget accounts for all target evaluations. On Gaussian controls, the profile distinguishes several signs of incomplete optimization from persistent mean-field error. On the ten-dimensional Eight Schools posterior, the diagnostics favor non-centering at early matched budgets, consistent with independent quadrature-based posterior evaluation. These are controlled proof-of-concept results, not a calibrated decision policy or a general reliability guarantee.
+\textbf{Abstract.} We investigate whether inexpensive mean-field variational inference (MFVI) can serve as a probe of inference difficulty, using only an unnormalized posterior density and its derivatives. A Posterior Difficulty Profile (PDP) collects evidence about optimization, dependence, tail coverage, changing curvature and distinct fitted solutions from four independent MFVI runs. A protected computational budget accounts for all target evaluations. On Gaussian controls, the profile distinguishes several signs of incomplete optimization from persistent mean-field error. On the ten-dimensional Eight Schools posterior, the diagnostics favor non-centering at early matched budgets, consistent with independent quadrature-based posterior evaluation. On Radon, one seed drives much of the disagreement in both parameterizations. We propose checking individual runs before interpreting separation as possible multimodality.
 
 \section*{1. Research objective and scope}
 Bayesian workflow \cite{gelman20} emphasizes iterative fitting, diagnosis and refinement. We aim to automate its computational inference component for a fixed posterior under a hard budget, not model construction or scientific criticism. Potential interventions include optimizer, family, divergence and parameterization choices (cf.\ \cite{gorinova20}). The present scope is MFVI, reverse KL, Adam and a fixed diagnostic portfolio. Motivated by robust and high-dimensional VI \cite{dhaka20,dhaka21}, we ask whether cheap diagnostics reveal \emph{why} inference is difficult. A large-scale optimizer study motivates a strong portfolio baseline \cite{campbell26}; default software can yield biased summaries even on simple targets \cite{andersen26}. Reliability takes precedence over efficiency.
@@ -37,11 +37,12 @@ The inference algorithm receives dimension, an initialization policy and metered
 \toprule Task & Scientific role & Status / evidence \\\midrule
 001 & Analytical Gaussian baseline & 45 fits on nine fixed Gaussian targets \\
 002 & Implement and validate PDP v0.1 & 39 profiles, 156 fits; Gaussian controls \\
-003 & Test parameterization and changing geometry & Eight Schools, 8 profiles, 32 fits \\\bottomrule
+003 & Test parameterization and changing geometry & Eight Schools, 8 profiles, 32 fits \\
+007 & Examine sensitivity to optimization & Radon, two representations and three rates \\\bottomrule
 \end{tabular}
 \end{center}
-PDP was previously called VDP; only its name has changed. This editorial revision of the 27 November 2026 report preserves the numerical findings from archived reports and per-fit results, not newly rerun experiments. All claims are conditional on the tested targets, settings and coordinates. No autonomous discovery loop or calibrated difficulty score has yet been validated.
-\source{\href{https://github.com/adhaka/agentic-vi/tree/research/003-eight-schools}{Agentic VI repository, Task 003 research branch}; \href{https://github.com/adhaka/agentic-vi/blob/main/VDP.md}{PDP v0.1 specification}.}
+PDP (formerly VDP) retains its five components. This revision adds the Radon follow-up and a proposed interpretation for an agent. The decision rules remain unvalidated.
+\source{\href{https://github.com/adhaka/agentic-vi/tree/research/003-eight-schools}{Agentic VI repository, Task 003 research branch}; \href{https://github.com/adhaka/agentic-vi/blob/main/PDP.md}{PDP v0.1 specification}.}
 \newpage
 \sectiontitle{METHODS / 02}{The variational probe and PDP}
 \textbf{MFVI.} Let $q_\phi=\mathcal N(m,D)$, $D=\diag(s^2)$, $a=\log s$, and $x=m+s\odot\epsilon$, $\epsilon\sim\mathcal N(0,I)$. The unnormalized ELBO and pathwise ascent gradients are
@@ -60,12 +61,12 @@ $C_{\rm opt}$ & Classical and rank/folded split $\hat R$, drift, independent gra
 $C_{\rm dep}$ & Standardized off-diagonal curvature & Local interactions; not marginal correlation \\
 $C_{\rm tail}$ & Pareto $\hat k$, raw and smoothed weight ESS & Finite-sample coverage warnings; missed regions may remain invisible \\
 $C_{\rm geom}$ & Relative curvature variation and directional curvature & Local changing stiffness; not a global geometry certificate \\
-$C_{\rm mode}$ & Six pairwise symmetric KL distances and within-run evidence & Distinct fits need not imply distinct posterior modes \\\bottomrule
+$C_{\rm mode}$ & Six pairwise symmetric KL distances and within-run evidence & Check individual stability first (page 6) \\\bottomrule
 \end{tabular}
 \end{center}
 \textbf{Optimization and weights.} For $M$ equal-length trajectories of length $n$, with within-chain variance $W$ and between-chain variance $B_R=n\operatorname{Var}(\bar x_m)$, classical $\hat R=\sqrt{[(n-1)W/n+B_R/n]/W}$. Rank normalization, splitting and folding follow \cite{vehtari21}; the last half of the logged iterates is used. Degenerate traces are flagged. Independent gradients are assessed in standardized coordinates $(s\odot g,1+s\odot\epsilon\odot g)$ with coordinate Monte Carlo SEs. Endpoint distances are $J_{ab}=\{\KL(q_a\|q_b)+\KL(q_b\|q_a)\}/2$, reported jointly and per dimension. With $x_j\sim q$, normalized weights are $w_j\propto\exp(\ell(x_j)-\log q(x_j))$, and $\mathrm{ESS}=1/\sum_j w_j^2$. PSIS is used as in \cite{yao18,vehtari24}. The sample-size reference $\min(1-1/\log_{10}S,0.7)$ is an importance-sampling warning, not a VI acceptance gate.
 
-\textbf{Hard budget.} For $N_f$ values, $N_g$ gradients and $N_h$ HVPs, enforce $N_f+N_g+N_h\le B$ in target-evaluation-equivalent units (TEU). A value costs 1, value+gradient 2, and value+gradient+HVP 3 per point/direction. Reserve full batches before execution; failed attempts are charged, denied requests are not executed. This provisional convention is not a runtime equivalence. All pilot and diagnostic calls count; independent oracle evaluation does not enter the inference budget. The implementation isolates trusted components, not adversarial agents.
+\textbf{Hard budget.} For $N_f$ values, $N_g$ gradients and $N_h$ HVPs, enforce $N_f+N_g+N_h\le B$ in target-evaluation-equivalent units (TEU). A value costs 1, value+gradient 2, and value+gradient+HVP 3 in Tasks 002--003 (4 in Task 007). Reserve full batches before execution; failed attempts are charged, denied requests are not executed. This provisional convention is not a runtime equivalence. All pilot and diagnostic calls count; independent oracle evaluation does not enter the inference budget. The implementation isolates trusted components, not adversarial agents.
 \newpage
 \sectiontitle{METHODS / 03}{Matrix-free curvature and Gaussian validation}
 \textbf{Curvature estimators.} Define $H(x)=-\nabla^2\ell(x)$ and $A(x)=D^{1/2}H(x)D^{1/2}$. At each of $J$ independent locations $x_j\sim q$, use the same $R$ independent Rademacher directions $z_r$ and compute $u_{jr}=A(x_j)z_r$ by metered HVPs. Let $t_{jri}=z_{ri}u_{jri}$. Conditional on the location, $\E_z t_{jri}=A_{ii}$ and $\operatorname{Var}_z(t_{jri})=\sum_{k\ne i}A_{ik}^2$. Thus total and off-diagonal squared Frobenius energies can be estimated without a dense Hessian:
@@ -153,8 +154,73 @@ NCP&3,000&0.323&0.100&1.07&0.398&0.328&0.616&354\\\bottomrule
 The early NCP KL (0.326 nats) is smaller than final CP KL (2.447), and the median curvature measures favor NCP at all horizons. At the final horizon one NCP fit nevertheless had geometry 0.825, overlapping centered fits. The diagnostics are therefore useful group-level evidence, not a deterministic ranking of individual fits.
 \source{\href{https://github.com/adhaka/agentic-vi/blob/research/003-eight-schools/research/task003/evaluation/per_fit.csv}{Task 003 per-fit data}; \href{https://github.com/adhaka/agentic-vi/blob/research/003-eight-schools/research/task003/evaluation/vdp_radar.svg}{repository radar figure}.}
 \newpage
-\sectiontitle{SYNTHESIS / 06}{What we know, and what remains open}
-\textbf{Scientific-coordinate accuracy.} At 3,000 updates, median fitted summaries show improved population mean and uncertainty under non-centering, but both variants miss parts of the scale distribution.
+\sectiontitle{INTERPRETATION / 06}{When do different fits suggest multiple modes?}
+\textbf{Two questions guide the interpretation.} Can each optimizer settle under the available budget? If it can, do the resulting distributions agree? The first question belongs to the optimization axis. The fifth axis measures endpoint disagreement and can prompt an investigation of multimodality. We propose the following interpretation for a future controller. The recorded PDP v0.1 values and estimators remain unchanged.
+
+\textbf{1. Check each run separately.} Inspect late changes in variational means and log scales, the trend in independent ELBO estimates relative to their Monte Carlo uncertainty, and the standardized gradient relative to its noise. A run can improve over initialization and still be moving. Record the reason for each assessment and retain the whole trajectory.
+\begin{center}\small
+\begin{tabular}{@{}p{32mm}p{124mm}@{}}\toprule
+Proposed status & Evidence at the budget limit \\\midrule
+Converged & Late iterates fluctuate around a stable level, with little drift and no clear residual gradient or ELBO trend beyond sampling noise.\\
+Unconverged & The trajectory remains finite, but continues to drift or lacks sufficient evidence of stability.\\
+Diverged & An optimizer update becomes nonfinite or the trajectory shows sustained numerical instability. A poor finite ELBO alone is insufficient.\\\bottomrule
+\end{tabular}
+\end{center}
+A single divergence is evidence of optimization sensitivity for this target, initialization policy, optimizer and budget. Report the count alongside the existing optimization axis. For $K=4$ planned starts, the proposed divergence fraction is
+\[
+ F_{\rm div}=\frac{1}{K}\sum_{i=1}^{K}\mathbf{1}\{\text{run }i\text{ diverged}\}.
+\]
+One divergence gives $1/4$. Report unconverged runs separately. Log external interruptions, budget stops and undefined diagnostics with their causes. If a trajectory cannot be assessed, flag it as unknown and disclose the missing count. Four starts give only a coarse description of reliability.
+
+\textbf{2. Compare the endpoints.} For four valid endpoints, inspect all six $J_{ab}/d$ distances (page 2) and report their maximum. A large maximum can come from one outlying fit. Preserve the observed distances even when the interpretation remains inconclusive. Require credible within-run stability before attributing persistent separation to distinct solutions.
+\begin{center}\small
+\begin{tabular}{@{}p{32mm}p{30mm}p{92mm}@{}}\toprule
+Within runs & Across runs & Proposed action within the remaining budget \\\midrule
+Uncertain & Disagree & Diagnose unstable starts and optimizer settings first.\\
+Uncertain & Agree & Check whether all runs share the same drift or stall.\\
+Stable & Agree & Assess approximation error and tail coverage.\\
+Stable & Disagree & Check for recurring groups of fits, compare ELBOs and investigate possible modes.\\\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Why avoid a hard cross-run $\hat R$ cutoff?} Stable trajectories can settle at different solutions and keep pooled $\hat R$ high. Requiring $\hat R\approx1$ would hide precisely this case. Distinct variational optima can occur without separate posterior modes, and four agreeing starts can miss a mode together. The proposed rules still need prespecified tolerances and validation.
+\newpage
+\sectiontitle{CASE STUDY / 07}{Radon: a single seed can dominate disagreement}
+The Minnesota Radon model has 919 observations, 85 county intercepts and 90 unconstrained coordinates. We compared centered (CP) and non-centered (NCP) fits using the same four numerical starts and training streams within each learning-rate comparison. The starts correspond to different distributions over scientific parameters across CP and NCP. Both versions use diagonal Gaussian MFVI, constant-rate Adam and 64 draws per update.
+
+\textbf{An exploratory change in step size.} After inspecting the original rates of 0.0001 and 0.001, we tried 0.005. At 10,000 updates, increasing the rate from 0.001 to 0.005 reduced median Pareto $\hat k$ from 7.78 to 0.91 for CP and from 24.25 to 1.42 for NCP. Maximum optimizer $\hat R$ remained high in both cases. The new comparison is exploratory because earlier outcomes informed the choice of step size.
+\begin{center}\small
+\textbf{Final PDP at step size 0.005}\par
+\begin{tabular}{@{}lrr@{}}\toprule
+Measurement & Centered & Non-centered \\\midrule
+Maximum optimizer $\hat R$ & 3.938 & 4.520\\
+Dependence & 0.162 & 0.260\\
+Pareto $\hat k$ & 0.906 & 1.424\\
+Curvature variation & 0.276 & 0.451\\
+Maximum $J_{ab}/d$ & 7.474 & 1.838\\\midrule
+Raw importance ESS out of 1,024 & 18.09 & 3.30\\
+Independent ELBO & $-973.69$ & $-995.64$\\\bottomrule
+\end{tabular}\par
+{\footnotesize Fit-level rows give four-seed medians. The two maxima summarize coordinates and seed pairs, respectively.}
+\end{center}
+\textbf{What drives the fifth axis?} In both representations the largest distance occurs between seeds 1 and 2. Among pairs excluding seed 2, the largest distances are 0.605 (CP) and 0.205 (NCP). All four seeds remain in the reported profiles. The table shows why the single maximum needs context.
+\begin{center}\small
+\begin{tabular}{@{}crrrrrr@{}}\toprule
+&\multicolumn{3}{c}{Centered}&\multicolumn{3}{c}{Non-centered}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Seed & ELBO & Gradient RMS & $\hat k$ & ELBO & Gradient RMS & $\hat k$\\\midrule
+0 & $-972.0$ & 2.405 & 0.696 & $-998.1$ & 6.252 & 1.086\\
+1 & $-959.8$ & 0.092 & 0.809 & $-959.5$ & 0.240 & 0.793\\
+\textbf{2} & $\mathbf{-1390.0}$ & \textbf{93.426} & \textbf{6.672} & $\mathbf{-1542.5}$ & \textbf{118.124} & \textbf{9.528}\\
+3 & $-975.3$ & 2.121 & 1.004 & $-993.2$ & 3.747 & 1.761\\\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Interpretation.} Seed 2 finished with finite parameters, much lower ELBO and unusually large standardized gradients. This pattern suggests incomplete optimization. It does not establish divergence or a second posterior mode. With no independent reference for this pair, we cannot rank posterior accuracy. The controller would first examine sensitivity to initialization.
+
+\textbf{Audit.} All eight trajectories reached 250, 1,000, 5,000 and 10,000 updates. Seven of eight profiles had five finite axes. At 250 updates, NCP seed 2 had an undefined Pareto fit. The median was left missing. The follow-up used 10,313,728 TEU, separate from the original study's 20,632,448 TEU including 4,992 for interruption recovery. BridgeStan charges four TEU for a combined value, gradient and HVP because the backend evaluates the density twice.
+\source{\href{https://github.com/adhaka/agentic-vi/pull/12}{Task 007 protocol and baseline results}. The 0.005 follow-up uses the archived per-seed measurements and audited profiles.}
+\newpage
+\sectiontitle{SYNTHESIS / 08}{What we know, and what remains open}
+\textbf{Eight Schools accuracy.} At 3,000 updates, median fitted summaries show improved population mean and uncertainty under non-centering, but both variants miss parts of the scale distribution.
 \begin{center}\small
 \begin{tabular}{lrrr}\toprule Quantity & Reference & CP & NCP\\\midrule
 $\mu$ mean &4.397&1.990&4.487\\
@@ -168,7 +234,7 @@ The centered scale upper quantile is slightly closer to the reference. Between 5
 
 \textbf{Computational record and evidence limits.} Task 001 used 17.28 million training draws (historical accounting); Task 002 used 22,446,080 TEU in the main study plus 5,648 smoke TEU; Task 003 used 4,925,440 TEU, including 2,477,056 values, 2,444,288 gradients and 4,096 HVPs. Task 003 reported 21 passing tests, no denied or failed calls and 19.81 s inference driver time after imports on one CPU thread. These records were not independently reproduced here. Task 002's analytic Gaussian provider is not a timing comparator for PyTorch autodiff. Gaussians have one instance per cell; Eight Schools has one dataset and prior, so across-instance reliability is unknown. Local samples may miss remote modes; bootstrap ranges are uncalibrated. The historical rotated covariance generator used rank-deficient sine inputs; archived realized matrices preserve reproducibility. Extreme finite inputs may still require numerical safeguards.
 
-\textbf{Next milestone (proposed, not authorized).} Consolidate Tasks 001--003 and retain the frozen five-component profile. Before expanding family or objective, preregister a small comparison testing diagnostic value beyond ELBO and restart agreement against meaningful quality and cost criteria. Predictive utility remains unvalidated; individual diagnostics are not claimed as novel. No new diagnostic, policy or universal score is proposed here.
+\textbf{Next validation step.} Prespecify within-run stability criteria and test whether the proposed workflow distinguishes failed optimization from multiple stable solutions at matched cost. Compare against ELBO and restart agreement alone. The divergence fraction belongs within optimization, leaving the five axes unchanged.
 
 \begingroup\footnotesize
 \begin{thebibliography}{10}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
@@ -185,8 +251,8 @@ The centered scale upper quantile is slightly closer to the reference. Between 5
 \end{thebibliography}\endgroup
 \newpage
 \appendix
-\sectiontitle{APPENDIX / A}{Proposed posteriorDB benchmark suite}
-\textbf{Task 005: PDP Diagnostic Atlas (planned).} Select ten posterior targets based on observed data, spanning different models and unconstrained dimensions. We use \href{https://github.com/stan-dev/posteriordb/tree/1.0.0}{posteriorDB release 1.0.0} \cite{magnusson25} and follow the reproducibility and computational-accounting motivation of the large-scale VI optimizer benchmark \cite{campbell26}. The selections below are proposed targets, not fitted results.
+\sectiontitle{APPENDIX / A}{Original posteriorDB benchmark design}
+\textbf{Task 005: original design.} Select ten posterior targets based on observed data, spanning different models and unconstrained dimensions. We use \href{https://github.com/stan-dev/posteriordb/tree/1.0.0}{posteriorDB release 1.0.0} \cite{magnusson25} and follow the reproducibility and computational-accounting motivation of the large-scale VI optimizer benchmark \cite{campbell26}. This appendix preserves the original selection. Task 005--006 results are reported separately.
 
 {\small\textbf{Table A.1.} Selected posteriorDB data--model pairs. Dimension $d$ counts unconstrained parameters; Yes means the pinned release identifies reference posterior draws and reports passing reference quality checks.}\par
 \begin{center}\small
@@ -227,7 +293,7 @@ Diagnostic / status & Definition & Diagnostic measurements & Purpose \\\midrule
 Optimization $C_{\rm opt}$ (frozen) &
 $\hat R=\sqrt{[(n-1)W/n+B_R/n]/W}$; independent ELBO gradient $(Bg,1+\epsilon\odot Bg)$ &
 Classical and rank/folded split $\hat R$, drift, standardized gradient RMS and coordinate SEs, clamp flags &
-Detect incomplete or unstable optimization. Iterates are not posterior samples. \\
+Assess stability. Divergence counts are proposed on page 6. \\
 Dependence $C_{\rm dep}$ (frozen) &
 $\sqrt{O/F_A}$ &
 Matrix-free off-diagonal curvature energy ratio; bootstrap sensitivity &
@@ -243,7 +309,7 @@ Detect changing local stiffness and negative curvature; motivate reparameterizat
 Endpoint disagreement $C_{\rm mode}$ (frozen) &
 $J_{ab}=\tfrac12[\KL(q_a\|q_b)+\KL(q_b\|q_a)]$ &
 Six pairwise distances across four starts, joint and per dimension, max/median; within-run stability, ELBO &
-Detect distinct fitted solutions, not proof of posterior multimodality. \\\midrule
+Investigate modes only after checking within-run stability. \\\midrule
 Fisher score (Task 004, exploratory) &
 $F/d,\ T/d,\ R/d$ using the standardized score residual above &
 Total, stationarity and residual energies; bias-corrected estimates and Monte Carlo uncertainty &
@@ -260,5 +326,5 @@ Compare fits to the same target; test incremental value of PDP. \\\bottomrule
 \endgroup
 
 \textbf{Timing and status.} Evaluate fit-level quantities using fresh draws at each frozen endpoint; $\hat R$ and drift summarize prior optimizer iterates, and endpoint disagreement combines the four runs. Undefined quantities are flagged, not replaced with zero. Fisher (Task 004) and KSD (\href{https://proceedings.mlr.press/v48/liub16.html}{Liu, Lee and Jordan, 2016}; \href{https://proceedings.mlr.press/v70/gorham17a.html}{Gorham and Mackey, 2017}) are not part of the frozen five-component profile or proposed Task 005 protocol. For KSD, the finite-sample squared-discrepancy estimate can be negative, and the proposed coordinate/kernel convention requires validation. All added target calls would be metered.
-\source{\href{https://github.com/adhaka/agentic-vi/blob/main/VDP.md}{PDP v0.1}; \href{https://github.com/adhaka/agentic-vi/blob/research/004-fisher-diagnostics/research/task004/REPORT.md}{Task 004 exploratory report}.}
+\source{\href{https://github.com/adhaka/agentic-vi/blob/main/PDP.md}{PDP v0.1}; \href{https://github.com/adhaka/agentic-vi/blob/research/004-fisher-diagnostics/research/task004/REPORT.md}{Task 004 exploratory report}.}
 \end{document}
