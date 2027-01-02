@@ -2,7 +2,7 @@
 
 *Towards a Diagnostic-Driven, Budget-Constrained Bayesian Workflow*
 
-Current version **0.1.5 (31 December 2026)** covers Tasks 001–003, Task 007 and the exploratory Radon follow-up. It retains the five PDP axes and proposes checking each optimizer trajectory before interpreting endpoint disagreement. These proposed rules have yet to be validated. The schema and implementation are unchanged.
+Current version **0.1.6 (31 December 2026)** covers Tasks 001–003, Task 007 and the exploratory Radon follow-up. It retains the five PDP axes and proposes limiting approximation statistics to stable runs while counting every attempted start for reliability. These proposed rules have yet to be validated. The schema and implementation are unchanged.
 
 The Radon tables on page 7 use [matched profiles](evidence/radon/matched_profiles.csv), the [per-seed ledger](evidence/radon/failure_ledger.csv) and [pairwise distances](evidence/radon/pairs.csv). The ledger covers the 0.005 follow-up. The distances are the per-dimension values from the two final 10,000-update profiles for that step size. Missing Pareto estimates remain blank. A completed fit does not imply convergence.
 

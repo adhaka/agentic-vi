@@ -4,8 +4,8 @@
 \usepackage{lmodern,amsmath,amssymb,booktabs,array,graphicx,xcolor,tikz,fancyhdr,hyperref,microtype}
 \definecolor{ink}{HTML}{19334A}
 \definecolor{muted}{HTML}{536477}
-\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Agentic and Automated Black-Box Variational Inference},pdfsubject={Working report v0.1.5, Optimization stability and Radon}}
-\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{muted}{AGENTIC VI / RESEARCH WORKING REPORT}}\rhead{\small\textcolor{muted}{v0.1.5}}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Agentic and Automated Black-Box Variational Inference},pdfsubject={Working report v0.1.6, Optimization stability and Radon}}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{muted}{AGENTIC VI / RESEARCH WORKING REPORT}}\rhead{\small\textcolor{muted}{v0.1.6}}
 \lfoot{\small\textcolor{muted}{Evidence through 31 December 2026}}\rfoot{\small\textcolor{muted}{\thepage}}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
 \setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
@@ -18,7 +18,7 @@
 \newcommand{\source}[1]{\par\smallskip{\footnotesize\textcolor{muted}{Source: #1}}\par}
 \begin{document}
 \thispagestyle{fancy}
-{\small\bfseries\textcolor{muted}{WORKING REPORT \enspace / \enspace VERSION 0.1.5 \enspace / \enspace TASKS 001--003 AND 007}}\\[4pt]
+{\small\bfseries\textcolor{muted}{WORKING REPORT \enspace / \enspace VERSION 0.1.6 \enspace / \enspace TASKS 001--003 AND 007}}\\[4pt]
 {\huge\bfseries\textcolor{ink}{Agentic and Automated Black-Box\\Variational Inference}}\\[4pt]
 {\large\bfseries Towards a Diagnostic-Driven, Budget-Constrained Bayesian Workflow}\par
 \vspace{2mm}\hrule\vspace{3mm}
@@ -155,9 +155,9 @@ The early NCP KL (0.326 nats) is smaller than final CP KL (2.447), and the media
 \source{\href{https://github.com/adhaka/agentic-vi/blob/research/003-eight-schools/research/task003/evaluation/per_fit.csv}{Task 003 per-fit data}; \href{https://github.com/adhaka/agentic-vi/blob/research/003-eight-schools/research/task003/evaluation/vdp_radar.svg}{repository radar figure}.}
 \newpage
 \sectiontitle{INTERPRETATION / 06}{When do different fits suggest multiple modes?}
-\textbf{Two questions guide the interpretation.} Can each optimizer settle under the available budget? If it can, do the resulting distributions agree? The first question belongs to the optimization axis. The fifth axis measures endpoint disagreement and can prompt an investigation of multimodality. We propose the following interpretation for a future controller. The recorded PDP v0.1 values and estimators remain unchanged.
+We first assess each optimizer trajectory, then ask whether stable fits agree. We propose the following rule for future studies. The published PDP v0.1 summaries retain their original definitions.
 
-\textbf{1. Check each run separately.} Inspect late changes in variational means and log scales, the trend in independent ELBO estimates relative to their Monte Carlo uncertainty, and the standardized gradient relative to its noise. A run can improve over initialization and still be moving. Record the reason for each assessment and retain the whole trajectory.
+\textbf{1. Screen each run.} Inspect late drift in means and log scales and the ELBO trend relative to Monte Carlo uncertainty. An unusually large standardized gradient at the final iteration is a warning. Check whether it persists across the final window, since a single stochastic estimate can spike.
 \begin{center}\small
 \begin{tabular}{@{}p{32mm}p{124mm}@{}}\toprule
 Proposed status & Evidence at the budget limit \\\midrule
@@ -166,13 +166,13 @@ Unconverged & The trajectory remains finite, but continues to drift or lacks suf
 Diverged & An optimizer update becomes nonfinite or the trajectory shows sustained numerical instability. A poor finite ELBO alone is insufficient.\\\bottomrule
 \end{tabular}
 \end{center}
-A single divergence is evidence of optimization sensitivity for this target, initialization policy, optimizer and budget. Report the count alongside the existing optimization axis. For $K=4$ planned starts, the proposed divergence fraction is
+Even one divergence warns that optimization may be sensitive to initial conditions. To isolate this effect, vary the starting point while holding the gradient sampling stream fixed, then repeat across streams. Count divergences over all $K=4$ planned starts:
 \[
  F_{\rm div}=\frac{1}{K}\sum_{i=1}^{K}\mathbf{1}\{\text{run }i\text{ diverged}\}.
 \]
-One divergence gives $1/4$. Report unconverged runs separately. Log external interruptions, budget stops and undefined diagnostics with their causes. If a trajectory cannot be assessed, flag it as unknown and disclose the missing count. Four starts give only a coarse description of reliability.
+One divergence gives $1/4$, even if the remaining fits agree. Report unconverged and unassessable runs separately, with reasons. Retain every trajectory and charge every attempt to the budget.
 
-\textbf{2. Compare the endpoints.} For four valid endpoints, inspect all six $J_{ab}/d$ distances (page 2) and report their maximum. A large maximum can come from one outlying fit. Preserve the observed distances even when the interpretation remains inconclusive. Require credible within-run stability before attributing persistent separation to distinct solutions.
+\textbf{2. Summarize only stable fits.} Include a run in approximation statistics only if it passes the prespecified within-run stability checks. Exclude divergent, unconverged and unassessable runs. Report the number retained out of four. With $m$ retained fits, compare all $m(m-1)/2$ distances $J_{ab}/d$ (page 2). With fewer than two, report disagreement as unavailable.
 \begin{center}\small
 \begin{tabular}{@{}p{32mm}p{30mm}p{92mm}@{}}\toprule
 Within runs & Across runs & Proposed action within the remaining budget \\\midrule
@@ -182,7 +182,7 @@ Stable & Agree & Assess approximation error and tail coverage.\\
 Stable & Disagree & Check for recurring groups of fits, compare ELBOs and investigate possible modes.\\\bottomrule
 \end{tabular}
 \end{center}
-\textbf{Why avoid a hard cross-run $\hat R$ cutoff?} Stable trajectories can settle at different solutions and keep pooled $\hat R$ high. Requiring $\hat R\approx1$ would hide precisely this case. Distinct variational optima can occur without separate posterior modes, and four agreeing starts can miss a mode together. The proposed rules still need prespecified tolerances and validation.
+\textbf{How should we use $\hat R$?} A large pooled optimizer $\hat R$ flags disagreement and prompts inspection of individual trajectories. It cannot identify a divergent run. Stable fits at different optima can also yield high $\hat R$. Dropping a fit on this basis could conceal sensitivity to initialization. The proposed checks still require validation.
 \newpage
 \sectiontitle{CASE STUDY / 07}{Radon: a single seed can dominate disagreement}
 The Minnesota Radon model has 919 observations, 85 county intercepts and 90 unconstrained coordinates. We compared centered (CP) and non-centered (NCP) fits using the same four numerical starts and training streams within each learning-rate comparison. The starts correspond to different distributions over scientific parameters across CP and NCP. Both versions use diagonal Gaussian MFVI, constant-rate Adam and 64 draws per update.
@@ -202,7 +202,7 @@ Independent ELBO & $-973.69$ & $-995.64$\\\bottomrule
 \end{tabular}\par
 {\footnotesize Fit-level rows give four-seed medians. The two maxima summarize coordinates and seed pairs, respectively.}
 \end{center}
-\textbf{What drives the fifth axis?} In both representations the largest distance occurs between seeds 1 and 2. Among pairs excluding seed 2, the largest distances are 0.605 (CP) and 0.205 (NCP). All four seeds remain in the reported profiles. The table shows why the single maximum needs context.
+\textbf{What drives the fifth axis?} In both representations the largest distance occurs between seeds 1 and 2. Among pairs excluding seed 2, the largest distances are 0.605 (CP) and 0.205 (NCP). These historical profiles include all four seeds. We did not apply the proposed screen retrospectively.
 \begin{center}\small
 \begin{tabular}{@{}crrrrrr@{}}\toprule
 &\multicolumn{3}{c}{Centered}&\multicolumn{3}{c}{Non-centered}\\
