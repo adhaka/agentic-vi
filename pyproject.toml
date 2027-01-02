@@ -14,4 +14,4 @@ where = ["."]
 include = ["agentic_vi*"]
 
 [project.optional-dependencies]
-vdp = ["arviz==0.21.0", "scipy==1.15.3"]
+vdp = ["arviz==0.21.0", "matplotlib<3.11", "scipy==1.15.3"]

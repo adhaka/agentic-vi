@@ -10,7 +10,7 @@ import numpy as np
 
 from .budget import Denied
 from .schema import finalize
-from .diagnostics import agreement, curvature, drift, gradient, importance, metric, rhat
+from .diagnostics import agreement, curvature, drift, gradient, importance, metric, rhat, within_run_rhat
 
 
 @dataclass(frozen=True)
@@ -193,6 +193,9 @@ def profile(
             status=status,
             reason=reason,
             drift=drift(win),
+            within_run_rhat=within_run_rhat(win)
+            if status == "ok"
+            else metric(None, "ratio", 0, status),
         )
         runs.append(rec)
         if status == "run_failed":
@@ -284,7 +287,7 @@ def profile(
     missing = [
         f"runs/{i}/{name}"
         for i, r in enumerate(runs)
-        for name in ("gradient", "importance", "curvature", "drift")
+        for name in ("gradient", "importance", "curvature", "drift", "within_run_rhat")
         if r[name]["status"] != "ok"
     ]
     return finalize(
@@ -311,6 +314,7 @@ def profile(
             profile=dict(
                 optimization=dict(
                     rhat=rh,
+                    within_run_rhat=pointers("within_run_rhat"),
                     drift=pointers("drift"),
                     stationarity=pointers("gradient"),
                     agreement=dict(

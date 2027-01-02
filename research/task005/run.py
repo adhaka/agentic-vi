@@ -10,7 +10,7 @@ import numpy as np
 import bridgestan as bs
 from agentic_vi.vdp.budget import Denied
 from agentic_vi.vdp.probe import Config, streams, pathwise, endpoint, diagnostic
-from agentic_vi.vdp.diagnostics import agreement, curvature, drift, gradient, importance, metric, rhat
+from agentic_vi.vdp.diagnostics import agreement, curvature, drift, gradient, importance, metric, rhat, within_run_rhat
 from agentic_vi.vdp.schema import finalize
 from research.task005.backend import AtlasBudget,NativeStan
 from research.task005.preflight import TARGETS,sha,git
@@ -70,6 +70,7 @@ def checkpoint_profile(trajs,h,c,meter,id,source,deadline):
         win=np.concatenate([raw[:,0],raw[:,1].clip(-12,8)],axis=1)[len(raw)-n:]; windows.append(win)
         status=tr.status if len(raw)<h else 'ok'
         rec=dict(id=i,start=endpoint(tr.states[0]),end=e,steps=len(raw),status=status,reason=tr.reason,drift=drift(win))
+        rec['within_run_rhat'] = within_run_rhat(win) if status == 'ok' else metric(None, 'ratio', 0, status)
         runs.append(rec)
         if status!='ok' or time.monotonic()>=deadline:
             for key in ('gradient','importance','curvature'):
@@ -99,8 +100,8 @@ def checkpoint_profile(trajs,h,c,meter,id,source,deadline):
     vals=[p['value']['joint'] for p in pairs.values() if p['status']=='ok']; budget=meter.report()
     for i,r in enumerate(runs): r['costs']={k:sum(budget['ledger'][f'{hh}/{i}/{k}']['used'] for hh in HORIZONS if hh<=h) for k in ('train','gradient','importance','curvature')}
     pointers=lambda name:[f'runs/{i}/{name}' for i in range(4)]
-    missing=[f'runs/{i}/{name}' for i,r in enumerate(runs) for name in ('gradient','importance','curvature','drift') if r[name]['status']!='ok']
-    return finalize(dict(schema_version='vdp/0.1',protocol_revision='task005/1',source_commit=source,target_instance_id=id,dimension=d,dtype='float64',transform='Stan unconstrained with Jacobian',configuration=dict(steps=h,batch=c.batch,G=c.G,S=c.S,J=c.J,R=c.R,bootstrap=c.bootstrap,lr=c.lr,common_start=False),rng_manifest=manifests,budget=budget,runs=runs,profile=dict(optimization=dict(rhat=rh,drift=pointers('drift'),stationarity=pointers('gradient'),agreement=dict(matrix=matrix,pairs=pairs,median=np.median(vals) if valid else None,maximum=max(vals) if valid else None)),dependence=pointers('curvature'),geometry=pointers('curvature'),tails=pointers('importance'),possible_basins=metric(None,'basins',4,'inconclusive',warnings=['see agreement, ELBO, drift and gradient'])),evidence=dict(missing_or_flagged=missing,recommendation='abstain',warnings=['Four starts can miss modes; optimizer iterates are not posterior samples.'])) )
+    missing=[f'runs/{i}/{name}' for i,r in enumerate(runs) for name in ('gradient','importance','curvature','drift','within_run_rhat') if r[name]['status']!='ok']
+    return finalize(dict(schema_version='vdp/0.1',protocol_revision='task005/1',source_commit=source,target_instance_id=id,dimension=d,dtype='float64',transform='Stan unconstrained with Jacobian',configuration=dict(steps=h,batch=c.batch,G=c.G,S=c.S,J=c.J,R=c.R,bootstrap=c.bootstrap,lr=c.lr,common_start=False),rng_manifest=manifests,budget=budget,runs=runs,profile=dict(optimization=dict(rhat=rh,within_run_rhat=pointers('within_run_rhat'),drift=pointers('drift'),stationarity=pointers('gradient'),agreement=dict(matrix=matrix,pairs=pairs,median=np.median(vals) if valid else None,maximum=max(vals) if valid else None)),dependence=pointers('curvature'),geometry=pointers('curvature'),tails=pointers('importance'),possible_basins=metric(None,'basins',4,'inconclusive',warnings=['see agreement, ELBO, drift and gradient'])),evidence=dict(missing_or_flagged=missing,recommendation='abstain',warnings=['Four starts can miss modes; optimizer iterates are not posterior samples.'])) )
 
 def run_target(row,build,out,source,deadline):
     id,d=row['id'],row['d']; target=build/id; model_name=Path(row['manifest']['paths']['model']).stem
