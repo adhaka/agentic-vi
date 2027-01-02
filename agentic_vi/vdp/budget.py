@@ -11,7 +11,7 @@ class Denied(Exception):
 
 
 class Budget:
-    def __init__(self, limit, dimension, backend, allocations):
+    def __init__(self, limit, dimension, backend, allocations, *, extra_hvp_density=False):
         if type(limit) is not int or limit < 0 or dimension < 1:
             raise ValueError("invalid budget or dimension")
         if (
@@ -19,6 +19,7 @@ class Budget:
             or sum(allocations.values()) > limit
         ):
             raise ValueError("invalid stage allocations")
+        self.extra_hvp_density = bool(extra_hvp_density)
         self.limit = limit
         self.allocations = dict(allocations)
         self._backend = backend
@@ -47,7 +48,8 @@ class Budget:
         ):
             raise ValueError("invalid directions")
         n = x.size // self.dimension
-        charge = n * order
+        extra = n if order == 3 and self.extra_hvp_density else 0
+        charge = n * order + extra
         row = self._ledger[key]
         with self._lock:
             row["attempts"] += 1
@@ -55,6 +57,7 @@ class Budget:
                 row["denied"] += 1
                 raise Denied(key)
             row["used"] += charge
+            row["f"] += extra
             for name in ("f", "g", "h")[:order]:
                 row[name] += n
         try:
@@ -101,7 +104,7 @@ class Budget:
                 B=self.limit,
                 remaining=self.limit - total["used"],
                 **total,
-                charge_schedule=[1, 2, 3],
+                charge_schedule=[1, 2, 3 + self.extra_hvp_density],
                 allocations=self.allocations.copy(),
                 ledger={k: dict(v) for k, v in self._ledger.items()},
             )

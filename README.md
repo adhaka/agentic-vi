@@ -12,6 +12,10 @@ PDP was originally called the Variational Difficulty Profile (VDP). The name cha
 
 The repository and Python package names remain `agentic-vi` and `agentic_vi`. See the [living research report](research/report/) and [literature notes](research/report/REFERENCES.md).
 
+## Run the diagnostic workflow
+
+[Stan and PyTorch quick start](WORKFLOW.md) · Four dispersed starts, per-run screening, budgeted follow-ups, and a decision report. The default policy uses experimental tolerances and can abstain.
+
 ## 1. What this first milestone does
 
 This repository establishes a controlled baseline on synthetic multivariate Gaussian targets, for which the exact posterior is known.

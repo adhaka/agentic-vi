@@ -42,6 +42,13 @@ def rhat(x):
     return _rhat(x)
 
 
+def pooled_rhat(windows):
+    """Split aligned windows after screening. Preserve rhat()'s four-run contract."""
+    if len(windows) < 2:
+        return metric(None, "ratio", 0, "insufficient_runs")
+    return _rhat(np.stack(windows))
+
+
 def within_run_rhat(window):
     """Split one late window (updates, coordinates), ranking only this run."""
     if window is None:

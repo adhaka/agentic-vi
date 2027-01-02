@@ -87,15 +87,26 @@ def endpoint(p):
     )
 
 
-def fit(api, p, config, rng):
-    first = np.zeros_like(p)
-    second = np.zeros_like(p)
+@dataclass
+class AdamState:
+    first: np.ndarray
+    second: np.ndarray
+    updates: int = 0
+
+
+def fit(api, p, config, rng, *, state=None, noise=None):
+    """An optional caller-owned Adam state allows exact continuation."""
+    if state is None:
+        state = AdamState(np.zeros_like(p), np.zeros_like(p))
+    first, second = state.first, state.second
     states = [p.copy()]
     gradients, objectives = [], []
     status, reason = "ok", None
-    for step in range(1, config.steps + 1):
+    for _ in range(config.steps):
+        step = state.updates + 1
         lam = p[1].clip(-12, 8)
-        eps = rng.standard_normal((config.batch, p.shape[1]))
+        shape = (config.batch, p.shape[1])
+        eps = rng.standard_normal(shape) if noise is None else noise.draw(rng, shape)
         try:
             values, g = api.value_grad(p[0] + np.exp(lam) * eps)
             grad = pathwise(g, eps, p[1])
@@ -104,7 +115,12 @@ def fit(api, p, config, rng):
             candidate = p + config.lr * (first / (1 - 0.9**step)) / (
                 np.sqrt(second / (1 - 0.999**step)) + 1e-8
             )
-            obj = values.mean() + lam.sum() + len(lam) * (1 + np.log(2 * np.pi)) / 2
+            entropy = (
+                len(lam) * (1 + np.log(2 * np.pi)) / 2
+                if noise is None
+                else len(lam) * noise.entropy
+            )
+            obj = values.mean() + lam.sum() + entropy
             if (
                 not np.isfinite(candidate).all()
                 or not np.isfinite(obj)
@@ -115,6 +131,7 @@ def fit(api, p, config, rng):
             status = "insufficient_budget" if isinstance(exc, Denied) else "run_failed"
             reason = str(exc)
             break
+        state.first, state.second, state.updates = first, second, step
         p = candidate
         states.append(p.copy())
         gradients.append(grad)
