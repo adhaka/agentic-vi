@@ -4,8 +4,8 @@
 \usepackage{lmodern,amsmath,amssymb,booktabs,array,graphicx,xcolor,tikz,fancyhdr,hyperref,microtype}
 \definecolor{ink}{HTML}{19334A}
 \definecolor{muted}{HTML}{536477}
-\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Agentic and Automated Black-Box Variational Inference},pdfsubject={Working report v0.1.6, Optimization stability and Radon}}
-\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{muted}{AGENTIC VI / RESEARCH WORKING REPORT}}\rhead{\small\textcolor{muted}{v0.1.6}}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Agentic and Automated Black-Box Variational Inference},pdfsubject={Working report v0.1.7, Optimization stability and Radon}}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{muted}{AGENTIC VI / RESEARCH WORKING REPORT}}\rhead{\small\textcolor{muted}{v0.1.7}}
 \lfoot{\small\textcolor{muted}{Evidence through 31 December 2026}}\rfoot{\small\textcolor{muted}{\thepage}}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
 \setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
@@ -18,7 +18,7 @@
 \newcommand{\source}[1]{\par\smallskip{\footnotesize\textcolor{muted}{Source: #1}}\par}
 \begin{document}
 \thispagestyle{fancy}
-{\small\bfseries\textcolor{muted}{WORKING REPORT \enspace / \enspace VERSION 0.1.6 \enspace / \enspace TASKS 001--003 AND 007}}\\[4pt]
+{\small\bfseries\textcolor{muted}{WORKING REPORT \enspace / \enspace VERSION 0.1.7 \enspace / \enspace TASKS 001--003 AND 007}}\\[4pt]
 {\huge\bfseries\textcolor{ink}{Agentic and Automated Black-Box\\Variational Inference}}\\[4pt]
 {\large\bfseries Towards a Diagnostic-Driven, Budget-Constrained Bayesian Workflow}\par
 \vspace{2mm}\hrule\vspace{3mm}
@@ -64,7 +64,7 @@ $C_{\rm geom}$ & Relative curvature variation and directional curvature & Local 
 $C_{\rm mode}$ & Six pairwise symmetric KL distances and within-run evidence & Check individual stability first (page 6) \\\bottomrule
 \end{tabular}
 \end{center}
-\textbf{Optimization and weights.} For $M$ equal-length trajectories of length $n$, with within-chain variance $W$ and between-chain variance $B_R=n\operatorname{Var}(\bar x_m)$, classical $\hat R=\sqrt{[(n-1)W/n+B_R/n]/W}$. Rank normalization, splitting and folding follow \cite{vehtari21}; the last half of the logged iterates is used. Degenerate traces are flagged. Independent gradients are assessed in standardized coordinates $(s\odot g,1+s\odot\epsilon\odot g)$ with coordinate Monte Carlo SEs. Endpoint distances are $J_{ab}=\{\KL(q_a\|q_b)+\KL(q_b\|q_a)\}/2$, reported jointly and per dimension. With $x_j\sim q$, normalized weights are $w_j\propto\exp(\ell(x_j)-\log q(x_j))$, and $\mathrm{ESS}=1/\sum_j w_j^2$. PSIS is used as in \cite{yao18,vehtari24}. The sample-size reference $\min(1-1/\log_{10}S,0.7)$ is an importance-sampling warning, not a VI acceptance gate.
+\textbf{Optimization and weights.} For $M$ equal-length trajectories of length $n$, with within-chain variance $W$ and between-chain variance $B_R=n\operatorname{Var}(\bar x_m)$, classical $\hat R=\sqrt{[(n-1)W/n+B_R/n]/W}$. Rank normalization, splitting and folding follow \cite{vehtari21}; the last half of the logged iterates is used. Degenerate traces are flagged. Reported split $\hat R$ pools four runs (page 6). Independent gradients are assessed in standardized coordinates $(s\odot g,1+s\odot\epsilon\odot g)$ with coordinate Monte Carlo SEs. Endpoint distances are $J_{ab}=\{\KL(q_a\|q_b)+\KL(q_b\|q_a)\}/2$, reported jointly and per dimension. With $x_j\sim q$, normalized weights are $w_j\propto\exp(\ell(x_j)-\log q(x_j))$, and $\mathrm{ESS}=1/\sum_j w_j^2$. PSIS is used as in \cite{yao18,vehtari24}. The sample-size reference $\min(1-1/\log_{10}S,0.7)$ is an importance-sampling warning, not a VI acceptance gate.
 
 \textbf{Hard budget.} For $N_f$ values, $N_g$ gradients and $N_h$ HVPs, enforce $N_f+N_g+N_h\le B$ in target-evaluation-equivalent units (TEU). A value costs 1, value+gradient 2, and value+gradient+HVP 3 in Tasks 002--003 (4 in Task 007). Reserve full batches before execution; failed attempts are charged, denied requests are not executed. This provisional convention is not a runtime equivalence. All pilot and diagnostic calls count; independent oracle evaluation does not enter the inference budget. The implementation isolates trusted components, not adversarial agents.
 \newpage
@@ -155,9 +155,9 @@ The early NCP KL (0.326 nats) is smaller than final CP KL (2.447), and the media
 \source{\href{https://github.com/adhaka/agentic-vi/blob/research/003-eight-schools/research/task003/evaluation/per_fit.csv}{Task 003 per-fit data}; \href{https://github.com/adhaka/agentic-vi/blob/research/003-eight-schools/research/task003/evaluation/vdp_radar.svg}{repository radar figure}.}
 \newpage
 \sectiontitle{INTERPRETATION / 06}{When do different fits suggest multiple modes?}
-We first assess each optimizer trajectory, then ask whether stable fits agree. We propose the following rule for future studies. The published PDP v0.1 summaries retain their original definitions.
+We use the same split $\hat R$ formula (page 2) to ask two questions about each variational coordinate. Does one run look stable over time? Do independent starts agree? We propose the first check for future studies. The archived results report the second.
 
-\textbf{1. Screen each run.} Inspect late drift in means and log scales and the ELBO trend relative to Monte Carlo uncertainty. An unusually large standardized gradient at the final iteration is a warning. Check whether it persists across the final window, since a single stochastic estimate can spike.
+\textbf{1. Within-run stability ($\hat R_{\mathrm{within},i}$).} For run $i$, split the last half of its logged iterates into two equal consecutive blocks, dropping the middle iterate if necessary. Compute split $\hat R$ using only these two blocks ($M=2$). A high value flags a change within that run. Check for drift, an ELBO trend and unusually large standardized gradients that persist through the final iteration. A single gradient spike or elevated $\hat R$ alone cannot establish divergence.
 \begin{center}\small
 \begin{tabular}{@{}p{32mm}p{124mm}@{}}\toprule
 Proposed status & Evidence at the budget limit \\\midrule
@@ -182,7 +182,7 @@ Stable & Agree & Assess approximation error and tail coverage.\\
 Stable & Disagree & Check for recurring groups of fits, compare ELBOs and investigate possible modes.\\\bottomrule
 \end{tabular}
 \end{center}
-\textbf{How should we use $\hat R$?} A large pooled optimizer $\hat R$ flags disagreement and prompts inspection of individual trajectories. It cannot identify a divergent run. Stable fits at different optima can also yield high $\hat R$. Dropping a fit on this basis could conceal sensitivity to initialization. The proposed checks still require validation.
+\textbf{Across-run agreement ($\hat R_{\mathrm{across}}$).} Pool the two blocks from each stable run and compute split $\hat R$ jointly ($M=2m$, $m\ge2$), with ranks and folding computed over the pooled blocks. The archived four-run calculation uses eight blocks before any screening. If all within-run values are near one but the pooled value is large, the starts may have settled at different solutions. Retain those fits and investigate their separation. Neither check has a validated VI cutoff.
 \newpage
 \sectiontitle{CASE STUDY / 07}{Radon: a single seed can dominate disagreement}
 The Minnesota Radon model has 919 observations, 85 county intercepts and 90 unconstrained coordinates. We compared centered (CP) and non-centered (NCP) fits using the same four numerical starts and training streams within each learning-rate comparison. The starts correspond to different distributions over scientific parameters across CP and NCP. Both versions use diagonal Gaussian MFVI, constant-rate Adam and 64 draws per update.
@@ -293,7 +293,7 @@ Diagnostic / status & Definition & Diagnostic measurements & Purpose \\\midrule
 Optimization $C_{\rm opt}$ (frozen) &
 $\hat R=\sqrt{[(n-1)W/n+B_R/n]/W}$; independent ELBO gradient $(Bg,1+\epsilon\odot Bg)$ &
 Classical and rank/folded split $\hat R$, drift, standardized gradient RMS and coordinate SEs, clamp flags &
-Assess stability. Divergence counts are proposed on page 6. \\
+Assess agreement across runs. Page 6 proposes a separate within-run check. \\
 Dependence $C_{\rm dep}$ (frozen) &
 $\sqrt{O/F_A}$ &
 Matrix-free off-diagonal curvature energy ratio; bootstrap sensitivity &
