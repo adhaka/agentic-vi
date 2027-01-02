@@ -8,6 +8,7 @@ import arviz as az
 import numpy as np
 from numpy.testing import assert_allclose
 import torch
+from scipy.stats import norm, rankdata
 
 from agentic_vi.vdp.budget import Budget, Denied, autodiff_backend
 from agentic_vi.vdp.diagnostics import (
@@ -17,6 +18,7 @@ from agentic_vi.vdp.diagnostics import (
     energies,
     importance,
     rhat,
+    within_run_rhat,
 )
 from agentic_vi.vdp.probe import Config, fit, pathwise, profile, streams
 
@@ -199,6 +201,48 @@ class InferenceTests(unittest.TestCase):
 
 
 class DiagnosticTests(unittest.TestCase):
+    def test_within_run_rhat(self):
+        x = np.random.default_rng(42).normal(size=(401, 2))
+        x[201:, 1] += 5
+        result = within_run_rhat(x)
+        self.assertEqual(result["sample_count"], 400)
+        v = result["value"]
+        # ArviZ needs two input chains. Avoid splitting the halves again.
+        def reference(blocks):
+            z = norm.ppf((rankdata(blocks) - 0.375) / (blocks.size + 0.25))
+            return az.rhat(z.reshape(blocks.shape), method="identity")
+
+        for j in range(2):
+            halves = np.stack([x[:200, j], x[-200:, j]])
+            rank = reference(halves)
+            folded = reference(abs(halves - np.median(halves)))
+            for key, expected in [
+                ("split", az.rhat(halves, method="identity")),
+                ("rank", rank),
+                ("folded", folded),
+                ("maximum", max(rank, folded)),
+            ]:
+                assert_allclose(v[key]["values"][j], expected, rtol=1e-12)
+        self.assertLess(v["maximum"]["values"][0], 1.05)
+        self.assertGreater(v["maximum"]["values"][1], 1.5)
+        starts = np.stack([x[:, :1] + shift for shift in range(0, 20, 5)])
+        self.assertGreater(rhat(starts)["value"]["maximum"]["values"][0], 1.5)
+        for start in starts:
+            self.assertLess(within_run_rhat(start)["value"]["maximum"]["values"][0], 1.05)
+        for trace, status in [(None, "run_failed"), (x[:39], "insufficient_samples"),
+                              (x * np.nan, "nonfinite"), (np.ones(40), "degenerate")]:
+            self.assertEqual(within_run_rhat(trace)["status"], status)
+
+    def test_within_run_profile(self):
+        p, traces = small()
+        for i, trace in enumerate(traces):
+            path = p["profile"]["optimization"]["within_run_rhat"][i]
+            self.assertEqual(path, f"runs/{i}/within_run_rhat")
+            result = p["runs"][i]["within_run_rhat"]
+            self.assertEqual(result["sample_count"], 40)
+            expected = az.rhat(trace["raw_states"][-40:, 0, 0].reshape(2, 20), method="identity")
+            assert_allclose(result["value"]["split"]["values"][0], expected)
+
     def test_reference_rhat(self):
         self.assertEqual(az.__version__, "0.21.0")
         rng = np.random.default_rng(2)

@@ -39,7 +39,23 @@ def rhat(x):
     """Input contains four aligned, already-windowed post-update series."""
     if x is None or len(x) != 4:
         return metric(None, "ratio", 0, "run_failed")
-    n = x.shape[1]
+    return _rhat(x)
+
+
+def within_run_rhat(window):
+    """Split one late window (updates, coordinates), ranking only this run."""
+    if window is None:
+        return metric(None, "ratio", 0, "run_failed")
+    window = np.asarray(window)
+    if window.ndim == 1:
+        window = window[:, None]
+    if window.ndim != 2 or not window.shape[1]:
+        raise ValueError("expected updates by coordinates for one run")
+    return _rhat(window[None, :, :])
+
+
+def _rhat(x):
+    runs, n, _ = x.shape
     if n < 40:
         return metric(None, "ratio", n, "insufficient_samples")
     if not np.isfinite(x).all():
@@ -48,8 +64,8 @@ def rhat(x):
     rank = classical(ranks(split))
     folded = classical(ranks(abs(split - np.median(split, axis=(0, 1)))))
     records = {}
-    for name, vals in [
-        ("classical", classical(x)),
+    estimates = [] if runs == 1 else [("classical", classical(x))]
+    for name, vals in estimates + [
         ("split", classical(split)),
         ("rank", rank),
         ("folded", folded),
@@ -70,7 +86,9 @@ def rhat(x):
             quantiles=np.quantile(vals, [0, 0.5, 0.9, 0.95, 1]) if good.all() else None,
             fraction_above_1_01=np.mean(vals > 1.01) if good.all() else None,
         )
-    return metric(records, "ratio", 4 * n, "degenerate" if not good.all() else "ok")
+    # Only the pooled estimator also uses the unsplit, full-length series.
+    count = 2 * (n // 2) if runs == 1 else runs * n
+    return metric(records, "ratio", count, "degenerate" if not good.all() else "ok")
 
 
 def drift(window):

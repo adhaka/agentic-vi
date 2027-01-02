@@ -79,6 +79,12 @@ $$
 
 Report classical unsplit M=4 and split M=8. For rank-normalized split R-hat pool N=8n values, midranks r, normal scores Phi^{-1}((r-3/8)/(N+1/4)); apply formula. Fold raw split values around pooled median, rank-normalize absolute deviations, repeat. Report rank and folded components and maximum, per-coordinate values, median, max, quantiles, fraction above 1.01 (MCMC reference only). If W=B_R=0 mark constant/undefined; W=0,B_R>0 mark separated-constant/infinite (null plus status). No epsilon denominator or selective omission. Missing runs invalidate four-run metric. Compare to pinned reference implementation. Small within-run variance can inflate R-hat; Adam state matters, iterates are not posterior draws. Unimodality does not guarantee unique variational optimum.
 
+**Within-run split R-hat (additional descriptive output).** For each completed start, `runs/i/within_run_rhat` applies the same split, rank and folded calculations to that start alone (M=2). Use the last half of logged post-update means and effective log scales, with at least 40 updates in that window. Drop the middle update of an odd window and count only the retained updates. There is no single-series unsplit estimate. The optimization profile points to each result. The original pooled `rhat` field and historical records retain their meanings.
+
+Compare within-run R-hat with signed drift, standardized gradients and the pooled result. Stable but separated starts can have small within-run values and a large pooled value. No automatic exclusion or stopping rule is applied. These diagnostics require no additional target evaluations.
+
+To check one coordinate against ArviZ 0.21, use `az.rhat(windows, method="rank")` for the four aligned windows (runs by updates). For one run, stack its two halves and call `az.rhat(halves, method="identity")` for classical split R-hat. The default rank method would split the halves again. For the robust estimate, apply identity separately to the rank-normalized and folded rank-normalized halves and take the maximum, as in `tests/test_vdp.py`.
+
 ### 5.1 Drift and independent gradient
 
 Split final window into equal early/late halves, means mu1,mu2,lambda1,lambda2. Scale s_ref=exp((lambda1+lambda2)/2). Report RMS and max absolute coordinate drift of (mu2-mu1)/s_ref and lambda2-lambda1, signed coordinate differences. Descriptive, not iid inference.

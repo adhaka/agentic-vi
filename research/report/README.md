@@ -2,9 +2,9 @@
 
 *Towards a Diagnostic-Driven, Budget-Constrained Bayesian Workflow*
 
-Current version: **0.1.4 (naming revision)**, covering Tasks 001–003, with experimental evidence retained from version 0.1 (27 November 2026).
+Current version **0.1.7 (31 December 2026)** covers Tasks 001–003, Task 007 and the exploratory Radon follow-up. It retains the five PDP axes and proposes a within-run split R-hat check alongside the existing pooled diagnostic, limiting approximation statistics to stable runs while counting every attempted start for reliability. These proposed rules have yet to be validated. New probe and checkpoint outputs include per-run split R-hat. The archived tables still use pooled R-hat and all original starts.
 
-The diagnostic is now named the Posterior Difficulty Profile (PDP), formerly VDP; the old schema and archived records are unchanged. This naming revision does not incorporate the separate Task 005–006 results.
+The Radon tables on page 7 use [matched profiles](evidence/radon/matched_profiles.csv), the [per-seed ledger](evidence/radon/failure_ledger.csv) and [pairwise distances](evidence/radon/pairs.csv). The ledger covers the 0.005 follow-up. The distances are the per-dimension values from the two final 10,000-update profiles for that step size. Missing Pareto estimates remain blank. A completed fit does not imply convergence.
 
 The authoritative editable report is [agentic_vi_report.tex](agentic_vi_report.tex). It is self-contained, including the TikZ radar chart, and needs no external figure files. Compile it with a standard TeX Live or MacTeX installation:
 
@@ -13,7 +13,7 @@ cd research/report
 latexmk -pdf agentic_vi_report.tex
 ```
 
-Alternatively, run `pdflatex agentic_vi_report.tex` twice. The revised source was compiled successfully to a eight-page PDF. The compiled PDF is a derived artifact; source is tracked here.
+Alternatively, run `pdflatex agentic_vi_report.tex` twice. The revised source was compiled successfully to a ten-page PDF. The compiled PDF is a derived artifact; source is tracked here.
 
 For additional references and their relevance to the research roadmap, see [literature notes](REFERENCES.md).
 
