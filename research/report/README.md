@@ -2,7 +2,9 @@
 
 *Towards a Diagnostic-Driven, Budget-Constrained Bayesian Workflow*
 
-Current version **0.1.8 (2 January 2027)** covers Tasks 001–003, Task 007 and the exploratory Radon follow-up. Page 8 illustrates a decision on Radon and proposes a matched comparison of a fixed policy, an ELBO-only agent and a full-PDP agent. See the [study design](../agent-policy-study.md). These proposed rules have yet to be validated. New probe and checkpoint outputs include per-run split R-hat. The archived tables still use pooled R-hat and all original starts.
+Current version **0.1.9 (2 January 2027)** covers Tasks 001–003, Task 007 and the exploratory Radon follow-up. Page 8 illustrates a decision on Radon and proposes a matched comparison of a fixed policy, an ELBO-only agent and a full-PDP agent. See the [study design](../agent-policy-study.md). These proposed rules have yet to be validated. New probe and checkpoint outputs include per-run split R-hat. The original results tables label the pooled maximum explicitly and retain every start.
+
+Appendix C reports within-run maxima and pooled coordinate summaries from 44 archived Gaussian and Eight Schools trajectories. The [full table](evidence/rhat.csv) gives the median, 95th percentile and maximum over variational coordinates for each run and each four-run pool. Regenerate it from the repository root with `python -m research.report.rhat_summary` in the project environment. The script verifies trajectory chunk hashes and compares every pooled coordinate with the archived values. The Radon 0.005 summary provides only the pooled maximum.
 
 The Radon tables on page 7 use [matched profiles](evidence/radon/matched_profiles.csv), the [per-seed ledger](evidence/radon/failure_ledger.csv) and [pairwise distances](evidence/radon/pairs.csv). The ledger covers the 0.005 follow-up. The distances are the per-dimension values from the two final 10,000-update profiles for that step size. Missing Pareto estimates remain blank. A completed fit does not imply convergence.
 

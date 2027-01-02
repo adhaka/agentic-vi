@@ -4,8 +4,8 @@
 \usepackage{lmodern,amsmath,amssymb,booktabs,array,graphicx,xcolor,tikz,fancyhdr,hyperref,microtype}
 \definecolor{ink}{HTML}{19334A}
 \definecolor{muted}{HTML}{536477}
-\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Agentic and Automated Black-Box Variational Inference},pdfsubject={Working report v0.1.8, Diagnostic-guided decisions under a fixed budget}}
-\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{muted}{AGENTIC VI / RESEARCH WORKING REPORT}}\rhead{\small\textcolor{muted}{v0.1.8}}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Agentic and Automated Black-Box Variational Inference},pdfsubject={Working report v0.1.9, Diagnostic-guided decisions under a fixed budget}}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{muted}{AGENTIC VI / RESEARCH WORKING REPORT}}\rhead{\small\textcolor{muted}{v0.1.9}}
 \lfoot{\small\textcolor{muted}{Evidence through 31 December 2026}}\rfoot{\small\textcolor{muted}{\thepage}}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
 \setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
@@ -16,9 +16,11 @@
 \newcommand{\diag}{\operatorname{diag}}
 \newcommand{\tr}{\operatorname{tr}}
 \newcommand{\source}[1]{\par\smallskip{\footnotesize\textcolor{muted}{Source: #1}}\par}
+\newcommand{\Ra}{\hat R_{\max}^{\mathrm{across}}}
+\newcommand{\Rw}{\hat R_{\max}^{\mathrm{within},i}}
 \begin{document}
 \thispagestyle{fancy}
-{\small\bfseries\textcolor{muted}{WORKING REPORT \enspace / \enspace VERSION 0.1.8 \enspace / \enspace TASKS 001--003 AND 007}}\\[4pt]
+{\small\bfseries\textcolor{muted}{WORKING REPORT \enspace / \enspace VERSION 0.1.9 \enspace / \enspace TASKS 001--003 AND 007}}\\[4pt]
 {\huge\bfseries\textcolor{ink}{Agentic and Automated Black-Box\\Variational Inference}}\\[4pt]
 {\large\bfseries Towards a Diagnostic-Driven, Budget-Constrained Bayesian Workflow}\par
 \vspace{2mm}\hrule\vspace{3mm}
@@ -64,7 +66,7 @@ $C_{\rm geom}$ & Relative curvature variation and directional curvature & Local 
 $C_{\rm mode}$ & Six pairwise symmetric KL distances and within-run evidence & Check individual stability first (page 6) \\\bottomrule
 \end{tabular}
 \end{center}
-\textbf{Optimization and weights.} For $M$ equal-length trajectories of length $n$, with within-chain variance $W$ and between-chain variance $B_R=n\operatorname{Var}(\bar x_m)$, classical $\hat R=\sqrt{[(n-1)W/n+B_R/n]/W}$. Rank normalization, splitting and folding follow \cite{vehtari21}; the last half of the logged iterates is used. Degenerate traces are flagged. Reported split $\hat R$ pools four runs (page 6). Independent gradients are assessed in standardized coordinates $(s\odot g,1+s\odot\epsilon\odot g)$ with coordinate Monte Carlo SEs. Endpoint distances are $J_{ab}=\{\KL(q_a\|q_b)+\KL(q_b\|q_a)\}/2$, reported jointly and per dimension. With $x_j\sim q$, normalized weights are $w_j\propto\exp(\ell(x_j)-\log q(x_j))$, and $\mathrm{ESS}=1/\sum_j w_j^2$. PSIS is used as in \cite{yao18,vehtari24}. The sample-size reference $\min(1-1/\log_{10}S,0.7)$ is an importance-sampling warning, not a VI acceptance gate.
+\textbf{Optimization and weights.} For $M$ equal-length trajectories of length $n$, with within-chain variance $W$ and between-chain variance $B_R=n\operatorname{Var}(\bar x_m)$, classical $\hat R=\sqrt{[(n-1)W/n+B_R/n]/W}$. Rank normalization, splitting and folding follow \cite{vehtari21}; the last half of the logged iterates is used. Degenerate traces are flagged. $\Ra$ is the largest coordinate value after pooling four runs. $\Rw$ uses run $i$ alone (Appendix C). Independent gradients are assessed in standardized coordinates $(s\odot g,1+s\odot\epsilon\odot g)$ with coordinate Monte Carlo SEs. Endpoint distances are $J_{ab}=\{\KL(q_a\|q_b)+\KL(q_b\|q_a)\}/2$, reported jointly and per dimension. With $x_j\sim q$, normalized weights are $w_j\propto\exp(\ell(x_j)-\log q(x_j))$, and $\mathrm{ESS}=1/\sum_j w_j^2$. PSIS is used as in \cite{yao18,vehtari24}. The sample-size reference $\min(1-1/\log_{10}S,0.7)$ is an importance-sampling warning, not a VI acceptance gate.
 
 \textbf{Hard budget.} For $N_f$ values, $N_g$ gradients and $N_h$ HVPs, enforce $N_f+N_g+N_h\le B$ in target-evaluation-equivalent units (TEU). A value costs 1, value+gradient 2, and value+gradient+HVP 3 in Tasks 002--003 (4 in Task 007). Reserve full batches before execution; failed attempts are charged, denied requests are not executed. This provisional convention is not a runtime equivalence. All pilot and diagnostic calls count; independent oracle evaluation does not enter the inference budget. The implementation isolates trusted components, not adversarial agents.
 \newpage
@@ -85,14 +87,14 @@ The 45 runs (three geometries, dimensions 10/50/100, five seeds, 3,000 updates a
 \textbf{Task 002: normalization-free diagnostics.} The same nine archived matrices were used for 36 main profiles plus three controls, at four horizons with four dispersed runs. Selected final results ($d=100$, 3,000 updates):
 \begin{center}\small
 \begin{tabular}{lrrrrrr}
-\toprule Target & Gap & Floor & Max $\hat R$ & Interaction & $\hat k$ & ESS \\\midrule
+\toprule Target & Gap & Floor & $\Ra$ & Interaction & $\hat k$ & ESS \\\midrule
 Independent & 0.205 & 0 & 1.03 & 0 & 0.153 & 673\\
 Correlated & 0.284 & 22.3 & 1.05 & 0.556 & 1.82 & 1.66\\
 Ill-conditioned & 0.685 & 72.3 & 2.51 & 0.834 & 3.06 & 1.64\\
 \bottomrule
 \end{tabular}
 \end{center}
-KL in joint nats; fit-level quantities are medians except profile maximum $\hat R$. ESS uses 1,024 draws. The ill-conditioned gap fell from 99.6 to 0.685 nats, while interaction was already 0.809 at 250 updates. Geometry was numerically zero throughout, as expected for Gaussian Hessians. A high-rate control produced nearly 12 times worse gap despite lower $\hat R$; trajectory stability is not accuracy. Diagnostic cost per profile was $8G+4S+12JR=7{,}680$ TEU for $G=256,S=1024,J=8,R=16$, 5.66\% of the shortest full budget.
+KL in joint nats; fit-level quantities are medians except the pooled maximum $\Ra$. ESS uses 1,024 draws. The ill-conditioned gap fell from 99.6 to 0.685 nats, while interaction was already 0.809 at 250 updates. Geometry was numerically zero throughout, as expected for Gaussian Hessians. A high-rate control produced nearly 12 times worse gap despite lower $\hat R$; trajectory stability is not accuracy. Diagnostic cost per profile was $8G+4S+12JR=7{,}680$ TEU for $G=256,S=1024,J=8,R=16$, 5.66\% of the shortest full budget.
 \source{\href{https://github.com/adhaka/agentic-vi/blob/research/003-eight-schools/research/task001/REPORT.md}{Task 001 report}; \href{https://github.com/adhaka/agentic-vi/blob/research/003-eight-schools/research/task002/REPORT.md}{Task 002 report}.}
 \newpage
 \sectiontitle{EXPERIMENT / 04}{Eight Schools: model and reference}
@@ -125,7 +127,7 @@ Both include the scale Jacobian; $\ell_N=\ell_C+8\eta$ at corresponding points. 
 \sectiontitle{RESULTS / 05}{Eight Schools: diagnostic evidence}
 The non-centered fit had lower reverse KL in every one of the 16 paired comparisons (not 16 independent replications). Differences are visible at 250 updates. The table summarizes the observed profile values; no thresholds were fitted.
 \begin{center}\small
-\begin{tabular}{lrrrrrrrr}\toprule Form & Steps & KL & Pair max & $\hat R_{\max}$ & Geometry & Depend. & $\hat k$ & ESS\\\midrule
+\begin{tabular}{lrrrrrrrr}\toprule Form & Steps & KL & Pair max & $\Ra$ & Geometry & Depend. & $\hat k$ & ESS\\\midrule
 CP &250&7.141&37.70&4.61&0.897&0.614&1.020&30.5\\
 NCP&250&0.326&0.416&3.40&0.521&0.336&0.661&399\\
 CP &500&5.900&34.00&4.58&0.859&0.612&0.863&24.1\\
@@ -136,12 +138,12 @@ CP &3,000&2.447&9.84&3.89&0.691&0.612&0.797&23.9\\
 NCP&3,000&0.323&0.100&1.07&0.398&0.328&0.616&354\\\bottomrule
 \end{tabular}
 \end{center}
-{\footnotesize Fit-dependent entries are four-run medians; pair max and $\hat R_{\max}$ are profile maxima. KL and pair max are joint nats; ESS is raw importance ESS out of 1,024. KL is evaluator-only.}\par
+{\footnotesize Fit-dependent entries are four-run medians; $\Ra$ is the maximum across 20 variational coordinates after pooling all four runs. Appendix C separates within-run and pooled results. KL and pair max are joint nats; ESS is raw importance ESS out of 1,024. KL is evaluator-only.}\par
 \begin{center}
 \begin{tikzpicture}[scale=0.80, font=\small]
 \definecolor{cpblue}{HTML}{2166AC}\definecolor{ncporange}{HTML}{DF7900}
 \foreach \r in {0.25,0.5,0.75,1}{\draw[gray!35] (0,0) circle ({3*\r});}
-\foreach \a/\lab in {90/{Optimization ($\hat R$)},18/{Dependence},-54/{Tail / coverage},-126/{Geometry},162/{Endpoint disagreement}}{
+\foreach \a/\lab in {90/{Optimization ($\Ra$)},18/{Dependence},-54/{Tail / coverage},-126/{Geometry},162/{Endpoint disagreement}}{
 \draw[gray!45] (0,0)--(\a:3);\node[align=center] at (\a:3.75) {\lab};}
 \foreach \r in {0.25,0.5,0.75,1}{\node[font=\scriptsize,fill=white,inner sep=1pt] at (54:{3*\r}) {\r};}
 \filldraw[fill=cpblue,fill opacity=.12,draw=cpblue,very thick] (90:2.1707)--(18:1.8354)--(-54:2.3915)--(-126:2.0728)--(162:2.9512)--cycle;
@@ -149,15 +151,15 @@ NCP&3,000&0.323&0.100&1.07&0.398&0.328&0.616&354\\\bottomrule
 \draw[cpblue,very thick] (-2,-3.75)--(-1.5,-3.75) node[right,black]{Centered};
 \draw[ncporange,very thick] (.4,-3.75)--(.9,-3.75) node[right,black]{Non-centered};
 \end{tikzpicture}\par
-{\small\textbf{Figure 1.} Final-horizon radar visualization using the archived summary values. The radii are $(\hat R_{\max}-1)/4$, dependence, $\hat k$, geometry, and pair max/10 nats (clipped to $[0,1]$ if needed). Axis-specific scales are illustrative, not calibrated; area has no quantitative meaning. Endpoint disagreement is not evidence sufficient to establish posterior multimodality.}
+{\small\textbf{Figure 1.} Final-horizon radar visualization using the archived summary values. The radii are $(\Ra-1)/4$, dependence, $\hat k$, geometry, and pair max/10 nats (clipped to $[0,1]$ if needed). Axis-specific scales are illustrative, not calibrated; area has no quantitative meaning. Endpoint disagreement is not evidence sufficient to establish posterior multimodality.}
 \end{center}
 The early NCP KL (0.326 nats) is smaller than final CP KL (2.447), and the median curvature measures favor NCP at all horizons. At the final horizon one NCP fit nevertheless had geometry 0.825, overlapping centered fits. The diagnostics are therefore useful group-level evidence, not a deterministic ranking of individual fits.
 \source{\href{https://github.com/adhaka/agentic-vi/blob/research/003-eight-schools/research/task003/evaluation/per_fit.csv}{Task 003 per-fit data}; \href{https://github.com/adhaka/agentic-vi/blob/research/003-eight-schools/research/task003/evaluation/vdp_radar.svg}{repository radar figure}.}
 \newpage
 \sectiontitle{INTERPRETATION / 06}{When do different fits suggest multiple modes?}
-We use the same split $\hat R$ formula (page 2) to ask two questions about each variational coordinate. Does one run look stable over time? Do independent starts agree? New probes compute both checks. The archived results report the second.
+For each of the $2d$ variational means and log scales, take the larger of the rank-normalized and folded rank-normalized split $\hat R$ values. The maximum over coordinates measures the strongest warning. We compute it separately for each run ($\Rw$) and jointly across starts ($\Ra$). The latter pools iterates before calculating $\hat R$. It can differ from every individual maximum.
 
-\textbf{1. Within-run stability ($\hat R_{\mathrm{within},i}$).} For run $i$, split the last half of its logged iterates into two equal consecutive blocks, dropping the middle iterate if necessary. Compute split $\hat R$ using only these two blocks ($M=2$). A high value flags a change within that run. Check for drift, an ELBO trend and unusually large standardized gradients that persist through the final iteration. A single gradient spike or elevated $\hat R$ alone cannot establish divergence.
+\textbf{1. Within-run stability ($\Rw$).} For run $i$, split the last half of its logged iterates into two equal consecutive blocks, dropping the middle iterate if necessary. Compute split $\hat R$ using only these two blocks ($M=2$). A high value flags a change within that run. Check for drift, an ELBO trend and unusually large standardized gradients that persist through the final iteration. A single gradient spike or elevated $\hat R$ alone cannot establish divergence.
 \begin{center}\small
 \begin{tabular}{@{}p{32mm}p{124mm}@{}}\toprule
 Proposed status & Evidence at the budget limit \\\midrule
@@ -182,17 +184,17 @@ Stable & Agree & Assess approximation error and tail coverage.\\
 Stable & Disagree & Check for recurring groups of fits, compare ELBOs and investigate possible modes.\\\bottomrule
 \end{tabular}
 \end{center}
-\textbf{Across-run agreement ($\hat R_{\mathrm{across}}$).} Pool the two blocks from each stable run and compute split $\hat R$ jointly ($M=2m$, $m\ge2$), with ranks and folding computed over the pooled blocks. The archived four-run calculation uses eight blocks before any screening. If all within-run values are near one but the pooled value is large, the starts may have settled at different solutions. Retain those fits and investigate their separation. Neither check has a validated VI cutoff.
+\textbf{Across-run agreement ($\Ra$).} For the proposed screen, pool the two blocks from each stable run and compute split $\hat R$ jointly ($M=2m$, $m\ge2$), with ranks and folding computed over the pooled blocks. The archived four-run calculation uses eight blocks before any screening. If all within-run values are near one but the pooled value is large, the starts may have settled at different solutions. Retain those fits and investigate their separation. Neither check has a validated VI cutoff.
 \newpage
 \sectiontitle{CASE STUDY / 07}{Radon: a single seed can dominate disagreement}
 The Minnesota Radon model has 919 observations, 85 county intercepts and 90 unconstrained coordinates. We compared centered (CP) and non-centered (NCP) fits using the same four numerical starts and training streams within each learning-rate comparison. The starts correspond to different distributions over scientific parameters across CP and NCP. Both versions use diagonal Gaussian MFVI, constant-rate Adam and 64 draws per update.
 
-\textbf{An exploratory change in step size.} After inspecting the original rates of 0.0001 and 0.001, we tried 0.005. At 10,000 updates, increasing the rate from 0.001 to 0.005 reduced median Pareto $\hat k$ from 7.78 to 0.91 for CP and from 24.25 to 1.42 for NCP. Maximum optimizer $\hat R$ remained high in both cases. The new comparison is exploratory because earlier outcomes informed the choice of step size.
+\textbf{An exploratory change in step size.} After inspecting the original rates of 0.0001 and 0.001, we tried 0.005. At 10,000 updates, increasing the rate from 0.001 to 0.005 reduced median Pareto $\hat k$ from 7.78 to 0.91 for CP and from 24.25 to 1.42 for NCP. $\Ra$ remained high. The archived 0.005 summaries provide only the pooled maximum, so within-run values and coordinate percentiles are unavailable here. The new comparison is exploratory because earlier outcomes informed the choice of step size.
 \begin{center}\small
 \textbf{Final PDP at step size 0.005}\par
 \begin{tabular}{@{}lrr@{}}\toprule
 Measurement & Centered & Non-centered \\\midrule
-Maximum optimizer $\hat R$ & 3.938 & 4.520\\
+Pooled maximum $\Ra$ & 3.938 & 4.520\\
 Dependence & 0.162 & 0.260\\
 Pareto $\hat k$ & 0.906 & 1.424\\
 Curvature variation & 0.276 & 0.451\\
@@ -236,7 +238,7 @@ Strong dependence or changing curvature & Factorization or parameterization may 
 \end{center}
 \textbf{Decision record.} Log the affected runs, evidence, competing explanations, action, predicted change and cost ceiling. Afterward record actual cost, observed change and remaining uncertainty. Accept a fit only under prespecified quality checks. If evidence conflicts, request a discriminating check or abstain when the remaining budget cannot support it.
 
-\textbf{Worked example from Radon (illustrative decision).} At 10,000 updates the centered gradient RMS for seed 2 was 93.426, versus at most 2.405 for the other starts. Its ELBO was $-1390.0$. The pooled $\hat R$ of 3.938 cannot locate the problem. Incomplete optimization is plausible, but a noisy gradient estimate remains possible. First inspect seed 2's late drift and within-run $\hat R$ and independently re-estimate its gradient with uncertainty. If movement persists, test the starting point with the noise stream held fixed. Until then, leave the cause unresolved. These follow-up checks have yet to be run.
+\textbf{Worked example from Radon (illustrative decision).} At 10,000 updates the centered gradient RMS for seed 2 was 93.426, versus at most 2.405 for the other starts. Its ELBO was $-1390.0$. The pooled maximum $\Ra=3.938$ cannot locate the problem. Incomplete optimization is plausible, but a noisy gradient estimate remains possible. First inspect seed 2's late drift and within-run $\hat R$ and independently re-estimate its gradient with uncertainty. If movement persists, test the starting point with the noise stream held fixed. Until then, leave the cause unresolved. These follow-up checks have yet to be run.
 
 \textbf{Matched comparison.} Give a fixed diagnostic policy, an ELBO-only agent and a full-PDP agent the same starts, action menu and target-evaluation ceiling. Charge all probes, retries and failures. Compare the fraction of held-out cases returning an accurate fit under a frozen reference criterion. Count abstentions in the denominator and report them separately from inaccurate returns. Report paired uncertainty, target cost, wall time and agent cost.
 \newpage
@@ -251,7 +253,7 @@ $\tau$ 95th percentile &9.842&7.667&7.373\\
 School mean MAE &--&2.368&0.381\\
 School SD MAE &--&0.589&0.322\\\bottomrule\end{tabular}
 \end{center}
-The centered scale upper quantile is slightly closer to the reference. Between 500 and 3,000 updates NCP maximum $\hat R$ drops from 2.38 to 1.07 while median KL rises from 0.307 to 0.323. In one final paired run, CP has better importance ESS and $\hat k$ but worse joint KL (2.182 versus 0.327). Across all 16 comparisons, independent MC ELBO also favors NCP in 16, curvature variation in 15, ESS in 15 and $\hat k$ in 14. A key open question is the incremental value of PDP beyond the ELBO, which already ranks these fits well.
+The centered scale upper quantile is slightly closer to the reference. Between 500 and 3,000 updates NCP $\Ra$ drops from 2.38 to 1.07 while median KL rises from 0.307 to 0.323. In one final paired run, CP has better importance ESS and $\hat k$ but worse joint KL (2.182 versus 0.327). Across all 16 comparisons, independent MC ELBO also favors NCP in 16, curvature variation in 15, ESS in 15 and $\hat k$ in 14. A key open question is the incremental value of PDP beyond the ELBO, which already ranks these fits well.
 
 \textbf{Computational record and evidence limits.} Task 001 used 17.28 million training draws (historical accounting); Task 002 used 22,446,080 TEU in the main study plus 5,648 smoke TEU; Task 003 used 4,925,440 TEU, including 2,477,056 values, 2,444,288 gradients and 4,096 HVPs. Task 003 reported 21 passing tests, no denied or failed calls and 19.81 s inference driver time after imports on one CPU thread. These records were not independently reproduced here. Task 002's analytic Gaussian provider is not a timing comparator for PyTorch autodiff. Gaussians have one instance per cell; Eight Schools has one dataset and prior, so across-instance reliability is unknown. Local samples may miss remote modes; bootstrap ranges are uncalibrated. The historical rotated covariance generator used rank-deficient sine inputs; archived realized matrices preserve reproducibility. Extreme finite inputs may still require numerical safeguards.
 
@@ -314,7 +316,7 @@ Diagnostic / status & Definition & Diagnostic measurements & Purpose \\\midrule
 Optimization $C_{\rm opt}$ (frozen) &
 $\hat R=\sqrt{[(n-1)W/n+B_R/n]/W}$; independent ELBO gradient $(Bg,1+\epsilon\odot Bg)$ &
 Classical and rank/folded split $\hat R$, drift, standardized gradient RMS and coordinate SEs, clamp flags &
-Assess agreement across runs. Page 6 proposes a separate within-run check. \\
+Assess agreement across runs. Compare $\Ra$ with $\Rw$ (Appendix C). \\
 Dependence $C_{\rm dep}$ (frozen) &
 $\sqrt{O/F_A}$ &
 Matrix-free off-diagonal curvature energy ratio; bootstrap sensitivity &
@@ -348,4 +350,39 @@ Compare fits to the same target; test incremental value of PDP. \\\bottomrule
 
 \textbf{Timing and status.} Evaluate fit-level quantities using fresh draws at each frozen endpoint; $\hat R$ and drift summarize prior optimizer iterates, and endpoint disagreement combines the four runs. Undefined quantities are flagged, not replaced with zero. Fisher (Task 004) and KSD (\href{https://proceedings.mlr.press/v48/liub16.html}{Liu, Lee and Jordan, 2016}; \href{https://proceedings.mlr.press/v70/gorham17a.html}{Gorham and Mackey, 2017}) are not part of the frozen five-component profile or proposed Task 005 protocol. For KSD, the finite-sample squared-discrepancy estimate can be negative, and the proposed coordinate/kernel convention requires validation. All added target calls would be metered.
 \source{\href{https://github.com/adhaka/agentic-vi/blob/main/PDP.md}{PDP v0.1}; \href{https://github.com/adhaka/agentic-vi/blob/research/004-fisher-diagnostics/research/task004/REPORT.md}{Task 004 exploratory report}.}
+\newpage
+\sectiontitle{APPENDIX / C}{Reading the two optimizer $\hat R$ summaries}
+\textbf{What is maximized?} For a $d$-dimensional mean-field Gaussian, track the $d$ means and $d$ effective log standard deviations. Let $S$ denote either one run $i$ or all four runs. For each coordinate $j$, define
+\[
+ r_j(S)=\max\{\hat R_{j,\mathrm{rank}}(S),\hat R_{j,\mathrm{folded}}(S)\},
+ \qquad \hat R_{\max}(S)=\max_{1\le j\le 2d} r_j(S).
+\]
+Each run contributes two blocks from its final half (page 6). Compute ranks and the folding median using only the blocks in $S$. Thus $\Rw$ uses two blocks and the historical $\Ra$ uses eight. The median and 95th percentile summarize the same $2d$ coordinate values as the maximum. They show whether the warning is widespread or concentrated in a few coordinates.
+
+\textbf{Reanalysis of archived optimizer trajectories.} The first three rows cover the Gaussian controls on page 3 (200 coordinates). The remaining rows cover Eight Schools on page 5 (20 coordinates). Each row retains all four starts.
+\begin{center}\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lr rrr rrrr@{}}\toprule
+&&\multicolumn{3}{c}{Across runs}&\multicolumn{4}{c}{Within-run maximum by run}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-9}
+Case & Updates & Median & 95th & Max & 0 & 1 & 2 & 3\\\midrule
+Independent & 3000 & 1.008 & 1.020 & 1.028 & 1.076 & 1.095 & 1.076 & 1.062\\
+Correlated & 3000 & 1.008 & 1.028 & 1.050 & 1.066 & 1.078 & 1.056 & 1.066\\
+Ill-conditioned & 3000 & 1.290 & 2.008 & 2.513 & 2.121 & 2.124 & 2.124 & 2.077\\
+\midrule
+CP & 250 & 3.955 & 4.608 & 4.608 & 2.131 & 2.131 & 2.131 & 2.131\\
+NCP & 250 & 1.161 & 2.417 & 3.401 & 2.131 & 2.131 & 2.119 & 2.131\\
+CP & 500 & 4.039 & 4.583 & 4.583 & 2.128 & 2.128 & 2.128 & 2.128\\
+NCP & 500 & 1.080 & 1.746 & 2.382 & 2.128 & 2.118 & 1.344 & 2.128\\
+CP & 1000 & 3.887 & 4.516 & 4.553 & 2.126 & 2.126 & 2.126 & 2.126\\
+NCP & 1000 & 1.027 & 1.245 & 1.376 & 1.202 & 1.101 & 1.394 & 1.878\\
+CP & 3000 & 3.154 & 3.852 & 3.894 & 2.124 & 2.124 & 2.124 & 2.124\\
+NCP & 3000 & 1.006 & 1.053 & 1.072 & 1.043 & 1.037 & 1.062 & 1.081\\
+\bottomrule\end{tabular}
+\end{center}
+\textbf{Eight Schools at 3,000 updates.} For the centered model, the pooled median is 3.154 and every within-run maximum is about 2.124. This pattern warrants checking drift within each fit before attributing the large pooled maximum to separate stable solutions. For the non-centered model, the pooled median is 1.006 and the maximum is 1.072. Run 3 alone reaches 1.081. Pooling can therefore mask a larger warning within a single run.
+
+\textbf{Why report all three summaries?} The ill-conditioned Gaussian has a median of 1.290, a 95th percentile of 2.008 and a maximum of 2.513. Reporting only the maximum would obscure the spread across coordinates. A value near one cannot establish posterior accuracy, and no universal VI cutoff has been validated.
+
+\source{Recomputed from Task 002 and Task 003 trajectories without refitting. All pooled coordinate values were checked against the archived profiles. The accompanying file \texttt{research/report/evidence/rhat.csv} includes all three summaries for each individual run and each pooled profile.}
 \end{document}
